@@ -1,0 +1,1305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《丹溪朱先生醫案》上下卷（享保十七年刊，千葉大學附屬圖書館亥鼻分館，國書 300054506） / Danxi Zhu xiansheng yi&#x27;an — Medical Cases of Zhu Danxi, Japanese Edition of 1732</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25420291</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「丹溪朱先生医案序」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054506">240</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字或訓點，｜分隔並行小字，從右讀起。逐欄本保留旁訓，閱讀本略訓點，雙行小註合讀，原有疑讀照留。未加現代句讀。 ab represents a vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>丹溪朱先生醫案</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/2"/>
+<ab xml:id="c003L01" type="column" n="L01">丹溪朱先生醫案序</ab>
+<ab xml:id="c003L02" type="column" n="L02">醫<hi rend="small">ノ</hi>之為<hi rend="small">ル㆑</hi>書其<hi rend="small">ノ</hi>類非<hi rend="small">㆑</hi>一<hi rend="small">ニ</hi>辨<hi rend="small">スル</hi>ヿ<hi rend="small">ハ㆓</hi>藥性<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c003L03" type="column" n="L03">則<hi rend="small">チ</hi>有<hi rend="small">リ㆓</hi>本草<hi rend="small">㆒</hi>論<hi rend="small">スル</hi>ヿ<hi rend="small">ハ㆓</hi>病源<hi rend="small">ヲ㆒</hi>則<hi rend="small">チ</hi>有<hi rend="small">リ㆓</hi>素問</ab>
+<ab xml:id="c003L04" type="column" n="L04">處<hi rend="small">スル</hi>ヿ<hi rend="small">ハ㆑</hi>方<hi rend="small">ニ</hi>則<hi rend="small">チ</hi>有<hi rend="small">リ㆓</hi>神珍微義諸書<hi rend="small">㆒</hi>其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c003L05" type="column" n="L05">多<hi rend="small">キ</hi>至<hi rend="small">ル㆓</hi>於數百家<hi rend="small">ニ㆒</hi>未<hi rend="small">タ㆑</hi>易<hi rend="small">カラ㆑</hi>屈<hi rend="small">レ㆑</hi>指<hi rend="small">ヲ</hi>然<hi rend="small">モ</hi></ab>
+<ab xml:id="c003L06" type="column" n="L06">未<hi rend="small">タ㆑</hi>有<hi rend="small">ラ㆘</hi>著<hi rend="small">セ㆓</hi>其<hi rend="small">ノ</hi>病<hi rend="small">ノ</hi>之所<hi rend="small">ト㆑</hi>由<hi rend="small">ル</hi>年<hi rend="small">ノ</hi>之老</ab>
+<ab xml:id="c003L07" type="column" n="L07">少<hi rend="small">トヲ㆒</hi>為<hi rend="small">ニ㆑</hi>之<hi rend="small">ニ</hi>加減<hi rend="small">ヲ</hi>處<hi rend="small">スル㆑</hi>方不<hi rend="small">㆓</hi>拘<hi rend="small">ハラ㆓</hi>於</ab>
+<ab xml:id="c003L08" type="column" n="L08">前人之軌轍<hi rend="small">ニ㆒</hi>而變化無<hi rend="small">ク㆑</hi>窮<hi rend="small">リ</hi>以<hi rend="small">テ</hi></ab>
+<ab xml:id="c003L09" type="column" n="L09">取<hi rend="small">リ㆑</hi>效<hi rend="small">ヲ</hi>如<hi rend="small">ナル㆓</hi>此<hi rend="small">ノ㆒</hi>丹溪之醫案<hi rend="small">ノ</hi>者<hi rend="small">ハ㆖</hi>侍</ab>
+<ab xml:id="c003L10" type="column" n="L10">御錢唐<hi rend="small">ノ</hi>鄧公良臣得<hi rend="small">テ㆓</hi>之<hi rend="small">ヲ㆒</hi>浙<hi rend="small">ノ</hi>省</ab>
+<ab xml:id="c003L11" type="column" n="L11">大參周公近仁<hi rend="small">ニ㆒</hi>喜<hi rend="small">テ㆘</hi>其<hi rend="small">ノ</hi>所<hi rend="small">㆓</hi>證明<hi rend="small">スル</hi></ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">非<hi rend="small">ル㆓</hi>他<hi rend="small">ノ</hi>方書<hi rend="small">ニ㆒</hi>者<hi rend="small">ヲ㆖</hi>以<hi rend="small">テ</hi>毎<hi rend="small">ニ</hi>藏<hi rend="small">テ㆓</hi>之<hi rend="small">ヲ</hi>巾笥<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c004R02" type="column" n="R02">以<hi rend="small">テ</hi>備<hi rend="small">フ㆓</hi>檢閱<hi rend="small">ニ㆒</hi>適<hi rend="small">ニコノコロ</hi>奉<hi rend="small">テ</hi></ab>
+<ab xml:id="c004R03" type="column" n="R03">命<hi rend="small">ヲ</hi>來<hi rend="small">ル㆓</hi>廣<hi rend="small">ニ㆒</hi>各誦<hi rend="small">スル</hi>之<hi rend="small">ヲ</hi>暇因<hi rend="small">テ</hi>念<hi rend="small">フ</hi>廣<hi rend="small">カラントスル㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c004R04" type="column" n="R04">良醫殊<hi rend="small">ニ</hi>鮮<hi rend="small">シ</hi>而病者頗<hi rend="small">スコブル</hi>多<hi rend="small">シ</hi>困<hi rend="small">ム㆓</hi>於用<hi rend="small">ル</hi></ab>
+<ab xml:id="c004R05" type="column" n="R05">藥<hi rend="small">ヲ㆒</hi>之誤<hi rend="small">ニ㆑</hi>為<hi rend="small">ニ㆑</hi>之<hi rend="small">ヲ</hi>惻然<hi rend="small">タリ</hi>一日出<hi rend="small">ス㆓</hi>是<hi rend="small">ノ</hi></ab>
+<ab xml:id="c004R06" type="column" n="R06">書<hi rend="small">ヲ</hi>告<hi rend="small">テ㆒</hi>同郡<hi rend="small">ノ</hi>守林公<hi rend="small">ニ</hi>用養郡守</ab>
+<ab xml:id="c004R07" type="column" n="R07">遂<hi rend="small">ニ</hi>請<hi rend="small">テ</hi>歸<hi rend="small">テ</hi>而鋟<hi rend="small">ス㆓</hi>於梓<hi rend="small">ニ㆒</hi>以<hi rend="small">テ</hi>廣<hi rend="small">ム㆓</hi>其<hi rend="small">ノ</hi>傳<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c004R08" type="column" n="R08">侍御詔<hi rend="small">フ㆓</hi>俾<hi rend="small">ムシ㆑</hi>一言引<hi rend="small">セ㆓</hi>其<hi rend="small">ノ</hi>端<hi rend="small">ヲ㆒</hi>噫呼</ab>
+<ab xml:id="c004R09" type="column" n="R09">行<hi rend="small">フハ㆑</hi>醫<hi rend="small">ヲ</hi>猶<hi rend="small">ホ</hi>用<hi rend="small">ルカ㆑</hi>兵<hi rend="small">ヲ</hi>也非<hi rend="small">ス㆓</hi>會<hi rend="small">ルニ㆑</hi>之<hi rend="small">ニ</hi>以<hi rend="small">テ㆑</hi>意<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c004R10" type="column" n="R10">通<hi rend="small">スルニ㆑</hi>之<hi rend="small">ヲ㆑</hi>以<hi rend="small">テ㆑</hi>神<hi rend="small">ヲ</hi>未<hi rend="small">タ㆑</hi>易<hi rend="small">カラ㆑</hi>語<hi rend="small">リ㆑</hi>此<hi rend="small">ヲ</hi>昔<hi rend="small">シ</hi>趙括</ab>
+<ab xml:id="c004R11" type="column" n="R11">學<hi rend="small">フ㆓</hi>兵法<hi rend="small">ヲ㆒</hi>天下能<hi rend="small">ク</hi>無<hi rend="small">シ㆑</hi>當<hi rend="small">ルモノ</hi>與<hi rend="small">ト㆓</hi>父奢</ab>
+<ab xml:id="c004L01" type="column" n="L01">言<hi rend="small">フニ</hi>不<hi rend="small">㆑</hi>能難然<hi rend="small">モ</hi>不<hi rend="small">㆑</hi>以<hi rend="small">テ</hi>為<hi rend="small">㆓</hi><gap reason="illegible"/><gap reason="illegible"/>括</ab>
+<ab xml:id="c004L02" type="column" n="L02">將果<hi rend="small">シテ</hi>敗死<hi rend="small">ス</hi>何<hi rend="small">トナレハ</hi>者不<hi rend="small">ス㆑</hi>得<hi rend="small">㆓</hi>之<hi rend="small">ヲ</hi>心<hi rend="small">ニ㆒</hi>而</ab>
+<ab xml:id="c004L03" type="column" n="L03">應<hi rend="small">ス㆓</hi>之<hi rend="small">ヲ</hi>手<hi rend="small">ニ㆒</hi>所<hi rend="small">㆑</hi>用<hi rend="small">ル</hi>古人之糟粕</ab>
+<ab xml:id="c004L04" type="column" n="L04">耳<hi rend="small">ノミ</hi>丹溪能<hi rend="small">ク</hi>不<hi rend="small">㆑</hi>泥<hi rend="small">㆓</hi>陳迹<hi rend="small">ニ㆒</hi>而<hi rend="small">モ</hi>意會<hi rend="small">シ</hi></ab>
+<ab xml:id="c004L05" type="column" n="L05">神通<hi rend="small">ス</hi>故<hi rend="small">ニ</hi>多<hi rend="small">ク</hi>取<hi rend="small">ル㆑</hi>効<hi rend="small">ヲ</hi>然<hi rend="small">モ</hi>而人<hi rend="small">ノ</hi>生<hi rend="small">ノ</hi>所</ab>
+<ab xml:id="c004L06" type="column" n="L06">稟<hi rend="small">ル</hi>有<hi rend="small">リ㆓</hi>厚薄<hi rend="small">㆒</hi>風氣<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>南北<hi rend="small">㆒</hi>病狀</ab>
+<ab xml:id="c004L07" type="column" n="L07">有<hi rend="small">リ㆓</hi>千變萬化<hi rend="small">㆒</hi>之不同<hi rend="small">㆒</hi>後<hi rend="small">ノ</hi>之人</ab>
+<ab xml:id="c004L08" type="column" n="L08">未<hi rend="small">タ㆑</hi>得<hi rend="small">㆓</hi>其<hi rend="small">ノ</hi>心<hi rend="small">ヲ㆒</hi>然<hi rend="small">モ</hi>欲<hi rend="small">㆑</hi>效<hi rend="small">ント㆓</hi>顰<hi rend="small">ニ㆒</hi>吾<hi rend="small">レ</hi>恐<hi rend="small">ル</hi>醫</ab>
+<ab xml:id="c004L09" type="column" n="L09">案<hi rend="small">ニ</hi>亦<hi rend="small">タ</hi>陳迹<hi rend="small">ノミ</hi>耳醫者亦<hi rend="small">タ</hi>趙括<hi rend="small">ノミ</hi>耳</ab>
+<ab xml:id="c004L10" type="column" n="L10">可<hi rend="small">キ㆑</hi>不<hi rend="small">ル㆑</hi>慎哉侍御膺<hi rend="small">テ㆓</hi>　耳目之</ab>
+<ab xml:id="c004L11" type="column" n="L11">寄<hi rend="small">ニ㆒</hi>得<hi rend="small">テ</hi>以<hi rend="small">ヲ</hi>行<hi rend="small">㆓</hi>其<hi rend="small">ノ</hi>志<hi rend="small">ヲ㆒</hi>者而仁愛<hi rend="small">ノ</hi>之</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">心<hi rend="small">ノ</hi>猶<hi rend="small">シ</hi>波<hi rend="small">ノ</hi>及<hi rend="small">フ</hi>ヿ<hi rend="small">㆓</hi>於是<hi rend="small">ニ㆒</hi>則其大<hi rend="small">ナル</hi>者宜<hi rend="small">ク</hi></ab>
+<ab xml:id="c005R02" type="column" n="R02">何<hi rend="small">ン</hi>如<hi rend="small">ソヤ</hi>故郡守從<hi rend="small">テ</hi>而贊<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi>成<hi rend="small">ヲ㆒</hi>蓋<hi rend="small">シ</hi></ab>
+<ab xml:id="c005R03" type="column" n="R03">亦<hi rend="small">タ</hi>同<hi rend="small">スル㆓</hi>是<hi rend="small">ノ</hi>心<hi rend="small">ヲ㆒</hi>者<hi rend="small">ナリ</hi>是<hi rend="small">レ</hi>則<hi rend="small">チ</hi>世<hi rend="small">ノ</hi>之所<hi rend="small">㆓</hi>以<hi rend="small">ノ</hi></ab>
+<ab xml:id="c005R04" type="column" n="R04">望<hi rend="small">ム</hi>於諸公<hi rend="small">ヲ㆒</hi>者<hi rend="small">ナリ</hi>昔人<hi rend="small">ノ</hi>所<hi rend="small">㆑</hi>謂<hi rend="small">ル</hi>上醫<hi rend="small">ナル</hi></ab>
+<ab xml:id="c005R05" type="column" n="R05">者<hi rend="small">カ</hi>乎丹溪姓<hi rend="small">ハ</hi>朱名<hi rend="small">ハ</hi>彦修婺<hi rend="small">ノ</hi>人</ab>
+<ab xml:id="c005R06" type="column" n="R06">所<hi rend="small">㆑</hi>著<hi rend="small">ス</hi>有<hi rend="small">リ㆓</hi>格致餘論局方發揮</ab>
+<ab xml:id="c005R07" type="column" n="R07">醫要心要諸書<hi rend="small">㆒</hi>行<hi rend="small">ル㆓</hi>于世<hi rend="small">ニ㆒</hi>蓋<hi rend="small">シ</hi>儒</ab>
+<ab xml:id="c005R08" type="column" n="R08">醫<hi rend="small">ト</hi>云弘治十年丁巳冬十一</ab>
+<ab xml:id="c005R09" type="column" n="R09">月長至賜進士出身戶部主</ab>
+<ab xml:id="c005R10" type="column" n="R10">事東所居士張詡書<hi rend="small">ス㆓</hi>于小湖<hi rend="small">ノ</hi></ab>
+<ab xml:id="c005R11" type="column" n="R11">之看竹亭<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c005L01" type="column" n="L01">中風　一　傷風　二</ab>
+<ab xml:id="c005L02" type="column" n="L02">傷寒　三　濕<hi rend="small">シツ</hi>氣　四</ab>
+<ab xml:id="c005L03" type="column" n="L03">發熱　五　中酒　六</ab>
+<ab xml:id="c005L04" type="column" n="L04">虚損　七　吐血　八</ab>
+<ab xml:id="c005L05" type="column" n="L05">咳<hi rend="small">カイ</hi>嗽　九　痰<hi rend="small">タン</hi>飲<hi rend="small">イン</hi>　十</ab>
+<ab xml:id="c005L06" type="column" n="L06">噎<hi rend="small">ムナフサカリ</hi>塞　十一　翻胃　十二</ab>
+<ab xml:id="c005L07" type="column" n="L07">鼓脹　十三　水腫　十四</ab>
+<ab xml:id="c005L08" type="column" n="L08">泄<hi rend="small">イ</hi>瀉<hi rend="small">シヤ</hi>　十五　痢<hi rend="small">リ</hi>疾<hi rend="small">シツ</hi>　十六</ab>
+<ab xml:id="c005L09" type="column" n="L09">脾<hi rend="small">ヒ</hi>泄<hi rend="small">イ</hi>　十七　諸氣　十八</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">丹溪朱先生醫案卷上</ab>
+<ab xml:id="c006R02" type="column" n="R02">中風</ab>
+<ab xml:id="c006R03" type="column" n="R03">李眞一官患<hi rend="small">テ㆓</hi>中風<hi rend="small">ヲ㆒</hi>半身不<hi rend="small">㆑</hi>遂</ab>
+<ab xml:id="c006R04" type="column" n="R04">羌活愈風湯加<hi rend="small">テ㆓</hi>天麻荊芥</ab>
+<ab xml:id="c006R05" type="column" n="R05">姜一〻<hi rend="small">ヲ㆒</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c006R06" type="column" n="R06">吳能三官患<hi rend="small">㆓</hi>中風<hi rend="small">ヲ㆒</hi>卒<hi rend="small">ニ</hi>中昏<hi rend="small">シ</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆓</hi>人</ab>
+<ab xml:id="c006R07" type="column" n="R07">事<hi rend="small">ヲ㆒</hi>喎斜半身不<hi rend="small">㆑</hi>遂痰厥<hi rend="small">シ</hi>氣厥<hi rend="small">ス</hi></ab>
+<ab xml:id="c006R08" type="column" n="R08">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">ス㆓</hi>姜汁炒黄連<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c006R09" type="column" n="R09">羌活　麥門冬　姜蚕</ab>
+<ab xml:id="c006R10" type="column" n="R10">南星　荊芥　獨活</ab>
+<ab xml:id="c006R11" type="column" n="R11">姜汁　竹瀝　一小酒鍾</ab>
+<ab xml:id="c006L01" type="column" n="L01">姜晟廣信府<hi rend="small">ノ</hi>人年五十三歳好<hi rend="small">テ</hi>飲<hi rend="small">ム</hi></ab>
+<ab xml:id="c006L02" type="column" n="L02">酒<hi rend="small">ヲ</hi>患<hi rend="small">㆓</hi>中風<hi rend="small">ヲ㆒</hi>口喎斜<hi rend="small">ス</hi></ab>
+<ab xml:id="c006L03" type="column" n="L03">搜風湯内加姜制<hi rend="small">ノ</hi>黄連地龍</ab>
+<ab xml:id="c006L04" type="column" n="L04">全蝎　各八分　姜活荊芥　各一〻<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c006L05" type="column" n="L05"><unclear>兵</unclear>信常山縣<hi rend="small">ノ</hi>人年四十三歳患<hi rend="small">テ㆓</hi>中</ab>
+<ab xml:id="c006L06" type="column" n="L06">風<hi rend="small">ヲ㆒</hi>肚<hi rend="small">ハラ</hi>甚<hi rend="small">タ</hi>疼<hi rend="small">ミ</hi>口眼喎斜<hi rend="small">ス</hi></ab>
+<ab xml:id="c006L07" type="column" n="L07">蘇合香丸服之就<hi rend="small">チ</hi>愈<hi rend="small">ユ</hi>後<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>姜汁</ab>
+<ab xml:id="c006L08" type="column" n="L08">竹瀝<hi rend="small">ヲ㆒</hi>全愈</ab>
+<ab xml:id="c006L09" type="column" n="L09">徐浦二官<hi rend="small">ハ</hi>浦江縣<hi rend="small">ノ</hi>人好<hi rend="small">ミ㆑</hi>色<hi rend="small">ヲ</hi>妾四人</ab>
+<ab xml:id="c006L10" type="column" n="L10">有<hi rend="small">リ㆑</hi>色思<hi rend="small">フ㆓</hi>中風<hi rend="small">ヲ㆒</hi>四肢麻木<hi rend="small">シ</hi>無<hi rend="small">㆑</hi>力半身</ab>
+<ab xml:id="c006L11" type="column" n="L11">不<hi rend="small">㆑</hi>遂<hi rend="small">ハ</hi></ab>
+<ab xml:id="c006L12" type="column" n="L12">四物湯内<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>天麻苦參黄柏</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">知母麥門冬人參白术黄芩</ab>
+<ab xml:id="c007R02" type="column" n="R02">姜蚕地龍全蝎<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c007R03" type="column" n="R03">顧京一官<hi rend="small">ハ</hi>黄巖縣<hi rend="small">ノ</hi>人年三十三歳</ab>
+<ab xml:id="c007R04" type="column" n="R04">患<hi rend="small">テ㆓</hi>中風<hi rend="small">ヲ㆒</hi>半身不<hi rend="small">㆑</hi>遂背<hi rend="small">カ</hi>如<hi rend="small">シ㆓</hi>角弓<hi rend="small">ノ</hi>反張<hi rend="small">スルカ㆒</hi></ab>
+<ab xml:id="c007R05" type="column" n="R05">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>麥門冬　川芎</ab>
+<ab xml:id="c007R06" type="column" n="R06">當歸　各一分　天麻　羌活　黄芩</ab>
+<ab xml:id="c007R07" type="column" n="R07">姜制黄連　各七分　荊芥　烏藥</ab>
+<ab xml:id="c007R08" type="column" n="R08">各五分<hi rend="small">ヲ</hi>　數十貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c007R09" type="column" n="R09">兵敏六官<hi rend="small">ハ</hi>江西樟樹鎭<hi rend="small">ノ</hi>人年<hi rend="small">ナリ</hi>三十</ab>
+<ab xml:id="c007R10" type="column" n="R10">六歳患<hi rend="small">テ㆓</hi>中風<hi rend="small">ヲ㆒</hi>四肢如<hi rend="small">シ㆑</hi>癱<hi rend="small">ルカ</hi>此<hi rend="small">ノ</hi>人好<hi rend="small">ミ㆑</hi>色<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c007R11" type="column" n="R11">從<hi rend="small">リ㆑</hi>幼<hi rend="small">ヲサナキ</hi>做<hi rend="small">㆓</hi>買賣<hi rend="small">ヲ㆒</hi>有<hi rend="small">リ㆓</hi>外事<hi rend="small">㆒</hi></ab>
+<ab xml:id="c007R12" type="column" n="R12">二陳與<hi rend="small">㆓</hi>四物湯<hi rend="small">㆒</hi>内<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>人參</ab>
+<ab xml:id="c007L01" type="column" n="L01">黄芪　白术　麥門冬　姜汁</ab>
+<ab xml:id="c007L02" type="column" n="L02">竹瀝<hi rend="small">ヲ㆒</hi>百十貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c007L03" type="column" n="L03">周忠信患<hi rend="small">㆓</hi>中風<hi rend="small">ヲ㆒</hi>頭疼<hi rend="small">コト</hi>如<hi rend="small">シ㆑</hi>破<hi rend="small">ルカ</hi>言語蹇</ab>
+<ab xml:id="c007L04" type="column" n="L04">澁<hi rend="small">ス</hi></ab>
+<ab xml:id="c007L05" type="column" n="L05">小續命湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>防已　肉桂　黄</ab>
+<ab xml:id="c007L06" type="column" n="L06">芩　杏仁去<hi rend="small">ル㆓</hi>皮尖<hi rend="small">ヲ㆒</hi>　芍藥　甘艸</ab>
+<ab xml:id="c007L07" type="column" n="L07">芎窮　麻黄去<hi rend="small">リ㆓</hi>根節<hi rend="small">ヲ㆒</hi>　人參　防</ab>
+<ab xml:id="c007L08" type="column" n="L08">風一兩半去<hi rend="small">㆓</hi>蘆<hi rend="small">ヲ㆒</hi>　羌活　附子炮<hi rend="small">シ</hi>去<hi rend="small">リ㆓</hi>皮臍<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c007L09" type="column" n="L09">水二鍾棗二箇<hi rend="small">ヲ</hi>食前<hi rend="small">ニ</hi>服<hi rend="small">セシム</hi></ab>
+<ab xml:id="c007L10" type="column" n="L10">方延一官年二十九歳好<hi rend="small">ム㆑</hi>色<hi rend="small">ヲ</hi>患<hi rend="small">テ㆓</hi>中</ab>
+<ab xml:id="c007L11" type="column" n="L11">風<hi rend="small">ヲ㆒</hi>四肢倶麻<hi rend="small">ス</hi></ab>
+<ab xml:id="c007L12" type="column" n="L12">烏藥順氣散<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　人參　白术</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">麥門冬　川芎　當歸<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c008R02" type="column" n="R02">陶文三官五十六歳患<hi rend="small">フ㆓</hi>中風<hi rend="small">ヲ㆒</hi>滿身</ab>
+<ab xml:id="c008R03" type="column" n="R03">如<hi rend="small">㆑</hi>刺<hi rend="small">サスカ</hi>疼<hi rend="small">ス</hi></ab>
+<ab xml:id="c008R04" type="column" n="R04">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　防風　荊芥　蟬</ab>
+<ab xml:id="c008R05" type="column" n="R05">殻　麥門冬　蔓荊子<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c008R06" type="column" n="R06">王從一官年四十二歳十指盡<hi rend="small">コトク</hi>麻<hi rend="small">ス</hi></ab>
+<ab xml:id="c008R07" type="column" n="R07">日<hi rend="small">ニ</hi>從<hi rend="small">テ</hi>麻<hi rend="small">ス</hi>乃<hi rend="small">チ</hi>氣虚<hi rend="small">ノ</hi>症<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c008R08" type="column" n="R08">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>木香　附子各半</ab>
+<ab xml:id="c008R09" type="column" n="R09">分<hi rend="small">ヲ㆒</hi>服<hi rend="small">セシメテ㆑</hi>之愈<hi rend="small">ユ</hi>又加<hi rend="small">㆓</hi>　麥門冬　羌活</ab>
+<ab xml:id="c008R10" type="column" n="R10">防風　烏藥<hi rend="small">ヲ㆒</hi>服<hi rend="small">セシメテ㆑</hi>之全<hi rend="small">ク</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c008R11" type="column" n="R11">汪文常年四十六歳患<hi rend="small">テ㆓</hi>中風<hi rend="small">ヲ㆒</hi>偏枯</ab>
+<ab xml:id="c008L01" type="column" n="L01">四肢不隨<hi rend="small">ハ</hi>手足攣拳<hi rend="small">ス</hi></ab>
+<ab xml:id="c008L02" type="column" n="L02">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　防風　虎脛骨</ab>
+<ab xml:id="c008L03" type="column" n="L03">當歸　杜仲　川牛膝　川續</ab>
+<ab xml:id="c008L04" type="column" n="L04">斷　金毛狗脊　川巴戟</ab>
+<ab xml:id="c008L05" type="column" n="L05">石斛　各一分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c008L06" type="column" n="L06">吉清一官年三十七歳乃<hi rend="small">チ</hi>匠者<hi rend="small">ナリ</hi>勤<hi rend="small">ム㆓</hi></ab>
+<ab xml:id="c008L07" type="column" n="L07">於工弌<hi rend="small">㆒ヲ</hi>能<hi rend="small">ク</hi>飲<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>中風頭目眩暈<hi rend="small">ス</hi></ab>
+<ab xml:id="c008L08" type="column" n="L08">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>防風　羌活　當歸</ab>
+<ab xml:id="c008L09" type="column" n="L09">芍藥　人參　白术　黄連</ab>
+<ab xml:id="c008L10" type="column" n="L10">甘蔗汁　姜汁製<hi rend="small">ノ</hi>熟地黄</ab>
+<ab xml:id="c008L11" type="column" n="L11">川芎<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c008L12" type="column" n="L12">胡清年三十六歳平日好<hi rend="small">テ</hi>飲<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>大<hi rend="small">ニ</hi></ab>
+<ab xml:id="c008L13" type="column" n="L13">醉<hi rend="small">テ</hi>一時<hi rend="small">ニ</hi>暈倒<hi rend="small">シ</hi>手足倶<hi rend="small">ニ</hi>麻痺<hi rend="small">ス</hi>用<hi rend="small">ルニ㆓</hi></ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">黄芪　一兩　天麻　五分</ab>
+<ab xml:id="c009R02" type="column" n="R02">甘蔗汁　半盞</ab>
+<ab xml:id="c009R03" type="column" n="R03">時付三官患<hi rend="small">フ㆓</hi>中風<hi rend="small">ヲ㆒</hi>雙眼合閉<hi rend="small">シ</hi>暈倒<hi rend="small">シ</hi></ab>
+<ab xml:id="c009R04" type="column" n="R04">不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆑</hi>人<hi rend="small">ヲ</hi>子也<hi rend="small">タ</hi>不<hi rend="small">㆑</hi>識<hi rend="small">ラ</hi></ab>
+<ab xml:id="c009R05" type="column" n="R05">四君子<hi rend="small">ノ</hi>湯内竹瀝姜汁二合<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c009R06" type="column" n="R06">劉士付患<hi rend="small">フ㆓</hi>中風<hi rend="small">ヲ㆒</hi>卒暴<hi rend="small">ニ</hi>涎流<hi rend="small">レ</hi>氣閉牙</ab>
+<ab xml:id="c009R07" type="column" n="R07">關緊急<hi rend="small">ニシテ</hi>眼目上<hi rend="small">エ</hi>倶<hi rend="small">ニ</hi>被<hi rend="small">シ㆑</hi>損<hi rend="small">セ</hi>傷<hi rend="small">テ㆑</hi>風<hi rend="small">ニ㆒</hi>掐<hi rend="small">スルニ</hi></ab>
+<ab xml:id="c009R08" type="column" n="R08">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　白芷　天南星</ab>
+<ab xml:id="c009R09" type="column" n="R09">甜葶藶　姜汁竹瀝<hi rend="small">ヲ㆒</hi>二合服<hi rend="small">セシメ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c009R10" type="column" n="R10">金當七官患<hi rend="small">㆓</hi>中風<hi rend="small">ヲ㆒</hi>攻<hi rend="small">メ㆓</hi>注<hi rend="small">キ</hi>四肢<hi rend="small">ヲ㆒</hi>骨節</ab>
+<ab xml:id="c009R11" type="column" n="R11">疼<hi rend="small">ミ</hi>遍身麻木<hi rend="small">シ</hi>語言蹇澁<hi rend="small">ス</hi></ab>
+<ab xml:id="c009R12" type="column" n="R12">二陳湯加<hi rend="small">㆓</hi>　姜活　姜蚕</ab>
+<ab xml:id="c009L01" type="column" n="L01">枳殻　麻黄去<hi rend="small">リ㆓</hi>節<hi rend="small">ヲ㆒</hi>　桔梗</ab>
+<ab xml:id="c009L02" type="column" n="L02"><gap reason="illegible"/>藥<hi rend="small">ヲ</hi>服<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c009L03" type="column" n="L03">孫丈正年六十一歳患<hi rend="small">フ㆓</hi>中風<hi rend="small">ヲ㆒</hi>手足</ab>
+<ab xml:id="c009L04" type="column" n="L04">癱瘓<hi rend="small">シ</hi>痰壅<hi rend="small">リ</hi>盛頭眩<hi rend="small">ス</hi></ab>
+<ab xml:id="c009L05" type="column" n="L05">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　南星　姜汁</ab>
+<ab xml:id="c009L06" type="column" n="L06">竹瀝<hi rend="small">ヲ㆒</hi>服<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c009L07" type="column" n="L07">涂太一官年二十三歳患<hi rend="small">テ㆓</hi>中風<hi rend="small">ヲ㆒</hi>一</ab>
+<ab xml:id="c009L08" type="column" n="L08">時暈倒<hi rend="small">シ</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆑</hi>人<hi rend="small">ヲ</hi>母<hi rend="small">モ</hi>也不<hi rend="small">㆑</hi>識<hi rend="small">ラ</hi></ab>
+<ab xml:id="c009L09" type="column" n="L09">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　南星　當歸</ab>
+<ab xml:id="c009L10" type="column" n="L10">芍藥　黄芪　姜制<hi rend="small">ノ</hi>熟地黄<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c009L11" type="column" n="L11">宗京舍年二十九歳患<hi rend="small">テ㆓</hi>中風<hi rend="small">ヲ㆒</hi>四肢</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01"><gap reason="illegible"/>麻目<hi rend="small">レ</hi>雙足難<hi rend="small">シ㆑</hi>行<hi rend="small">テ</hi></ab>
+<ab xml:id="c010R02" type="column" n="R02">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>當歸　人參　麥門</ab>
+<ab xml:id="c010R03" type="column" n="R03">冬　黄柏　杜仲　川牛膝</ab>
+<ab xml:id="c010R04" type="column" n="R04">白术<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c010R05" type="column" n="R05">何登患<hi rend="small">テ㆓</hi>中風<hi rend="small">ヲ㆒</hi>四肢不<hi rend="small">フ㆑</hi>知<hi rend="small">ラ㆓</hi>痛痒<hi rend="small">ヲ㆒</hi>木<hi rend="small">ス</hi>乃</ab>
+<ab xml:id="c010R06" type="column" n="R06">氣虚<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c010R07" type="column" n="R07">大劑四君子湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　天麻　麥</ab>
+<ab xml:id="c010R08" type="column" n="R08">門冬　八分　黄芪　當歸身<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c010R09" type="column" n="R09">穆林年五十四歳患<hi rend="small">ヘ㆓</hi>中風<hi rend="small">ヲ㆒</hi>併<hi rend="small">ス㆓</hi>小腸</ab>
+<ab xml:id="c010R10" type="column" n="R10">疝氣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c010R11" type="column" n="R11">二陳湯加<hi rend="small">㆓</hi>　呉茱萸　胡蘆芭</ab>
+<ab xml:id="c010R12" type="column" n="R12">小茴香　熟地黄　各一分<hi rend="small">㆒</hi></ab>
+<ab xml:id="c010L01" type="column" n="L01">○傷風　二</ab>
+<ab xml:id="c010L02" type="column" n="L02">一人黒色<hi rend="small">ニテ</hi>能<hi rend="small">ク</hi>飲<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>患<hi rend="small">フ㆓</hi>傷風<hi rend="small">ヲ㆒</hi>頭疼<hi rend="small">シ</hi>身</ab>
+<ab xml:id="c010L03" type="column" n="L03">疼<hi rend="small">シ</hi>如<hi rend="small">シ㆓</hi>火<hi rend="small">ノ</hi>熱<hi rend="small">ルカ㆒</hi>骨疼<hi rend="small">テ</hi>無<hi rend="small">ク㆑</hi>比<hi rend="small">タクヒ</hi>不<hi rend="small">㆑</hi>喫<hi rend="small">ハ㆑</hi>飯<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c010L04" type="column" n="L04">人參敗毒散<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>乾葛<hi rend="small">ヲ㆒</hi>解<hi rend="small">ス㆓</hi>酒毒<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c010L05" type="column" n="L05">金得年三十八歳面<hi rend="small">ノ</hi>色青白<hi rend="small">ニシテ</hi>傷風</ab>
+<ab xml:id="c010L06" type="column" n="L06">身熱<hi rend="small">シ</hi>大便不<hi rend="small">㆑</hi>通<hi rend="small">セ</hi></ab>
+<ab xml:id="c010L07" type="column" n="L07">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　羌活　枳殻</ab>
+<ab xml:id="c010L08" type="column" n="L08">桃仁　麻子仁　各八九分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c010L09" type="column" n="L09">盧正一官年四十五歳患<hi rend="small">ヘ㆓</hi>傷風<hi rend="small">ヲ㆒</hi>腰</ab>
+<ab xml:id="c010L10" type="column" n="L10">疼<hi rend="small">ミ</hi>身熱<hi rend="small">シ</hi>飲<hi rend="small">フ㆑</hi>水<hi rend="small">ヲ</hi>不<hi rend="small">㆑</hi>絶</ab>
+<ab xml:id="c010L11" type="column" n="L11">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　杜仲　牛膝</ab>
+<ab xml:id="c010L12" type="column" n="L12">天花粉　連翹　乾葛<hi rend="small">ヲ㆒</hi></ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">王成三官患<hi rend="small">フ㆓</hi>傷風<hi rend="small">ヲ㆒</hi>腹<hi rend="small">ヲ</hi>瀉<hi rend="small">ル</hi>ヿ百二十來</ab>
+<ab xml:id="c011R02" type="column" n="R02">度　五苓散<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　白术三分　前胡</ab>
+<ab xml:id="c011R03" type="column" n="R03">八分　羌活四分　蒼术二分　神麴炒一分</ab>
+<ab xml:id="c011R04" type="column" n="R04">方愷三官患<hi rend="small">ヘ㆓</hi>傷風<hi rend="small">ヲ㆒</hi>心痛<hi rend="small">ス</hi></ab>
+<ab xml:id="c011R05" type="column" n="R05">敗毒散<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　山梔子炒九分</ab>
+<ab xml:id="c011R06" type="column" n="R06">白芍藥一分半　草豆蔲一分半</ab>
+<ab xml:id="c011R07" type="column" n="R07">木香隈一分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c011R08" type="column" n="R08">祝頭一官患<hi rend="small">フ㆓</hi>傷風<hi rend="small">ヲ㆒</hi>小便白濁<hi rend="small">ニシテ</hi>無<hi rend="small">シ㆑</hi>度</ab>
+<ab xml:id="c011R09" type="column" n="R09">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　知母　黄柏</ab>
+<ab xml:id="c011R10" type="column" n="R10">白术　白芍藥　當歸各々一分</ab>
+<ab xml:id="c011R11" type="column" n="R11">連肉去<hi rend="small">リ㆓</hi>心皮<hi rend="small">㆒</hi>一分　秋石八分</ab>
+<ab xml:id="c011L01" type="column" n="L01">○傷寒　三</ab>
+<ab xml:id="c011L02" type="column" n="L02">黄進年五十六歳好<hi rend="small">テ</hi>飲<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c011L03" type="column" n="L03"><gap reason="illegible"/>熱<hi rend="small">シ</hi>口乾<hi rend="small">キ</hi>似<hi rend="small">タリ㆓</hi>火燒<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c011L04" type="column" n="L04">補中益氣湯内　雞矩子八九分</ab>
+<ab xml:id="c011L05" type="column" n="L05">甘蔗汁二合　芍藥　地黄</ab>
+<ab xml:id="c011L06" type="column" n="L06">當歸　川芎各々一錢服<hi rend="small">テ㆑</hi>之効<hi rend="small">アリ</hi></ab>
+<ab xml:id="c011L07" type="column" n="L07">李謹三官年三十四歳患<hi rend="small">㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發</ab>
+<ab xml:id="c011L08" type="column" n="L08">熱<hi rend="small">シ</hi>身如<hi rend="small">㆓</hi>蒙<hi rend="small">ルカ</hi>刺痛<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c011L09" type="column" n="L09">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　生地黄　紅萃各八分</ab>
+<ab xml:id="c011L10" type="column" n="L10">人參　白术　黄芪<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c011L11" type="column" n="L11">馬敬二官患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>身痒<hi rend="small">シ</hi></ab>
+<ab xml:id="c011L12" type="column" n="L12">小柴胡湯内<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　紫浮萍</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">川芎　當歸　芍藥　熟地黄</ab>
+<ab xml:id="c012R02" type="column" n="R02">杜丹皮<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c012R03" type="column" n="R03">呉虎年六十三歳患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>頭</ab>
+<ab xml:id="c012R04" type="column" n="R04">疼<hi rend="small">ミ</hi>泄瀉<hi rend="small">スル</hi>ヿ一日一夜<hi rend="small">ニ</hi>二三十度</ab>
+<ab xml:id="c012R05" type="column" n="R05">五苓散<hi rend="small">ノ</hi>内<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　白术　神麴</ab>
+<ab xml:id="c012R06" type="column" n="R06">芍藥　砂仁各一分<hi rend="small">㆒</hi>服<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c012R07" type="column" n="R07">朱寛年四十二歳患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>肚腹疼</ab>
+<ab xml:id="c012R08" type="column" n="R08">痛<hi rend="small">シ</hi>發熱如<hi rend="small">シ㆑</hi>火<hi rend="small">ノ</hi></ab>
+<ab xml:id="c012R09" type="column" n="R09">人參養胃湯<hi rend="small">ノ</hi>内<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　柴胡</ab>
+<ab xml:id="c012R10" type="column" n="R10">煨姜　乾姜<hi rend="small">ヲ㆒</hi>服<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c012R11" type="column" n="R11">姜連一官患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>腰疼<hi rend="small">ミ</hi>左<hi rend="small">ノ</hi>脚似<hi rend="small">タリ㆑</hi>氷<hi rend="small">ニ</hi></ab>
+<ab xml:id="c012L01" type="column" n="L01">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　五味子　二十粒</ab>
+<ab xml:id="c012L02" type="column" n="L02">黄柏　杜仲　牛膝<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c012L03" type="column" n="L03">唐敬三官患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>心疼<hi rend="small">ス</hi></ab>
+<ab xml:id="c012L04" type="column" n="L04">人參養胃湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　白芍　砂仁</ab>
+<ab xml:id="c012L05" type="column" n="L05">草豆蔲各一分<hi rend="small">㆒</hi>服<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c012L06" type="column" n="L06">邵瑤一官患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>胸疼痛<hi rend="small">スル</hi>ヿ如<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c012L07" type="column" n="L07">刀刺<hi rend="small">スカ㆒</hi>小腸<hi rend="small">ノ</hi>經<hi rend="small">ナリ</hi>也</ab>
+<ab xml:id="c012L08" type="column" n="L08">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　木通　前胡</ab>
+<ab xml:id="c012L09" type="column" n="L09">燈心<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c012L10" type="column" n="L10">劉光澤年七十一歳患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi></ab>
+<ab xml:id="c012L11" type="column" n="L11">四肢冷<hi rend="small">キ</hi>如<hi rend="small">シ㆑</hi>氷<hi rend="small">ノ</hi></ab>
+<ab xml:id="c012L12" type="column" n="L12">局方不換金正氣散<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　五味</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">子　黄芪　人參　白术</ab>
+<ab xml:id="c013R02" type="column" n="R02">當歸身<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c013R03" type="column" n="R03">顧曾八官年五十二歳患<hi rend="small">テ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>偏</ab>
+<ab xml:id="c013R04" type="column" n="R04"><gap reason="illegible"/>四肢不<hi rend="small">㆑</hi>隨<hi rend="small">ハ</hi>手足攣拳<hi rend="small">ス</hi></ab>
+<ab xml:id="c013R05" type="column" n="R05">濟生方<hi rend="small">ノ</hi>内虎酒加<hi rend="small">フ㆓</hi>　石斛</ab>
+<ab xml:id="c013R06" type="column" n="R06">石榴葉　防風　虎脛骨</ab>
+<ab xml:id="c013R07" type="column" n="R07">當歸　茵芋葉　杜仲</ab>
+<ab xml:id="c013R08" type="column" n="R08">川牛膝　芎窮　苦參</ab>
+<ab xml:id="c013R09" type="column" n="R09">蒼术　木通　金毛狗脊<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c013R10" type="column" n="R10">呉支七官年患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱如<hi rend="small">ク㆑</hi>火<hi rend="small">ノ</hi>口乾<hi rend="small">キ</hi></ab>
+<ab xml:id="c013R11" type="column" n="R11">欲<hi rend="small">ス㆑</hi>飲<hi rend="small">ン㆑</hi>水<hi rend="small">ヲ</hi>　小柴胡湯<hi rend="small">ニ</hi>去<hi rend="small">リ㆓</hi>半夏<hi rend="small">ヲ㆒</hi>加<hi rend="small">フ㆓</hi>乾</ab>
+<ab xml:id="c013R12" type="column" n="R12">葛　桔梗　砂仁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c013L01" type="column" n="L01">周虎年二十七歳患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>脇<hi rend="small">ニテ</hi>痛<hi rend="small">ム</hi></ab>
+<ab xml:id="c013L02" type="column" n="L02">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　枳殻　香附</ab>
+<ab xml:id="c013L03" type="column" n="L03">乾葛　砂仁　桔梗<hi rend="small">㆒</hi></ab>
+<ab xml:id="c013L04" type="column" n="L04">羅光遠年六十三歳患<hi rend="small">㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱</ab>
+<ab xml:id="c013L05" type="column" n="L05">四肢不<hi rend="small">㆑</hi>隨<hi rend="small">ハ</hi>　補中益氣湯<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c013L06" type="column" n="L06">周本道年三十七歳患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>頭疼<hi rend="small">ミ</hi></ab>
+<ab xml:id="c013L07" type="column" n="L07">略<hi rend="small">ホ</hi>ヽ惡寒<hi rend="small">ス</hi></ab>
+<ab xml:id="c013L08" type="column" n="L08">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　人參　白术</ab>
+<ab xml:id="c013L09" type="column" n="L09">川芎　當歸　白芷<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c013L10" type="column" n="L10">項大一官年二十九歳患<hi rend="small">㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>頭</ab>
+<ab xml:id="c013L11" type="column" n="L11">疼<hi rend="small">ミ</hi>脇疼<hi rend="small">ミ</hi>四肢疼痛<hi rend="small">シ</hi>胸脇疼<hi rend="small">テ</hi>不<hi rend="small">㆑</hi>止</ab>
+<ab xml:id="c013L12" type="column" n="L12">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　羌活　桔梗</ab>
+<ab xml:id="c013L13" type="column" n="L13">香附　枳殻<hi rend="small">ヲ㆒</hi>病愈<hi rend="small">ユ</hi></ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">許祖一官年二十一歳患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>頭</ab>
+<ab xml:id="c014R02" type="column" n="R02">疼<hi rend="small">ミ</hi>發熱<hi rend="small">シ</hi>自汗<hi rend="small">シ</hi>連<hi rend="small">シキリニ</hi>腰<hi rend="small">シ</hi>疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c014R03" type="column" n="R03">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　枳殻　白术</ab>
+<ab xml:id="c014R04" type="column" n="R04">香附　木通<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c014R05" type="column" n="R05">高陽三官年四十五歳患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>脇</ab>
+<ab xml:id="c014R06" type="column" n="R06">疼<hi rend="small">ミ</hi>膀疼<hi rend="small">ハ</hi></ab>
+<ab xml:id="c014R07" type="column" n="R07">香蘇湯内加<hi rend="small">㆓</hi>　人參　柴胡</ab>
+<ab xml:id="c014R08" type="column" n="R08">桔梗　香附　黄芩<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c014R09" type="column" n="R09">温盛三官傷寒頭疼似<hi rend="small">テ㆑</hi>瘧<hi rend="small">ニ</hi>膀疼<hi rend="small">ハ</hi></ab>
+<ab xml:id="c014R10" type="column" n="R10">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　草菓　柴胡</ab>
+<ab xml:id="c014R11" type="column" n="R11">川芎　青皮　白芷各々等分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c014L01" type="column" n="L01">浦海二官患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>頭疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c014L02" type="column" n="L02">人參養胃湯<hi rend="small">ニテ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c014L03" type="column" n="L03">梁本一官患<hi rend="small">㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>脇胸疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c014L04" type="column" n="L04">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　木通　枳殻</ab>
+<ab xml:id="c014L05" type="column" n="L05">薏苡仁　香附　芍藥<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c014L06" type="column" n="L06">張忠三官患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>通身疼<hi rend="small">ミ</hi>頭疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c014L07" type="column" n="L07">參蘇飲<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　白芷　升麻</ab>
+<ab xml:id="c014L08" type="column" n="L08">蒼术　酒黄芩　等分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c014L09" type="column" n="L09">張氏一官患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>頭疼<hi rend="small">ミ</hi>四肢</ab>
+<ab xml:id="c014L10" type="column" n="L10">骨痛<hi rend="small">ム</hi></ab>
+<ab xml:id="c014L11" type="column" n="L11">人參養胃湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　枳殻　桔梗<hi rend="small">ヲ㆒</hi></ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">任本三官患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>四肢倦怠<hi rend="small">ス</hi></ab>
+<ab xml:id="c015R02" type="column" n="R02">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>柴胡黄芩<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c015R03" type="column" n="R03">林信一官患<hi rend="small">テ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">ス</hi></ab>
+<ab xml:id="c015R04" type="column" n="R04">補中益氣湯<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c015R05" type="column" n="R05">曹九三官患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>腰<hi rend="small">シ</hi>肚<hi rend="small">ヲ</hi>疼痛<hi rend="small">ス</hi></ab>
+<ab xml:id="c015R06" type="column" n="R06">人參養胃湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　杜仲　姜汁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c015R07" type="column" n="R07">服<hi rend="small">スル㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c015R08" type="column" n="R08">呉中六患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>雙足攣拳<hi rend="small">シ</hi>寸歩</ab>
+<ab xml:id="c015R09" type="column" n="R09">難<hi rend="small">シ㆑</hi>行<hi rend="small">キ</hi></ab>
+<ab xml:id="c015R10" type="column" n="R10">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　黄柏知母<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c015L01" type="column" n="L01">施宗一官患<hi rend="small">テ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>連夜飲<hi rend="small">フ㆑</hi>水<hi rend="small">ヲ</hi>大碗</ab>
+<ab xml:id="c015L02" type="column" n="L02">十數碗</ab>
+<ab xml:id="c015L03" type="column" n="L03">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　天花粉</ab>
+<ab xml:id="c015L04" type="column" n="L04">乾葛<hi rend="small">ヲ㆒</hi>愈</ab>
+<ab xml:id="c015L05" type="column" n="L05">胡文虎三十五歳好<hi rend="small">ム㆓</hi>男色<hi rend="small">ヲ㆒</hi>患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c015L06" type="column" n="L06">發熱<hi rend="small">シ</hi>四肢無<hi rend="small">ク㆑</hi>力<hi rend="small">ヲ</hi>兩膀酸疼<hi rend="small">ス</hi></ab>
+<ab xml:id="c015L07" type="column" n="L07">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　四物湯　人參</ab>
+<ab xml:id="c015L08" type="column" n="L08">白术<hi rend="small">ヲ</hi>服<hi rend="small">テ㆑</hi>之愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c015L09" type="column" n="L09">言乘安年五十五歳患<hi rend="small">テ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi></ab>
+<ab xml:id="c015L10" type="column" n="L10">四肢厥冷<hi rend="small">ス</hi></ab>
+<ab xml:id="c015L11" type="column" n="L11">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　五味子</ab>
+<ab xml:id="c015L12" type="column" n="L12">木香　麥門冬　丁香七箇<hi rend="small">ヲ</hi></ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">孔士能患<hi rend="small">テ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>四肢無<hi rend="small">㆑</hi>力腰</ab>
+<ab xml:id="c016R02" type="column" n="R02">疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c016R03" type="column" n="R03">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　白术　黄芪<hi rend="small">㆒</hi></ab>
+<ab xml:id="c016R04" type="column" n="R04">五味子　天花粉　乾葛<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c016R05" type="column" n="R05">曹江患<hi rend="small">テ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>氣喘<hi rend="small">キ</hi>咳嗽<hi rend="small">シ</hi>有<hi rend="small">リ㆑</hi>痰</ab>
+<ab xml:id="c016R06" type="column" n="R06">參蘇飲<hi rend="small">ニ</hi>減去<hi rend="small">シ㆓</hi>紫蘇<hi rend="small">ヲ㆒</hi>加<hi rend="small">フ</hi>　麥門冬</ab>
+<ab xml:id="c016R07" type="column" n="R07">天門冬　貝母　款花　白术</ab>
+<ab xml:id="c016R08" type="column" n="R08">各々等分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c016R09" type="column" n="R09">丘虎年三十六歳患<hi rend="small">フ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>咳嗽夜<hi rend="small">ニ</hi></ab>
+<ab xml:id="c016R10" type="column" n="R10">發<hi rend="small">リ</hi>晝<hi rend="small">ヒル</hi>可<hi rend="small">ヨシ</hi>作<hi rend="small">シ㆓</hi>陰虚<hi rend="small">ト㆒</hi>治<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c016R11" type="column" n="R11">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　天門冬</ab>
+<ab xml:id="c016R12" type="column" n="R12">麥門冬　當歸身　五味子十</ab>
+<ab xml:id="c016L01" type="column" n="L01">五粒　貝母<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c016L02" type="column" n="L02">許記年三十九歳患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>狂</ab>
+<ab xml:id="c016L03" type="column" n="L03">言<hi rend="small">シ</hi>譫語<hi rend="small">ス</hi></ab>
+<ab xml:id="c016L04" type="column" n="L04">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　黄連　人參</ab>
+<ab xml:id="c016L05" type="column" n="L05">白术　生甘草<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c016L06" type="column" n="L06">高遠年六十一歳患<hi rend="small">ヘ㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>腰</ab>
+<ab xml:id="c016L07" type="column" n="L07">疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c016L08" type="column" n="L08">人參養胃湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　木香白芍藥<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c016L09" type="column" n="L09">方述年四十九歳患<hi rend="small">㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>胸<hi rend="small">モ</hi>熱<hi rend="small">シ</hi>口</ab>
+<ab xml:id="c016L10" type="column" n="L10">乾<hi rend="small">キ</hi>大便泄瀉<hi rend="small">スル</hi>ヿ日數十次</ab>
+<ab xml:id="c016L11" type="column" n="L11">五苓散<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　白术　神麴</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">白芍　麥門　乾葛</ab>
+<ab xml:id="c017R02" type="column" n="R02">五味子<hi rend="small">ヲ㆒</hi>　服<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c017R03" type="column" n="R03">毛能三官患<hi rend="small">㆓</hi>傷寒<hi rend="small">ヲ㆒</hi>足冷<hi rend="small">テ</hi>到<hi rend="small">ル㆑</hi>膝<hi rend="small">ニ</hi></ab>
+<ab xml:id="c017R04" type="column" n="R04">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　五味子</ab>
+<ab xml:id="c017R05" type="column" n="R05">人參　一錢半<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c017R06" type="column" n="R06">○濕氣　四</ab>
+<ab xml:id="c017R07" type="column" n="R07">三宗一官患<hi rend="small">テ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>兩膀疼<hi rend="small">ミ</hi>難<hi rend="small">ク㆑</hi>行<hi rend="small">キ</hi>腰</ab>
+<ab xml:id="c017R08" type="column" n="R08">疼<hi rend="small">ミ</hi>小便中有<hi rend="small">リ㆓</hi>白濁<hi rend="small">㆒</hi></ab>
+<ab xml:id="c017R09" type="column" n="R09">滲濕湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　人參　白术</ab>
+<ab xml:id="c017R10" type="column" n="R10">木通　澤瀉　防已　蒼术</ab>
+<ab xml:id="c017R11" type="column" n="R11">甘艸　黄柏　知母　牡蠣</ab>
+<ab xml:id="c017R12" type="column" n="R12">龜板　當歸　芍藥</ab>
+<ab xml:id="c017L01" type="column" n="L01">熟地黄各一匁<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c017L02" type="column" n="L02">許正一官患<hi rend="small">㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>腰似<hi rend="small">タリ㆑</hi>折<hi rend="small">ル</hi>ヽ<hi rend="small">ニ</hi>膀<hi rend="small">ヲ</hi>似<hi rend="small">テ㆓</hi>氷<hi rend="small">ノ</hi></ab>
+<ab xml:id="c017L03" type="column" n="L03">冷<hi rend="small">キニ㆒</hi>無<hi rend="small">㆑</hi>力</ab>
+<ab xml:id="c017L04" type="column" n="L04">除濕湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　附子　半夏</ab>
+<ab xml:id="c017L05" type="column" n="L05">厚朴　蒼术　木香　陳皮</ab>
+<ab xml:id="c017L06" type="column" n="L06">白茯苓　甘草　牛膝　杜仲</ab>
+<ab xml:id="c017L07" type="column" n="L07">酒黄芩　猪苓　澤瀉　黄柏</ab>
+<ab xml:id="c017L08" type="column" n="L08">知母各一錢<hi rend="small">ヲ㆒</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c017L09" type="column" n="L09">高廣一官患<hi rend="small">㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>背間身體如<hi rend="small">シ㆑</hi>負<hi rend="small">フカ</hi></ab>
+<ab xml:id="c017L10" type="column" n="L10">有<hi rend="small">ヲ㆓</hi>二百斤之重<hi rend="small">サ㆒</hi></ab>
+<ab xml:id="c017L11" type="column" n="L11">茯苓白术湯　茯苓　白术</ab>
+<ab xml:id="c017L12" type="column" n="L12">乾姜　甘草　去<hi rend="small">リ㆓</hi>桂心<hi rend="small">ヲ㆒</hi>加<hi rend="small">フ㆓</hi>澤瀉</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">猪苓　酒黄芩　木通</ab>
+<ab xml:id="c018R02" type="column" n="R02">蒼术<hi rend="small">ヲ㆒</hi>　服<hi rend="small">テ㆑</hi>之愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c018R03" type="column" n="R03">童戌二官患<hi rend="small">フ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>肚腹中去<hi rend="small">㆓</hi>千百</ab>
+<ab xml:id="c018R04" type="column" n="R04">箇屁<hi rend="small">ヲ㆒</hi>腰<hi rend="small">シ</hi>疼<hi rend="small">ミ</hi>脚膀疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c018R05" type="column" n="R05">此<hi rend="small">ノ</hi>下欠<hi rend="small">ク㆓</hi>治方<hi rend="small">ヲ㆒</hi>恐<hi rend="small">クハ</hi>寫脱</ab>
+<ab xml:id="c018R06" type="column" n="R06">黄宗廣年五十歳患<hi rend="small">テ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>膀<hi rend="small">ハラ</hi>脚<hi rend="small">アシ</hi>攣</ab>
+<ab xml:id="c018R07" type="column" n="R07">拳<hi rend="small">シ</hi>身不<hi rend="small">㆑</hi>直<hi rend="small">キナリ</hi></ab>
+<ab xml:id="c018R08" type="column" n="R08">當歸粘痛湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　杜仲　黄柏</ab>
+<ab xml:id="c018R09" type="column" n="R09">川芎　白术　甘艸　枳殻<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c018R10" type="column" n="R10">五貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c018R11" type="column" n="R11">顧惣廣年五十五歳患<hi rend="small">テ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>嘔吐</ab>
+<ab xml:id="c018L01" type="column" n="L01">酸水如<hi rend="small">シ㆑</hi>醋能<hi rend="small">ク</hi>飲<hi rend="small">㆑</hi>酒<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c018L02" type="column" n="L02">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　白术　昌术</ab>
+<ab xml:id="c018L03" type="column" n="L03">砂仁　藿香　黄連<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c018L04" type="column" n="L04">二貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c018L05" type="column" n="L05">金丈進患<hi rend="small">ヘ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>兩膀疼痛<hi rend="small">シ</hi>小便不</ab>
+<ab xml:id="c018L06" type="column" n="L06">利<hi rend="small">セ</hi></ab>
+<ab xml:id="c018L07" type="column" n="L07">當歸粘痛湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　滑石　木通</ab>
+<ab xml:id="c018L08" type="column" n="L08">燈心　澤瀉　猪苓<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c018L09" type="column" n="L09">孫丈進桐廬縣<hi rend="small">ノ</hi>人<hi rend="small">ナリ</hi>患<hi rend="small">ヘ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>兩膀疼</ab>
+<ab xml:id="c018L10" type="column" n="L10">痛<hi rend="small">シ</hi>小便如<hi rend="small">シ㆓</hi>米泔水<hi rend="small">ノ㆒</hi>一日<hi rend="small">ニ</hi>約<hi rend="small">スルニ</hi>二三碗</ab>
+<ab xml:id="c018L11" type="column" n="L11">當歸拈痛湯數貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi>加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c018L12" type="column" n="L12">黄柏　萆薢<hi rend="small">ヲ㆒</hi></ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">洪大蘭溪縣<hi rend="small">ノ</hi>人<hi rend="small">ナリ</hi>年三十二歳患<hi rend="small">フ㆓</hi>濕</ab>
+<ab xml:id="c019R02" type="column" n="R02">氣<hi rend="small">ヲ㆒</hi>腰疼<hi rend="small">ミ</hi>腹瀉<hi rend="small">シ</hi>膨脹<hi rend="small">ス</hi></ab>
+<ab xml:id="c019R03" type="column" n="R03">五苓散内　厚朴　大腹皮</ab>
+<ab xml:id="c019R04" type="column" n="R04">木通</ab>
+<ab xml:id="c019R05" type="column" n="R05">伍榮一官患<hi rend="small">㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>右<hi rend="small">ノ</hi>手疼痛<hi rend="small">シ</hi>攣拳<hi rend="small">ス</hi></ab>
+<ab xml:id="c019R06" type="column" n="R06">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　金毛狗脊</ab>
+<ab xml:id="c019R07" type="column" n="R07">杜仲　川芎　升麻<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c019R08" type="column" n="R08">馬天壽原<hi rend="small">ハ</hi>是<hi rend="small">レ</hi>山東<hi rend="small">ノ</hi>人患<hi rend="small">ヘ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>腰膀</ab>
+<ab xml:id="c019R09" type="column" n="R09">疼痛<hi rend="small">シ</hi>腰中<hi rend="small">ニ</hi>有<hi rend="small">リ㆑</hi>塊</ab>
+<ab xml:id="c019R10" type="column" n="R10">四君子湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>三稜　蓬术</ab>
+<ab xml:id="c019R11" type="column" n="R11">瓦龍子　海鹹　紫菜</ab>
+<ab xml:id="c019R12" type="column" n="R12">海帶<hi rend="small">ヲ㆒</hi>　各々二匁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c019L01" type="column" n="L01">葉任能年三十六歳患<hi rend="small">ヘ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>四肢</ab>
+<ab xml:id="c019L02" type="column" n="L02">疼痛<hi rend="small">シ</hi>兩足難<hi rend="small">シ㆑</hi>移<hi rend="small">シ</hi></ab>
+<ab xml:id="c019L03" type="column" n="L03">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　川牛膝</ab>
+<ab xml:id="c019L04" type="column" n="L04">黄柏　知母　五味子　杜仲<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c019L05" type="column" n="L05">殷名遠年六十一歳患<hi rend="small">テ㆓</hi>濕氣<hi rend="small">ヲ㆒</hi>兩手</ab>
+<ab xml:id="c019L06" type="column" n="L06">及背疼痛<hi rend="small">ス</hi></ab>
+<ab xml:id="c019L07" type="column" n="L07">局方追風散<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　升麻　川芎</ab>
+<ab xml:id="c019L08" type="column" n="L08">姜蚕　細辛<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c019L09" type="column" n="L09">○發熱　五</ab>
+<ab xml:id="c019L10" type="column" n="L10">梁謹二官年五十三歳患<hi rend="small">テ㆓</hi>發熱<hi rend="small">ヲ㆒</hi>如</ab>
+<ab xml:id="c019L11" type="column" n="L11"><hi rend="small">㆑</hi>火此人平日好<hi rend="small">ム㆓</hi>酒色<hi rend="small">ヲ㆒</hi></ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">補中益湯<hi rend="small">ニ</hi>多<hi rend="small">ク</hi>加<hi rend="small">フ㆓</hi>人參　白术</ab>
+<ab xml:id="c020R02" type="column" n="R02">黄柏　知母<hi rend="small">ヲ㆒</hi>　愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c020R03" type="column" n="R03">○中酒　六</ab>
+<ab xml:id="c020R04" type="column" n="R04">胡寛年二十一歳能<hi rend="small">ク</hi>飲<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>早晨<hi rend="small">ニ</hi>吐<hi rend="small">ク</hi></ab>
+<ab xml:id="c020R05" type="column" n="R05"><hi rend="small">㆑</hi>酒<hi rend="small">ヲ</hi>治<hi rend="small">ルニ</hi>用<hi rend="small">ユ㆓</hi></ab>
+<ab xml:id="c020R06" type="column" n="R06">瓜蔞　貝母　山梔炒　石膏煨</ab>
+<ab xml:id="c020R07" type="column" n="R07">香附　南星姜製　神麴炒</ab>
+<ab xml:id="c020R08" type="column" n="R08">山查一兩　枳實炒　姜黄</ab>
+<ab xml:id="c020R09" type="column" n="R09">蘿蔔子蒸　連翹　石斛半兩</ab>
+<ab xml:id="c020R10" type="column" n="R10">升麻二匁<hi rend="small">ヲ㆒</hi>右末<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>姜汁炒餅丸</ab>
+<ab xml:id="c020R11" type="column" n="R11">○虚損　七</ab>
+<ab xml:id="c020R12" type="column" n="R12">高九齡患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>四肢無<hi rend="small">㆑</hi>力夜<hi rend="small">ル</hi>多<hi rend="small">ク</hi>盜</ab>
+<ab xml:id="c020R13" type="column" n="R13">汗<hi rend="small">シ</hi>夢遺白濁<hi rend="small">ス</hi></ab>
+<ab xml:id="c020L01" type="column" n="L01">四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　人參　白术</ab>
+<ab xml:id="c020L02" type="column" n="L02">黄芪　知母　黄柏　牡蠣</ab>
+<ab xml:id="c020L03" type="column" n="L03">牛膝　杜仲　五味子<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c020L04" type="column" n="L04">浦廣壽年三十五歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>朝寒<hi rend="small">シ</hi></ab>
+<ab xml:id="c020L05" type="column" n="L05">暮<hi rend="small">ニ</hi>熱<hi rend="small">ス</hi></ab>
+<ab xml:id="c020L06" type="column" n="L06">四君湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　軟柴胡　當歸</ab>
+<ab xml:id="c020L07" type="column" n="L07">白芍藥　川芎　地骨皮</ab>
+<ab xml:id="c020L08" type="column" n="L08">秦艽<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c020L09" type="column" n="L09">姜信年三十八歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>病<hi rend="small">ム㆓</hi>乾嗽<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c020L10" type="column" n="L10">四君湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　當歸　貝母</ab>
+<ab xml:id="c020L11" type="column" n="L11">白术　款花　桑白皮　黄芩<hi rend="small">ヲ㆒</hi></ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">馬能年二十九歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>無</ab>
+<ab xml:id="c021R02" type="column" n="R02"><hi rend="small">㆑</hi>力白濁<hi rend="small">アリ</hi></ab>
+<ab xml:id="c021R03" type="column" n="R03">四物湯加<hi rend="small">フ㆓</hi>　人參　白术</ab>
+<ab xml:id="c021R04" type="column" n="R04">當歸　芍藥　地黄　川芎</ab>
+<ab xml:id="c021R05" type="column" n="R05">龜板　黄芪<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c021R06" type="column" n="R06">夏良七官患<hi rend="small">テ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>咳嗽<hi rend="small">シ</hi>吐血<hi rend="small">ス</hi></ab>
+<ab xml:id="c021R07" type="column" n="R07">四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　貝母　人參</ab>
+<ab xml:id="c021R08" type="column" n="R08">白术　黄芩　款冬　五味子</ab>
+<ab xml:id="c021R09" type="column" n="R09">黄柏　知母　桑白皮　杏仁</ab>
+<ab xml:id="c021R10" type="column" n="R10">去<hi rend="small">リ㆓</hi>皮尖<hi rend="small">ヲ㆒</hi>　天門冬去<hi rend="small">ル㆑</hi>心　麥門冬<hi rend="small">ヲ</hi>去<hi rend="small">㆑</hi>心</ab>
+<ab xml:id="c021R11" type="column" n="R11">高良二患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>發熱<hi rend="small">シ</hi>夜<hi rend="small">ニ</hi>多<hi rend="small">シ㆓</hi>盜汗<hi rend="small">㆒</hi>夢</ab>
+<ab xml:id="c021R12" type="column" n="R12">遺<hi rend="small">ス</hi>　四物<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　人參　白术</ab>
+<ab xml:id="c021R13" type="column" n="R13">黄芪　地骨皮　防風<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c021L01" type="column" n="L01">周阿生年三十三歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">㆓</hi></ab>
+<ab xml:id="c021L02" type="column" n="L02">潮熱<hi rend="small">ヲ㆒</hi>盜汗夢遺<hi rend="small">ス</hi>於<hi rend="small">㆓</hi>前藥内<hi rend="small">㆒</hi></ab>
+<ab xml:id="c021L03" type="column" n="L03">牡蠣　蓮肉去<hi rend="small">㆑</hi>心<hi rend="small">ヲ</hi>二分</ab>
+<ab xml:id="c021L04" type="column" n="L04">王本寧年三十二歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">㆓</hi></ab>
+<ab xml:id="c021L05" type="column" n="L05">潮熱<hi rend="small">ヲ㆒</hi>四肢無<hi rend="small">㆑</hi>力</ab>
+<ab xml:id="c021L06" type="column" n="L06">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">ヲ㆓</hi>　白术　當歸</ab>
+<ab xml:id="c021L07" type="column" n="L07">白芍　熟地黄　川芎　黄芪</ab>
+<ab xml:id="c021L08" type="column" n="L08">麥門冬　五味子<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c021L09" type="column" n="L09">金信患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">シ㆓</hi>潮熱<hi rend="small">ヲ㆒</hi>夜<hi rend="small">ル</hi>盜汗<hi rend="small">ス</hi></ab>
+<ab xml:id="c021L10" type="column" n="L10">當歸六黄湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　當歸酒洗</ab>
+<ab xml:id="c021L11" type="column" n="L11">生地黄　熟地黄　黄芩炒</ab>
+<ab xml:id="c021L12" type="column" n="L12">黄連炒　黄芪<hi rend="small">㆒</hi>　地骨皮</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">黄柏酒炒　枯桑葉<hi rend="small">ヲ㆒</hi>服<hi rend="small">テ㆑</hi>之愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c022R02" type="column" n="R02">馬律年四十三歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">㆓</hi>潮</ab>
+<ab xml:id="c022R03" type="column" n="R03">熱<hi rend="small">ヲ㆒</hi>膀酸疼<hi rend="small">ス</hi></ab>
+<ab xml:id="c022R04" type="column" n="R04">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　白术　當歸</ab>
+<ab xml:id="c022R05" type="column" n="R05">芍藥　川芎　熟地黄<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022R06" type="column" n="R06">呉添保年三十七歳患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c022R07" type="column" n="R07">潮熱<hi rend="small">ヲ㆒</hi>夜<hi rend="small">ニ</hi>多<hi rend="small">ク</hi>夢遺<hi rend="small">ス</hi></ab>
+<ab xml:id="c022R08" type="column" n="R08">八物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　麥門冬　前胡</ab>
+<ab xml:id="c022R09" type="column" n="R09">五味子　銀州柴胡一匁二分</ab>
+<ab xml:id="c022R10" type="column" n="R10">龜板　地骨皮　黄柏</ab>
+<ab xml:id="c022R11" type="column" n="R11">知母各一匁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022R12" type="column" n="R12">鹿窓大分水縣<hi rend="small">ノ</hi>人患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>補中益</ab>
+<ab xml:id="c022L01" type="column" n="L01">氣湯<hi rend="small">ニ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c022L02" type="column" n="L02">下謹清患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>發熱一日<hi rend="small">ニ</hi>四五次</ab>
+<ab xml:id="c022L03" type="column" n="L03">潮熱<hi rend="small">ス</hi></ab>
+<ab xml:id="c022L04" type="column" n="L04">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　人參　白术</ab>
+<ab xml:id="c022L05" type="column" n="L05">當歸　黄芪<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022L06" type="column" n="L06">桑説一官患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身<hi rend="small">ニ</hi>發<hi rend="small">㆓</hi>潮熱<hi rend="small">㆒</hi>似<hi rend="small">タリ㆓</hi>火<hi rend="small">ノ</hi></ab>
+<ab xml:id="c022L07" type="column" n="L07">燒<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c022L08" type="column" n="L08">八物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　黄柏　知母</ab>
+<ab xml:id="c022L09" type="column" n="L09">軟柴胡　地骨皮　秦艽</ab>
+<ab xml:id="c022L10" type="column" n="L10">黄芩　銀州柴胡　茯苓一匁六分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c022L11" type="column" n="L11">江山年四十六歳能<hi rend="small">ク</hi>飲<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>患<hi rend="small">フ㆓</hi>虚損</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">症<hi rend="small">ヲ㆒</hi>連夜發熱<hi rend="small">シ</hi>不<hi rend="small">㆑</hi>住</ab>
+<ab xml:id="c023R02" type="column" n="R02">四物湯<hi rend="small">ニ</hi>加<hi rend="small">ヲ㆓</hi>　甘蔗汁　雞矩子</ab>
+<ab xml:id="c023R03" type="column" n="R03">乾葛　白荳蔻　青皮<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c023R04" type="column" n="R04">麻具一官患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>吐<hi rend="small">ク㆓</hi>臭痰<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c023R05" type="column" n="R05">四君子湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　白芷　天門冬</ab>
+<ab xml:id="c023R06" type="column" n="R06">麥門冬　五味子　貝母</ab>
+<ab xml:id="c023R07" type="column" n="R07">知母　杏仁　熟地黄</ab>
+<ab xml:id="c023R08" type="column" n="R08">黄芪　款花　白术</ab>
+<ab xml:id="c023R09" type="column" n="R09">阿膠　地骨皮<hi rend="small">㆒</hi></ab>
+<ab xml:id="c023R10" type="column" n="R10">潘信患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>　補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c023R11" type="column" n="R11">黄柏　知母　熟地黄</ab>
+<ab xml:id="c023R12" type="column" n="R12">麥門冬<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c023R13" type="column" n="R13">王許患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>兩手攣拳<hi rend="small">シ</hi>不<hi rend="small">㆑</hi>直<hi rend="small">ナラ</hi></ab>
+<ab xml:id="c023L01" type="column" n="L01">四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　杜仲　黄柏</ab>
+<ab xml:id="c023L02" type="column" n="L02">知母　黄芪　升麻　白芷</ab>
+<ab xml:id="c023L03" type="column" n="L03">金毛狗脊<hi rend="small">㆒</hi></ab>
+<ab xml:id="c023L04" type="column" n="L04">穆金二官患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>兩膀痿弱<hi rend="small">ス</hi></ab>
+<ab xml:id="c023L05" type="column" n="L05">八物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　黄柏　知母</ab>
+<ab xml:id="c023L06" type="column" n="L06">人參　黄芪　生甘艸<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c023L07" type="column" n="L07">顧一清患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>併<hi rend="small">ニ</hi>肚飽</ab>
+<ab xml:id="c023L08" type="column" n="L08">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　砂仁</ab>
+<ab xml:id="c023L09" type="column" n="L09">大腹皮　黄芪　厚朴</ab>
+<ab xml:id="c023L10" type="column" n="L10">車前子　茯苓　燈心<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c023L11" type="column" n="L11">石榮一官患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>口大<hi rend="small">ニ</hi>吐血<hi rend="small">ス</hi></ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">四物湯換<hi rend="small">ヘ㆓</hi>生地黄<hi rend="small">ヲ㆒</hi>加<hi rend="small">㆓</hi>大黄</ab>
+<ab xml:id="c024R02" type="column" n="R02">人參　山茶花　青黛<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c024R03" type="column" n="R03">梁宋本患<hi rend="small">テ㆓</hi>咳嗽<hi rend="small">ヲ㆒</hi>吐血<hi rend="small">ス</hi></ab>
+<ab xml:id="c024R04" type="column" n="R04">四物湯<hi rend="small">ニ</hi>換<hi rend="small">ヘ㆓</hi>生地黄<hi rend="small">ヲ㆒</hi>加<hi rend="small">フ㆓</hi>天門冬</ab>
+<ab xml:id="c024R05" type="column" n="R05">桑白皮　五味子　貝母</ab>
+<ab xml:id="c024R06" type="column" n="R06">知母　升麻　犀角各々六分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c024R07" type="column" n="R07">張性和患<hi rend="small">テ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>兩膀發熱<hi rend="small">ス</hi></ab>
+<ab xml:id="c024R08" type="column" n="R08">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>黄柏　知母　人參</ab>
+<ab xml:id="c024R09" type="column" n="R09">白术　川牛膝　杜仲<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c024R10" type="column" n="R10">何景初患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>肚痛<hi rend="small">ス</hi></ab>
+<ab xml:id="c024R11" type="column" n="R11">四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　煨姜　芍藥倍用</ab>
+<ab xml:id="c024L01" type="column" n="L01">麥芽　砂仁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c024L02" type="column" n="L02">朱付一官患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>手<hi rend="small">ノ</hi>心足心發熱<hi rend="small">シ</hi></ab>
+<ab xml:id="c024L03" type="column" n="L03">不<hi rend="small">㆑</hi>可<hi rend="small">カラ㆑</hi>當<hi rend="small">ル</hi></ab>
+<ab xml:id="c024L04" type="column" n="L04">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　香附子　黄連</ab>
+<ab xml:id="c024L05" type="column" n="L05">前胡<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c024L06" type="column" n="L06">潘虎年三十七歳患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>小便如<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c024L07" type="column" n="L07">泔<hi rend="small">ノ</hi>之流<hi rend="small">カ㆒</hi></ab>
+<ab xml:id="c024L08" type="column" n="L08">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　知母　黄柏</ab>
+<ab xml:id="c024L09" type="column" n="L09">黄芪　牡蠣<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c024L10" type="column" n="L10">劉文正年四十六歳患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>心上</ab>
+<ab xml:id="c024L11" type="column" n="L11">常<hi rend="small">ニ</hi>有<hi rend="small">テ㆓</hi>官事家事<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>了<hi rend="small">ラ</hi></ab>
+<ab xml:id="c024L12" type="column" n="L12">四君子<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　人參　白术</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">黄芪<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c025R02" type="column" n="R02">馬光星年三十九歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身如<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c025R03" type="column" n="R03">蒙<hi rend="small">ルカ</hi>刺<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c025R04" type="column" n="R04">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　紫浮萍　蒺梨</ab>
+<ab xml:id="c025R05" type="column" n="R05">當歸　各一匁<hi rend="small">㆒</hi></ab>
+<ab xml:id="c025R06" type="column" n="R06">楊進一官患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身如<hi rend="small">シ㆓</hi>火燒<hi rend="small">カ㆒</hi>愛<hi rend="small">テ</hi>喫<hi rend="small">フ</hi></ab>
+<ab xml:id="c025R07" type="column" n="R07"><hi rend="small">㆑</hi>酒<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c025R08" type="column" n="R08">四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　黄連　乾葛</ab>
+<ab xml:id="c025R09" type="column" n="R09">雞矩子　甘蔗汁　一合</ab>
+<ab xml:id="c025R10" type="column" n="R10">人參　白术　白豆蔻<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c025R11" type="column" n="R11">丘延一官年三十六歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>小</ab>
+<ab xml:id="c025L01" type="column" n="L01">便尿如<hi rend="small">ク㆓</hi>油光<hi rend="small">ノ㆒</hi>大便滑泄<hi rend="small">ス</hi>服<hi rend="small">スルニ</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c025L02" type="column" n="L02">人參一錢半　白术三錢</ab>
+<ab xml:id="c025L03" type="column" n="L03">車前子一匁　澤瀉七分</ab>
+<ab xml:id="c025L04" type="column" n="L04">茯苓八分　白芍藥　陳皮</ab>
+<ab xml:id="c025L05" type="column" n="L05">六分知母倶<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>牡蠣粉<hi rend="small">ヲ</hi>炒<hi rend="small">ル</hi></ab>
+<ab xml:id="c025L06" type="column" n="L06">蓮肉炒去<hi rend="small">ル㆑</hi>心一分<hi rend="small">ヲ㆒</hi>五十貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c025L07" type="column" n="L07">趙文政年六十歳患<hi rend="small">フ㆓</hi>虚損症<hi rend="small">ヲ㆒</hi>身麻</ab>
+<ab xml:id="c025L08" type="column" n="L08">木<hi rend="small">シ</hi>脚底<hi rend="small">ウラ</hi>如<hi rend="small">シ㆑</hi>火<hi rend="small">ノ</hi>服<hi rend="small">スルニ</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c025L09" type="column" n="L09">柴胡　牛蒡子　當歸</ab>
+<ab xml:id="c025L10" type="column" n="L10">白芍藥　人參　白术　黄芪</ab>
+<ab xml:id="c025L11" type="column" n="L11">升麻　防風　羌活　荊芥</ab>
+<ab xml:id="c025L12" type="column" n="L12">川牛膝<hi rend="small">ヲ㆒</hi>四十貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c025L13" type="column" n="L13">錢蒼苔年四十八歳患<hi rend="small">フ㆓</hi>氣虚喘嗽<hi rend="small">ヲ㆒</hi></ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">倦懶有不<hi rend="small">㆑</hi>食<hi rend="small">セ</hi>不<hi rend="small">㆑</hi>睡<hi rend="small">ラ</hi>自汗<hi rend="small">シ</hi>脉洪大而</ab>
+<ab xml:id="c026R02" type="column" n="R02">虚或<hi rend="small">ハ</hi>沉或<hi rend="small">ハ</hi>細<hi rend="small">ニシテ</hi>而弱<hi rend="small">シ</hi>或<hi rend="small">ハ</hi>喘嗽<hi rend="small">ス</hi></ab>
+<ab xml:id="c026R03" type="column" n="R03">補中益氣湯<hi rend="small">ニテ</hi>而愈<hi rend="small">ユ</hi>甚者<hi rend="small">ハ</hi>加<hi rend="small">フ㆓</hi>五味</ab>
+<ab xml:id="c026R04" type="column" n="R04">子知母麥門冬<hi rend="small">ヲ㆒</hi>汗多<hi rend="small">キ</hi>者去<hi rend="small">ル㆓</hi>升麻</ab>
+<ab xml:id="c026R05" type="column" n="R05">柴胡<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026R06" type="column" n="R06">喘嗽甚<hi rend="small">シキ</hi>者　桑白皮　地骨皮</ab>
+<ab xml:id="c026R07" type="column" n="R07">陰虚喘嗽或<hi rend="small">ハ</hi>吐血者四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi></ab>
+<ab xml:id="c026R08" type="column" n="R08">黄柏五味子人參麥門冬桑</ab>
+<ab xml:id="c026R09" type="column" n="R09">白皮地骨皮<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026R10" type="column" n="R10">脉細數痰盛<hi rend="small">ナル</hi>或<hi rend="small">ハ</hi>加<hi rend="small">テ㆓</hi>瓜蔞仁<hi rend="small">ヲ㆒</hi>瀉<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c026R11" type="column" n="R11">食少<hi rend="small">ハ</hi>加<hi rend="small">フ㆓</hi>白术陳皮<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026R12" type="column" n="R12">風寒鬰熱於<hi rend="small">テ㆓</hi>肺<hi rend="small">ニ㆒</hi>夜<hi rend="small">ル</hi>嗽<hi rend="small">ハ</hi>者二陳湯</ab>
+<ab xml:id="c026R13" type="column" n="R13">加<hi rend="small">フ㆓</hi>知母<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026R14" type="column" n="R14">脉大<hi rend="small">ニシテ</hi>而浮<hi rend="small">ナル</hi>有<hi rend="small">ルハ㆑</hi>熱加<hi rend="small">㆓</hi>黄芩生姜<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026L01" type="column" n="L01">氣血倶<hi rend="small">ニ</hi>虚<hi rend="small">スル</hi>者咳嗽<hi rend="small">シ</hi>吐血<hi rend="small">スルハ</hi>八物湯加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c026L02" type="column" n="L02">麥門冬知母并<hi rend="small">ニ</hi>瀉<hi rend="small">スル㆑</hi>肺<hi rend="small">ヲ</hi>藥<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026L03" type="column" n="L03">喘嗽遇<hi rend="small">フテ㆑</hi>冷<hi rend="small">ニ</hi>則<hi rend="small">チ</hi>發<hi rend="small">ス</hi>此<hi rend="small">レ</hi>寒包<hi rend="small">ム㆑</hi>熱<hi rend="small">ヲ</hi>也解<hi rend="small">スルハ㆓</hi>表<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c026L04" type="column" n="L04">則<hi rend="small">チ</hi>熱自<hi rend="small">ラ</hi>除<hi rend="small">ク</hi>用<hi rend="small">ルニ</hi></ab>
+<ab xml:id="c026L05" type="column" n="L05">桔梗枳殻湯　桔梗　半夏</ab>
+<ab xml:id="c026L06" type="column" n="L06">陳皮　枳殻　加<hi rend="small">フ㆓</hi>防風　紫蘇</ab>
+<ab xml:id="c026L07" type="column" n="L07">木通　黄芩　麻黄<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026L08" type="column" n="L08">寒嗽甚<hi rend="small">キ</hi>加<hi rend="small">ヘ㆓</hi>杏仁<hi rend="small">ヲ㆒</hi>去<hi rend="small">ル㆓</hi>麻黄黄芩<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026L09" type="column" n="L09">盛<hi rend="small">ニ</hi>冷<hi rend="small">ル</hi>時則<hi rend="small">チ</hi>嗽<hi rend="small">ハ</hi>膈上<hi rend="small">ニ</hi>多<hi rend="small">シ㆑</hi>痰</ab>
+<ab xml:id="c026L10" type="column" n="L10">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　炒枳殻　黄芩</ab>
+<ab xml:id="c026L11" type="column" n="L11">桔梗　蒼术　麻黄　木通<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c026L12" type="column" n="L12">姜水<hi rend="small">ニテ</hi>煎服<hi rend="small">セシム</hi></ab>
+<ab xml:id="c026L13" type="column" n="L13">胡古月年四十二歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>脉甚<hi rend="small">ク</hi></ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">細<hi rend="small">ナリ</hi>知<hi rend="small">ル㆓</hi>是<hi rend="small">レ</hi>少<hi rend="small">キ㆑</hi>血<hi rend="small">ニ㆒</hi>四肢軟弱<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c027R02" type="column" n="R02">四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>紅花當歸身紅花子<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c027R03" type="column" n="R03">包能年二十五歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身如<hi rend="small">シ㆓</hi>鬼<hi rend="small">ノ</hi></ab>
+<ab xml:id="c027R04" type="column" n="R04">形<hi rend="small">ノ㆒</hi>骨痩<hi rend="small">スル</hi>ヿ如<hi rend="small">シ㆑</hi>柴<hi rend="small">ノ</hi></ab>
+<ab xml:id="c027R05" type="column" n="R05">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>白艾子一匁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c027R06" type="column" n="R06">四貼<hi rend="small">ニ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c027R07" type="column" n="R07">李志剛年六十五歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>滑精<hi rend="small">シ</hi></ab>
+<ab xml:id="c027R08" type="column" n="R08">晝<hi rend="small">ヒルノ</hi>間<hi rend="small">ハ</hi>坐<hi rend="small">スル㆓</hi>於堂屋下<hi rend="small">ニ㆒</hi>便流<hi rend="small">レ㆓</hi>出<hi rend="small">ス</hi>精<hi rend="small">ヲ㆒</hi>服<hi rend="small">ルニ</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c027R09" type="column" n="R09">黄柏知母蛤粉山藥牡蠣大米飲<hi rend="small">ヲ</hi>以<hi rend="small">ス</hi></ab>
+<ab xml:id="c027R10" type="column" n="R10">丸<hi rend="small">スル㆑</hi>如<hi rend="small">シ㆓</hi>梧桐子<hi rend="small">ノ</hi>大<hi rend="small">㆒</hi>空心</ab>
+<ab xml:id="c027R11" type="column" n="R11">淡塩湯<hi rend="small">ニテ</hi>下<hi rend="small">ス㆓</hi>八十丸<hi rend="small">㆒</hi></ab>
+<ab xml:id="c027R12" type="column" n="R12">釼智江年六十三歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>夜<hi rend="small">ル</hi>甚<hi rend="small">タ㆓</hi></ab>
+<ab xml:id="c027L01" type="column" n="L01">於晝<hi rend="small">ヒルヨリ㆒</hi>咳嗽痰<hi rend="small">ス</hi>陰虚之症<hi rend="small">ナリ</hi>服<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c027L02" type="column" n="L02">黄柏　知母　人參　白术</ab>
+<ab xml:id="c027L03" type="column" n="L03">貝母　茯苓</ab>
+<ab xml:id="c027L04" type="column" n="L04">徐岳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>毎日大便下血<hi rend="small">スル</hi>ヿ二三</ab>
+<ab xml:id="c027L05" type="column" n="L05">碗身甚<hi rend="small">タ</hi>黄<hi rend="small">ニ</hi>痩<hi rend="small">セ</hi>無<hi rend="small">シ㆓</hi>時<hi rend="small">トツテ</hi>不<hi rend="small">ル㆑</hi>下<hi rend="small">サ㆑</hi>血<hi rend="small">ヲ㆒</hi>服<hi rend="small">セ</hi>以<hi rend="small">ス㆓</hi>生</ab>
+<ab xml:id="c027L06" type="column" n="L06">地黄川芎當歸身白芍藥藕節汁</ab>
+<ab xml:id="c027L07" type="column" n="L07">一合　紅花　蒲黄一分　白芷</ab>
+<ab xml:id="c027L08" type="column" n="L08">升麻　槐花半分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c027L09" type="column" n="L09">盧海六官患<hi rend="small">㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">シ㆓</hi>潮熱<hi rend="small">㆒</hi>無<hi rend="small">㆑</hi>力</ab>
+<ab xml:id="c027L10" type="column" n="L10">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>當歸川芎熟地黄</ab>
+<ab xml:id="c027L11" type="column" n="L11">黄柏　知母　芍藥<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c027L12" type="column" n="L12">江信年三十一歳患<hi rend="small">テ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>咳嗽<hi rend="small">ス</hi>四</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">物湯<hi rend="small">ニ</hi>換<hi rend="small">ヘ㆓</hi>生地黄<hi rend="small">ヲ㆒</hi>加<hi rend="small">㆓</hi>黄芩天門冬麥</ab>
+<ab xml:id="c028R02" type="column" n="R02">門冬五味子桑白皮貝母款冬花<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c028R03" type="column" n="R03">何子信年四十二歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c028R04" type="column" n="R04">潮熱<hi rend="small">ヲ㆒</hi>兩膀無<hi rend="small">シ㆑</hi>力</ab>
+<ab xml:id="c028R05" type="column" n="R05">補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>黄柏知母黄芪</ab>
+<ab xml:id="c028R06" type="column" n="R06">五味子<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c028R07" type="column" n="R07">李子茂患<hi rend="small">㆓</hi>虚損<hi rend="small">㆒</hi>身發<hi rend="small">シ㆓</hi>潮熱<hi rend="small">ヲ㆒</hi>精滑<hi rend="small">スル</hi>ヿ無<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c028R08" type="column" n="R08">度<hi rend="small">㆒</hi></ab>
+<ab xml:id="c028R09" type="column" n="R09">八物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　牡蠣　黄柏</ab>
+<ab xml:id="c028R10" type="column" n="R10">知母　蛤粉一匁</ab>
+<ab xml:id="c028R11" type="column" n="R11">鍾文清患<hi rend="small">㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身發<hi rend="small">㆓</hi>潮熱<hi rend="small">ヲ㆒</hi>偏墜小</ab>
+<ab xml:id="c028L01" type="column" n="L01">腸氣<hi rend="small">アリ</hi>四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>小茴香呉茱萸葫</ab>
+<ab xml:id="c028L02" type="column" n="L02">蘆芭各半分枳子青皮棠毬<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c028L03" type="column" n="L03">江澄患<hi rend="small">テ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>發<hi rend="small">シ㆓</hi>潮熱<hi rend="small">ヲ㆒</hi>并<hi rend="small">ニ</hi>咳嗽吐血<hi rend="small">ス</hi></ab>
+<ab xml:id="c028L04" type="column" n="L04">小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　桑白皮　黄柏</ab>
+<ab xml:id="c028L05" type="column" n="L05">知母<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c028L06" type="column" n="L06">郁成患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>四肢如<hi rend="small">ク㆑</hi>水<hi rend="small">ノ</hi>冷<hi rend="small">ユ</hi></ab>
+<ab xml:id="c028L07" type="column" n="L07">補中益氣湯<hi rend="small">ヘ</hi>加<hi rend="small">㆓</hi>桂心乾姜各々一匁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c028L08" type="column" n="L08">高能二官患<hi rend="small">㆓</hi>虚損<hi rend="small">ヲ㆒</hi>小便<hi rend="small">ノ</hi>白濁<hi rend="small">アリ</hi></ab>
+<ab xml:id="c028L09" type="column" n="L09">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>黄柏知母人參白术</ab>
+<ab xml:id="c028L10" type="column" n="L10">當歸熟地黄<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c028L11" type="column" n="L11">尤仕良患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身如<hi rend="small">シ㆓</hi>火<hi rend="small">ノ</hi>熱<hi rend="small">ルカ㆒</hi>四肢無<hi rend="small">シ</hi></ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01"><hi rend="small">㆑</hi>力補中益氣湯<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>五味子黄柏知</ab>
+<ab xml:id="c029R02" type="column" n="R02">母<hi rend="small">ヲ㆒</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c029R03" type="column" n="R03">楊宗政年五十一歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>咳嗽<hi rend="small">シ</hi></ab>
+<ab xml:id="c029R04" type="column" n="R04">吐血<hi rend="small">ス</hi>如<hi rend="small">シ㆓</hi>紅縷<hi rend="small">ノ㆒</hi></ab>
+<ab xml:id="c029R05" type="column" n="R05">四物湯換<hi rend="small">ヘ㆓</hi>生地黄<hi rend="small">ヲ㆒</hi>加<hi rend="small">㆓</hi>黄柏知母</ab>
+<ab xml:id="c029R06" type="column" n="R06">白占七分黄芩桑白皮杏仁款</ab>
+<ab xml:id="c029R07" type="column" n="R07">花天門冬麥門冬五味子紫苑</ab>
+<ab xml:id="c029R08" type="column" n="R08">貝母小薊一合<hi rend="small">ヲ㆒</hi>其血便住<hi rend="small">ル</hi></ab>
+<ab xml:id="c029R09" type="column" n="R09">劉文三官年三十八歳患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>咳</ab>
+<ab xml:id="c029R10" type="column" n="R10">嗽<hi rend="small">シ</hi>吐血<hi rend="small">ス</hi>　四物湯<hi rend="small">ニ</hi>換<hi rend="small">㆓</hi>生地黄<hi rend="small">ヲ㆒</hi>加<hi rend="small">フ㆓</hi>桑</ab>
+<ab xml:id="c029R11" type="column" n="R11">白皮杏仁款花五味子天門冬麥</ab>
+<ab xml:id="c029R12" type="column" n="R12">門冬桔梗知母貝母黄芩<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c029R13" type="column" n="R13">丹溪醫案卷上終</ab>
+<ab xml:id="c029L01" type="column" n="L01">丹溪醫案卷下</ab>
+<ab xml:id="c029L02" type="column" n="L02">俞政三官患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>咳嗽<hi rend="small">シ</hi>兩膀<hi rend="small">ノ</hi>腿軟<hi rend="small">ニテ</hi></ab>
+<ab xml:id="c029L03" type="column" n="L03">難<hi rend="small">シ㆑</hi>行<hi rend="small">アリキ</hi></ab>
+<ab xml:id="c029L04" type="column" n="L04">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>生地黄桑白皮桔梗</ab>
+<ab xml:id="c029L05" type="column" n="L05">黄芩貝母五味子知母黄柏杜</ab>
+<ab xml:id="c029L06" type="column" n="L06">仲川牛膝金毛狗脊<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c029L07" type="column" n="L07">霍智能患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>危<hi rend="small">キ</hi>甚<hi rend="small">シ</hi></ab>
+<ab xml:id="c029L08" type="column" n="L08">八物湯内多<hi rend="small">ク</hi>加<hi rend="small">㆓</hi>黄芪麥門冬蓯</ab>
+<ab xml:id="c029L09" type="column" n="L09">蓉根蓮鬚蓮肉多骨白术黄柏</ab>
+<ab xml:id="c029L10" type="column" n="L10">知母<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c029L11" type="column" n="L11">江成四官患<hi rend="small">テ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>小腹<hi rend="small">ノ</hi>中<hi rend="small">ニ</hi>常<hi rend="small">ニ</hi>出<hi rend="small">ス㆓</hi>精</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">血<hi rend="small">ヲ㆒</hi>　四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>山梔子去皮<hi rend="small">ヲ</hi>　人參</ab>
+<ab xml:id="c030R02" type="column" n="R02">白术麥門冬黄柏木通車前子</ab>
+<ab xml:id="c030R03" type="column" n="R03">茯苓澤瀉<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c030R04" type="column" n="R04">張太平患<hi rend="small">ヘ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>一身倶<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>塊乃<hi rend="small">チ</hi>一</ab>
+<ab xml:id="c030R05" type="column" n="R05">身倶<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>瘡</ab>
+<ab xml:id="c030R06" type="column" n="R06">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>白芥子<hi rend="small">ヲ㆒</hi>研<hi rend="small">リ</hi>碎<hi rend="small">テ</hi>在<hi rend="small">㆓</hi>藥内</ab>
+<ab xml:id="c030R07" type="column" n="R07">并<hi rend="small">ニ</hi>姜汁炒黄連同<hi rend="small">ク</hi>煎<hi rend="small">テ</hi>服<hi rend="small">セシム</hi></ab>
+<ab xml:id="c030R08" type="column" n="R08">柳海信年三十六歳患<hi rend="small">フ㆓</hi>虚損<hi rend="small">ヲ㆒</hi>身體</ab>
+<ab xml:id="c030R09" type="column" n="R09">痩ヿ甚<hi rend="small">シ</hi>右脇<hi rend="small">ノ</hi>下疼<hi rend="small">ミ</hi>四肢軟弱<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c030R10" type="column" n="R10">二陳湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>白芥子枳實黄連</ab>
+<ab xml:id="c030R11" type="column" n="R11">姜汁竹瀝<hi rend="small">ヲ㆒</hi>八十貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c030L01" type="column" n="L01">○吐血　八</ab>
+<ab xml:id="c030L02" type="column" n="L02">中年<hi rend="small">ノ</hi>人中脘作<hi rend="small">ス㆑</hi>疼<hi rend="small">ヲ</hi>食<hi rend="small">シ</hi>已<hi rend="small">レハ</hi>吐血紫</ab>
+<ab xml:id="c030L03" type="column" n="L03">霜色<hi rend="small">ナリ</hi>兩關脉澁<hi rend="small">リ</hi>乃<hi rend="small">チ</hi>血痛<hi rend="small">ナリ</hi>也因<hi rend="small">テ㆓</hi>跌仆<hi rend="small">㆒</hi></ab>
+<ab xml:id="c030L04" type="column" n="L04">後中脘即痛<hi rend="small">ム</hi>投<hi rend="small">ルニ</hi>以<hi rend="small">ノ㆓</hi>生新<hi rend="small">シ</hi>去<hi rend="small">ル㆑</hi>陳<hi rend="small">ヲ</hi>血劑<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c030L05" type="column" n="L05">五六片血碗許<hi rend="small">リヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c030L06" type="column" n="L06">此<hi rend="small">ノ</hi>下欠<hi rend="small">ク㆓</hi>治法<hi rend="small">ヲ㆒</hi>恐<hi rend="small">ラク</hi>寫脱</ab>
+<ab xml:id="c030L07" type="column" n="L07">○咳嗽　九</ab>
+<ab xml:id="c030L08" type="column" n="L08">何宇亨年四十五歳患<hi rend="small">フ㆓</hi>咳嗽<hi rend="small">ヲ㆒</hi>遇<hi rend="small">フテ㆑</hi>冬<hi rend="small">ニ</hi></ab>
+<ab xml:id="c030L09" type="column" n="L09">則<hi rend="small">チ</hi>發<hi rend="small">ル</hi>此<hi rend="small">レ</hi>乃寒包<hi rend="small">メリ㆑</hi>熱<hi rend="small">ヲ</hi>也宜<hi rend="small">ク㆑</hi>解<hi rend="small">スルニ㆑</hi>表則<hi rend="small">ハ</hi>自<hi rend="small">ラ</hi></ab>
+<ab xml:id="c030L10" type="column" n="L10">除<hi rend="small">ク</hi>治法用<hi rend="small">ルニ</hi>　枳殻桔梗半夏陳皮<hi rend="small">㆒</hi></ab>
+<ab xml:id="c030L11" type="column" n="L11">加<hi rend="small">フ㆓</hi>麻黄防風紫蘇木通黄芩<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c030L12" type="column" n="L12">寒嗽甚<hi rend="small">キハ</hi>加<hi rend="small">ヘ㆓</hi>杏仁<hi rend="small">ヲ㆒</hi>去<hi rend="small">ル㆓</hi>麻黄黄芩<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c030L13" type="column" n="L13">盛<hi rend="small">ニ</hi>冷<hi rend="small">ル</hi>時則<hi rend="small">チ</hi>嗽<hi rend="small">ス</hi>膈上<hi rend="small">ニ</hi>多<hi rend="small">シ㆑</hi>痰二陳湯加<hi rend="small">㆓</hi>炒</ab>
+<ab xml:id="c030L14" type="column" n="L14">枳殻黄芩桔梗蒼术麻黄木通<hi rend="small">ヲ㆒</hi>姜</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">水<hi rend="small">ニテ</hi>煎<hi rend="small">シ</hi>服<hi rend="small">セシム</hi></ab>
+<ab xml:id="c031R02" type="column" n="R02">呉虎年三十三歳性急<hi rend="small">ニ</hi>愛<hi rend="small">ス㆑</hi>酒<hi rend="small">ヲ</hi>患<hi rend="small">フ㆓</hi>痰</ab>
+<ab xml:id="c031R03" type="column" n="R03">嗽<hi rend="small">ヲ㆒</hi>　茯苓丸</ab>
+<ab xml:id="c031R04" type="column" n="R04">治<hi rend="small">ム㆓</hi>痰<hi rend="small">㆒</hi>　牛髮四兩茯苓二兩</ab>
+<ab xml:id="c031R05" type="column" n="R05">枳殻二匁　風化硝半兩</ab>
+<ab xml:id="c031R06" type="column" n="R06">治<hi rend="small">スル㆓</hi>鬰痰<hi rend="small">ヲ㆒</hi>　白姜蚕　杏仁</ab>
+<ab xml:id="c031R07" type="column" n="R07">瓜蔞仁　訶子　貝母</ab>
+<ab xml:id="c031R08" type="column" n="R08">五倍子　導痰丸</ab>
+<ab xml:id="c031R09" type="column" n="R09">呉茱萸制三分茯苓一兩</ab>
+<ab xml:id="c031R10" type="column" n="R10">黄連半兩　滑石七分半</ab>
+<ab xml:id="c031R11" type="column" n="R11">蒼术一兩米泔<hi rend="small">ニ</hi>浸<hi rend="small">シ</hi>麴糊<hi rend="small">ヲ</hi>以丸<hi rend="small">シ</hi>姜湯<hi rend="small">ニテ</hi></ab>
+<ab xml:id="c031R12" type="column" n="R12">送下<hi rend="small">ス</hi></ab>
+<ab xml:id="c031R13" type="column" n="R13">馮仕行年三十八歳患<hi rend="small">㆓</hi>痰嗽<hi rend="small">ヲ㆒</hi>夜<hi rend="small">ル</hi>不</ab>
+<ab xml:id="c031L01" type="column" n="L01">睡<hi rend="small">ヲ</hi>　白玉丸　江子三十箇</ab>
+<ab xml:id="c031L02" type="column" n="L02">南星　半夏　滑石　輕粉</ab>
+<ab xml:id="c031L03" type="column" n="L03">各々三匁末<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>用<hi rend="small">テ㆓</hi>皂角仁<hi rend="small">ノ</hi>濃<hi rend="small">コキ</hi>汁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c031L04" type="column" n="L04">丸<hi rend="small">スル</hi>ヿ如<hi rend="small">ク㆓</hi>梧桐子<hi rend="small">ノ</hi>大<hi rend="small">㆒</hi>毎服五十丸</ab>
+<ab xml:id="c031L05" type="column" n="L05">姜湯<hi rend="small">ヲ</hi>以送<hi rend="small">リ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c031L06" type="column" n="L06">臣逢吉年二十八歳患<hi rend="small">フ㆓</hi>痰嗽<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c031L07" type="column" n="L07">瓜蔞丸　瓜蔞仁　半夏</ab>
+<ab xml:id="c031L08" type="column" n="L08">山查肉　神麴　各々等分<hi rend="small">ヲ</hi>為<hi rend="small">㆑</hi>末</ab>
+<ab xml:id="c031L09" type="column" n="L09">瓜蔞水<hi rend="small">ヲ</hi>以丸<hi rend="small">スル</hi>ヿ如<hi rend="small">ク㆓</hi>梧桐子<hi rend="small">ノ</hi>大<hi rend="small">㆒</hi>姜汁竹</ab>
+<ab xml:id="c031L10" type="column" n="L10">瀝湯<hi rend="small">ニテ</hi>送<hi rend="small">リ</hi>下<hi rend="small">ス㆓</hi>二十丸</ab>
+<ab xml:id="c031L11" type="column" n="L11">王子進年四十五歳患<hi rend="small">フ㆓</hi>痰嗽<hi rend="small">ヲ㆒</hi>肥人</ab>
+<ab xml:id="c031L12" type="column" n="L12">濕痰之症<hi rend="small">ナリ</hi>用<hi rend="small">㆓</hi>清金丸<hi rend="small">ヲ㆒</hi>貝母知母等</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">分　巴豆霜去<hi rend="small">テ㆓</hi>油<hi rend="small">ヲ㆒</hi>半分　青黛為<hi rend="small">㆑</hi>衣<hi rend="small">ト</hi>三色</ab>
+<ab xml:id="c032R02" type="column" n="R02">服<hi rend="small">ス㆓</hi>三四十丸食遠<hi rend="small">ヲ</hi>白湯<hi rend="small">ニテ</hi>送<hi rend="small">リ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c032R03" type="column" n="R03">盛茂年五十三歳患<hi rend="small">ヘ㆓</hi>勞嗽<hi rend="small">ヲ㆒</hi>吐血<hi rend="small">ス</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c032R04" type="column" n="R04">人參　白术　茯苓　百合</ab>
+<ab xml:id="c032R05" type="column" n="R05">白芍藥　紅花　細辛　黄芪</ab>
+<ab xml:id="c032R06" type="column" n="R06">半夏　桑白皮　杏仁　甘艸</ab>
+<ab xml:id="c032R07" type="column" n="R07">阿膠　訶子　青黛　瓜蔞</ab>
+<ab xml:id="c032R08" type="column" n="R08">海石　五味子三十粒天門冬<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c032R09" type="column" n="R09">去<hi rend="small">ル㆑</hi>心<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c032R10" type="column" n="R10">盧福壽年三十八歳患<hi rend="small">㆓</hi>肺虚咳嗽<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c032R11" type="column" n="R11">以<hi rend="small">㆓</hi>參膏<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c032R12" type="column" n="R12">陳皮生姜佐<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi>假<hi rend="small">タトヘハ</hi>如<hi rend="small">㆓</hi>腎虚<hi rend="small">ナル</hi>者大槩</ab>
+<ab xml:id="c032L01" type="column" n="L01">有<hi rend="small">㆑</hi>痰用<hi rend="small">テ㆓</hi>知母<hi rend="small">ヲ㆒</hi>清<hi rend="small">シ㆑</hi>肺<hi rend="small">ヲ</hi>滋<hi rend="small">シ㆑</hi>陰<hi rend="small">ヲ</hi>降<hi rend="small">ス㆑</hi>火<hi rend="small">ヲ</hi>飲酒</ab>
+<ab xml:id="c032L02" type="column" n="L02">傷虚痰嗽<hi rend="small">ス</hi></ab>
+<ab xml:id="c032L03" type="column" n="L03">李慶二官年三十二歳患<hi rend="small">テ㆓</hi>咳嗽<hi rend="small">ヲ㆒</hi>痰</ab>
+<ab xml:id="c032L04" type="column" n="L04">不<hi rend="small">㆑</hi>絶<hi rend="small">ヘ</hi>以<hi rend="small">テ㆓</hi>竹瀝<hi rend="small">ヲ</hi>煎<hi rend="small">シ㆓</hi>紫蘇<hi rend="small">ヲ㆒</hi>入<hi rend="small">レ㆓</hi>韭汁<hi rend="small">ヲ㆒</hi>和<hi rend="small">テ㆓</hi>瓜</ab>
+<ab xml:id="c032L05" type="column" n="L05">蔞杏仁黄連<hi rend="small">ニ㆒</hi>丸<hi rend="small">スル</hi>ヿ如<hi rend="small">ク㆓</hi>梧桐子<hi rend="small">ノ</hi>大<hi rend="small">㆒</hi>服<hi rend="small">スル</hi>ヿ四</ab>
+<ab xml:id="c032L06" type="column" n="L06">十丸白湯<hi rend="small">ヲ</hi>以送<hi rend="small">リ</hi>下<hi rend="small">ス</hi>痰積<hi rend="small">ハ</hi>非<hi rend="small">レハ㆓</hi>瓜蔞青黛<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c032L07" type="column" n="L07">不<hi rend="small">㆑</hi>除有<hi rend="small">ル㆓</hi>痰積<hi rend="small">㆒</hi>人<hi rend="small">ハ</hi>面青黄色<hi rend="small">ニシテ</hi>不<hi rend="small">㆑</hi>常<hi rend="small">セ</hi>食</ab>
+<ab xml:id="c032L08" type="column" n="L08">積<hi rend="small">ハ</hi>面上饑瓜跡一黄一白者是</ab>
+<ab xml:id="c032L09" type="column" n="L09">咳迸嗽<hi rend="small">ハ</hi>非<hi rend="small">㆓</hi>蛤粉青黛瓜蔞貝母<hi rend="small">ニ㆒</hi>不</ab>
+<ab xml:id="c032L10" type="column" n="L10"><hi rend="small">㆑</hi>除<hi rend="small">カ</hi></ab>
+<ab xml:id="c032L11" type="column" n="L11">咳嗽煙筒法用　佛甘草一匁款</ab>
+<ab xml:id="c032L12" type="column" n="L12">冬花一匁　鵝管石　雄黄各半匁</ab>
+<ab xml:id="c032L13" type="column" n="L13">艾<hi rend="small">ヲ</hi>鋪<hi rend="small">キ㆓</hi>在<hi rend="small">テ</hi>紙<hi rend="small">ノ</hi>上<hi rend="small">ニ㆒</hi>巻<hi rend="small">テ</hi>作<hi rend="small">㆑</hi>筒<hi rend="small">ト</hi>細煙<hi rend="small">ヲモテ</hi>燻<hi rend="small">スフ㆑</hi>之<hi rend="small">ヲ</hi>茶</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">湯<hi rend="small">ヲ</hi>以送<hi rend="small">リ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c033R02" type="column" n="R02">治<hi rend="small">スル㆑</hi>嗽<hi rend="small">ヲ</hi>劫藥用五倍子一匁五味子</ab>
+<ab xml:id="c033R03" type="column" n="R03">半兩甘草二匁風化硝一匁<hi rend="small">ヲ</hi>蜜丸<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c033R04" type="column" n="R04">噙化<hi rend="small">ス</hi></ab>
+<ab xml:id="c033R05" type="column" n="R05">麻好古年五十六歳患<hi rend="small">㆓</hi>久熱嗽<hi rend="small">ヲ㆒</hi>人</ab>
+<ab xml:id="c033R06" type="column" n="R06">壯氣實能<hi rend="small">ク</hi>飲<hi rend="small">ム㆓</hi>多酒<hi rend="small">ヲ㆒</hi>脉實數<hi rend="small">ノ</hi>者<hi rend="small">ハ</hi>凉膈</ab>
+<ab xml:id="c033R07" type="column" n="R07">散</ab>
+<ab xml:id="c033R08" type="column" n="R08">夏月熱嗽<hi rend="small">ス</hi>而咽<hi rend="small">ト</hi>不<hi rend="small">㆑</hi>通<hi rend="small">セ</hi>者加<hi rend="small">フ㆓</hi>桔梗荊</ab>
+<ab xml:id="c033R09" type="column" n="R09">芥枳殻<hi rend="small">ヲ㆒</hi>異本<hi rend="small">ニ</hi>作<hi rend="small">ル㆑</hi>實<hi rend="small">ニ</hi></ab>
+<ab xml:id="c033R10" type="column" n="R10">甘草<hi rend="small">ヲ</hi>炙</ab>
+<ab xml:id="c033R11" type="column" n="R11">血虚<hi rend="small">ノ</hi>嗽<hi rend="small">ク</hi>者<hi rend="small">ハ</hi>四君子湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>當歸芍藥</ab>
+<ab xml:id="c033R12" type="column" n="R12">寒熱<hi rend="small">シ</hi>嗽<hi rend="small">テ</hi>者小柴胡湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>知母<hi rend="small">ノ</hi>之類<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c033L01" type="column" n="L01">陳長壽年五十二歳平日<hi rend="small">ニ</hi>好<hi rend="small">ミ㆑</hi>酒<hi rend="small">ヲ</hi>患</ab>
+<ab xml:id="c033L02" type="column" n="L02">眼<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c033L03" type="column" n="L03">苦參　半夏各々一匁　白术</ab>
+<ab xml:id="c033L04" type="column" n="L04">二匁半　陳皮二匁</ab>
+<ab xml:id="c033L05" type="column" n="L05">右作<hi rend="small">リ㆓</hi>一服<hi rend="small">ト㆒</hi>姜二片入<hi rend="small">㆓</hi>竹瀝<hi rend="small">ト</hi>與<hi rend="small">ヲ㆒</hi>水共<hi rend="small">ニ</hi></ab>
+<ab xml:id="c033L06" type="column" n="L06">一盞食遠<hi rend="small">ニ</hi>吞<hi rend="small">ム㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c033L07" type="column" n="L07">呉良進患<hi rend="small">フ㆓</hi>痰嗽<hi rend="small">ヲ㆒</hi>　清痰丸專<hi rend="small">ラ</hi>主<hi rend="small">ル㆓</hi>胸</ab>
+<ab xml:id="c033L08" type="column" n="L08">中<hi rend="small">ノ</hi>痰積<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c033L09" type="column" n="L09">烏梅半兩　枯明礬半兩</ab>
+<ab xml:id="c033L10" type="column" n="L10">南星　半夏一兩黄芩半兩</ab>
+<ab xml:id="c033L11" type="column" n="L11">神麴一兩山查肉一兩乾姜一兩</ab>
+<ab xml:id="c033L12" type="column" n="L12">青皮　陳皮半兩香附一兩</ab>
+<ab xml:id="c033L13" type="column" n="L13">滑石炒半兩　枳實半兩</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">右為<hi rend="small">シ㆑</hi>末<hi rend="small">ト</hi>炊<hi rend="small">テ</hi>餅<hi rend="small">ト</hi>為<hi rend="small">㆑</hi>丸<hi rend="small">ト</hi>毎服一十丸食</ab>
+<ab xml:id="c034R02" type="column" n="R02">遠<hi rend="small">ニ</hi>送<hi rend="small">リ</hi>下<hi rend="small">シ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c034R03" type="column" n="R03">呂逢進年三十一歳患<hi rend="small">ヘ㆓</hi>痰嗽<hi rend="small">ヲ㆒</hi>或<hi rend="small">ハ</hi>浸<hi rend="small">ス</hi></ab>
+<ab xml:id="c034R04" type="column" n="R04">濕<hi rend="small">ニ</hi>或<hi rend="small">ハ</hi>水中<hi rend="small">ニ</hi>居<hi rend="small">テ</hi>可<hi rend="small">ナリ㆑</hi>利<hi rend="small">ス㆑</hi>膈<hi rend="small">ヲ</hi>化痰丸</ab>
+<ab xml:id="c034R05" type="column" n="R05">南星　蛤粉研<hi rend="small">テ</hi>極細<hi rend="small">ニ</hi>一兩</ab>
+<ab xml:id="c034R06" type="column" n="R06">半夏　貝母去<hi rend="small">ル㆑</hi>心<hi rend="small">ヲ</hi>　治<hi rend="small">スル㆓</hi>胸膈<hi rend="small">ノ</hi>痰氣<hi rend="small">㆒</hi></ab>
+<ab xml:id="c034R07" type="column" n="R07">最<hi rend="small">モ</hi>妙<hi rend="small">ナリ</hi>前<hi rend="small">ニ</hi>瓜蔞仁香附子半兩童便<hi rend="small">ニ</hi>浸<hi rend="small">ス</hi></ab>
+<ab xml:id="c034R08" type="column" n="R08">以上並<hi rend="small">ニ</hi>為<hi rend="small">㆓</hi>細末<hi rend="small">ト㆒</hi>右用<hi rend="small">㆓</hi>猪牙皂角<hi rend="small">ヲ㆒</hi>擂</ab>
+<ab xml:id="c034R09" type="column" n="R09">杏仁<hi rend="small">ヲ㆒</hi>如<hi rend="small">ク㆑</hi>泥<hi rend="small">ノ</hi>入<hi rend="small">レ㆓</hi>前<hi rend="small">ノ</hi>藥<hi rend="small">ニ㆒</hi>搜和<hi rend="small">シ</hi>入<hi rend="small">㆓</hi>生姜汁<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c034R10" type="column" n="R10">炊餅<hi rend="small">ヲ</hi>以丸<hi rend="small">スル</hi>ヿ如<hi rend="small">ク㆓</hi>菉豆<hi rend="small">ノ</hi>大<hi rend="small">㆒</hi>青黛<hi rend="small">ヲ</hi>為<hi rend="small">㆑</hi>衣<hi rend="small">ト</hi>毎<hi rend="small">ニ</hi>服<hi rend="small">スル</hi></ab>
+<ab xml:id="c034R11" type="column" n="R11">五六十丸食遠<hi rend="small">ニ</hi>淡姜湯<hi rend="small">ヲ</hi>以送下<hi rend="small">ス</hi></ab>
+<ab xml:id="c034R12" type="column" n="R12">梁自能患<hi rend="small">フ㆓</hi>咳嗽吐血<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c034L01" type="column" n="L01">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　貝母　瓜蔞</ab>
+<ab xml:id="c034L02" type="column" n="L02">五味子　桑白皮　杏仁</ab>
+<ab xml:id="c034L03" type="column" n="L03">款花　柿霜<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c034L04" type="column" n="L04">張日新年三十九歳患<hi rend="small">テ㆓</hi>肺脹<hi rend="small">ヲ㆒</hi>而嗽<hi rend="small">ス</hi></ab>
+<ab xml:id="c034L05" type="column" n="L05">用<hi rend="small">テ㆓</hi>收斂等藥<hi rend="small">ヲ㆒</hi>可<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c034L06" type="column" n="L06">青黛　香附　半夏　神麴</ab>
+<ab xml:id="c034L07" type="column" n="L07">杏仁　以<hi rend="small">㆓</hi>姜蜜<hi rend="small">ヲ㆒</hi>調末<hi rend="small">シ</hi>丸<hi rend="small">シ</hi>噙化<hi rend="small">ス</hi></ab>
+<ab xml:id="c034L08" type="column" n="L08">張光顯年四十二歳患<hi rend="small">フ㆓</hi>肺脹咳嗽<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c034L09" type="column" n="L09">或<hi rend="small">ハ</hi>左<hi rend="small">リ</hi>或<hi rend="small">ハ</hi>右不<hi rend="small">㆑</hi>得<hi rend="small">㆑</hi>眠<hi rend="small">ヲ</hi>此<hi rend="small">レ</hi>痰<hi rend="small">ニ</hi>挾<hi rend="small">サシハサム㆓</hi>瘀血<hi rend="small">ヲ㆒</hi>礙<hi rend="small">テ</hi></ab>
+<ab xml:id="c034L10" type="column" n="L10"><hi rend="small">㆑</hi>氣而病<hi rend="small">ム</hi>降<hi rend="small">シ㆑</hi>火<hi rend="small">ヲ</hi>疏<hi rend="small">スカシテ㆑</hi>肝<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>清<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi>痰<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c034L11" type="column" n="L11">四物湯<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>桃仁訶子青竹瀝<hi rend="small">ヲ㆒</hi></ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">一婦人年十六歳患<hi rend="small">テ㆓</hi>咳嗽<hi rend="small">ヲ㆒</hi>形<hi rend="small">テ</hi>痩<hi rend="small">セ</hi>有<hi rend="small">ル</hi></ab>
+<ab xml:id="c035R02" type="column" n="R02">時<hi rend="small">ハ</hi>夜熱<hi rend="small">アリ</hi>經事不<hi rend="small">㆑</hi>行<hi rend="small">カ</hi>治<hi rend="small">スルニ</hi>以<hi rend="small">テ㆓</hi>青黛瓜蔞</ab>
+<ab xml:id="c035R03" type="column" n="R03">仁童便<hi rend="small">ニ</hi>浸<hi rend="small">ス</hi>香附子<hi rend="small">ヲ㆒</hi>為<hi rend="small">㆑</hi>末<hi rend="small">ト</hi>姜蜜<hi rend="small">ニ</hi>調<hi rend="small">ヘ</hi>噙</ab>
+<ab xml:id="c035R04" type="column" n="R04">周廣能年五十三歳患<hi rend="small">フ㆓</hi>痰嗽<hi rend="small">ヲ㆒</hi>治<hi rend="small">ムルニ</hi>以<hi rend="small">㆓</hi></ab>
+<ab xml:id="c035R05" type="column" n="R05">杏仁蘿蔔子<hi rend="small">ヲ㆒</hi>二兩<hi rend="small">ヲ</hi>為<hi rend="small">㆑</hi>末粥丸服<hi rend="small">㆑</hi>之效</ab>
+<ab xml:id="c035R06" type="column" n="R06">呉浩年四十九歳患<hi rend="small">ヘ㆓</hi>食積<hi rend="small">ヲ㆒</hi>火鬰咳</ab>
+<ab xml:id="c035R07" type="column" n="R07">嗽<hi rend="small">ス</hi>年久<hi rend="small">シク</hi>嗽<hi rend="small">テ</hi>不<hi rend="small">ル㆑</hi>愈<hi rend="small">ヘ</hi>者<hi rend="small">ハ</hi></ab>
+<ab xml:id="c035R08" type="column" n="R08">瓊玉膏　酒嗽<hi rend="small">ニハ</hi>者青黛　瓜蔞</ab>
+<ab xml:id="c035R09" type="column" n="R09">姜蜜<hi rend="small">ニテ</hi>丸<hi rend="small">シ</hi>噙化以<hi rend="small">テ</hi>救<hi rend="small">レ㆑</hi>肺<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c035R10" type="column" n="R10">康全年五十歳患<hi rend="small">テ㆓</hi>咳嗽<hi rend="small">ヲ㆒</hi>惡<hi rend="small">ム㆓</hi>風寒<hi rend="small">ヲ㆒</hi>胸</ab>
+<ab xml:id="c035R11" type="column" n="R11">膈滿<hi rend="small">テ</hi>口稍<hi rend="small">ヤ</hi>乾<hi rend="small">キ</hi>心微痛<hi rend="small">シ</hi>兩手<hi rend="small">ノ</hi>脉浮緊<hi rend="small">ニシテ</hi></ab>
+<ab xml:id="c035R12" type="column" n="R12">而數左<hi rend="small">リ</hi>大<hi rend="small">キナリ㆓</hi>於右<hi rend="small">ヨリ㆒</hi>蓋<hi rend="small">シ</hi>表盛裏虚<hi rend="small">ナリ</hi>問<hi rend="small">フニ㆓</hi>其</ab>
+<ab xml:id="c035L01" type="column" n="L01">平日<hi rend="small">ヲ㆒</hi>且嗜<hi rend="small">ミ㆓</hi>酒肉<hi rend="small">ヲ㆒</hi>素<hi rend="small">ヨリ</hi>有<hi rend="small">リ㆓</hi>食積<hi rend="small">㆒</hi>又因<hi rend="small">ル㆓</hi>房</ab>
+<ab xml:id="c035L02" type="column" n="L02">室<hi rend="small">ニ㆒</hi>又往來<hi rend="small">ニ</hi>渉<hi rend="small">リ㆓</hi>寒水<hi rend="small">ヲ㆒</hi>且<hi rend="small">ツ</hi>見<hi rend="small">ル㆓</hi>細雨<hi rend="small">ニ㆒</hi>又恐<hi rend="small">テ</hi></ab>
+<ab xml:id="c035L03" type="column" n="L03">飢<hi rend="small">ヲ</hi>歸<hi rend="small">リ</hi>繼<hi rend="small">ニ</hi>以<hi rend="small">テ㆓</hi>飽食酒食<hi rend="small">ヲ㆒</hi>而病<hi rend="small">ム</hi>先<hi rend="small">ツ</hi>用<hi rend="small">㆓</hi>人</ab>
+<ab xml:id="c035L04" type="column" n="L04">參<hi rend="small">ヲ㆒</hi>毎貼四分　連根節麻黄二分與<hi rend="small">テ㆓</hi>二</ab>
+<ab xml:id="c035L05" type="column" n="L05">三貼<hi rend="small">ヲ㆒</hi>嗽止<hi rend="small">ミ</hi>惡寒除<hi rend="small">ク</hi>於<hi rend="small">テ㆑</hi>是<hi rend="small">ニ</hi></ab>
+<ab xml:id="c035L06" type="column" n="L06">厚朴　枳實　陳皮　青皮</ab>
+<ab xml:id="c035L07" type="column" n="L07">瓜蔞　半夏　為<hi rend="small">㆑</hi>丸<hi rend="small">ト</hi>與<hi rend="small">フ㆓</hi>二十貼<hi rend="small">ヲ㆒</hi>用<hi rend="small">㆓</hi></ab>
+<ab xml:id="c035L08" type="column" n="L08">人參湯<hi rend="small">ヲ㆒</hi>送下<hi rend="small">ス</hi>呑滿<hi rend="small">モ</hi>亦安<hi rend="small">シ</hi></ab>
+<ab xml:id="c035L09" type="column" n="L09">汪留能年三十五歳因<hi rend="small">テ㆓</hi>連夜勞倦<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c035L10" type="column" n="L10">不<hi rend="small">㆑</hi>得<hi rend="small">㆑</hi>睡<hi rend="small">コトヲ</hi>感<hi rend="small">シ㆓</hi>一咳嗽<hi rend="small">ヲ㆒</hi>痰如<hi rend="small">シ㆓</hi>黄白膿<hi rend="small">ノ㆒</hi>嗽</ab>
+<ab xml:id="c035L11" type="column" n="L11">聲不<hi rend="small">㆑</hi>出<hi rend="small">テ</hi>初春大<hi rend="small">ニ</hi>寒<hi rend="small">シ</hi>與<hi rend="small">テ㆓</hi>小青龍湯四</ab>
+<ab xml:id="c035L12" type="column" n="L12">貼<hi rend="small">ヲ㆒</hi>覺<hi rend="small">フ㆔</hi>咽喉<hi rend="small">ニ</hi>有<hi rend="small">ル㆓</hi>絲血<hi rend="small">㆒</hi>腥氣逆上<hi rend="small">シ</hi>遂<hi rend="small">ニ</hi>下<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c035L13" type="column" n="L13">血線<hi rend="small">ヲ㆒</hi>自<hi rend="small">リ㆓</hi>口中<hi rend="small">ノ</hi>左邊<hi rend="small">㆒</hi>出<hi rend="small">ス㆓</hi>一條<hi rend="small">ヲ㆒</hi>遂<hi rend="small">ニ</hi>頃<hi rend="small">コロ</hi>止<hi rend="small">ム</hi>如</ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01"><hi rend="small">㆑</hi>此<hi rend="small">ノ</hi>毎<hi rend="small">ニ㆓</hi>一晝夜<hi rend="small">㆒</hi>十餘次其脉弦大散</ab>
+<ab xml:id="c036R02" type="column" n="R02">弱左<hi rend="small">リ</hi>大<hi rend="small">ニシテ</hi>為<hi rend="small">ス㆓</hi>甚<hi rend="small">ヲ㆒</hi>大倦<hi rend="small">テ</hi>而苦<hi rend="small">ム㆓</hi>於嗽<hi rend="small">ヲ㆒</hi>予作<hi rend="small">㆓</hi></ab>
+<ab xml:id="c036R03" type="column" n="R03">勞倦感<hi rend="small">㆑</hi>寒<hi rend="small">ヲ㆒</hi>蓋<hi rend="small">シ</hi>強<hi rend="small">テ</hi>與<hi rend="small">テ㆓</hi>青龍燥熱之劑<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c036R04" type="column" n="R04">以<hi rend="small">テ</hi>動<hi rend="small">ス㆓</hi>其<hi rend="small">ノ</hi>血<hi rend="small">ヲ㆒</hi>不<hi rend="small">ンハ㆓</hi>急<hi rend="small">ニ</hi>治<hi rend="small">セ㆒</hi>恐<hi rend="small">ハ</hi>成<hi rend="small">アン㆓</hi>肺痿<hi rend="small">ニ㆒</hi>遂<hi rend="small">ニ</hi>與<hi rend="small">ヘ㆓</hi></ab>
+<ab xml:id="c036R05" type="column" n="R05">人參　黄芪<hi rend="small">㆒</hi>　當歸　白术</ab>
+<ab xml:id="c036R06" type="column" n="R06">芍藥　陳皮多　甘草　生甘艸</ab>
+<ab xml:id="c036R07" type="column" n="R07">麻黄不<hi rend="small">㆑</hi>去<hi rend="small">ラ㆑</hi>節<hi rend="small">ヲ</hi>又與<hi rend="small">ルコト</hi>四貼<hi rend="small">ヲ</hi>藥熟<hi rend="small">シ</hi>而入<hi rend="small">レ㆓</hi></ab>
+<ab xml:id="c036R08" type="column" n="R08">藕汁兩日<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c036R09" type="column" n="R09">却<hi rend="small">テ</hi>於<hi rend="small">テ㆓</hi>前藥<hi rend="small">ニ㆒</hi>去<hi rend="small">テ㆓</hi>麻黄<hi rend="small">ヲ㆒</hi>又與<hi rend="small">フ㆓</hi>四貼<hi rend="small">ヲ㆒</hi>而</ab>
+<ab xml:id="c036R10" type="column" n="R10">血證除<hi rend="small">ク</hi>脉<hi rend="small">ノ</hi>之散大未<hi rend="small">タ㆓</hi>收斂<hi rend="small">セ</hi>又亦</ab>
+<ab xml:id="c036R11" type="column" n="R11">倦甚<hi rend="small">シ</hi>食少<hi rend="small">シ</hi>遂<hi rend="small">ニ</hi>於<hi rend="small">テ㆓</hi>前藥<hi rend="small">ニ㆒</hi>去<hi rend="small">リ㆓</hi>藕汁<hi rend="small">ヲ㆒</hi>加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c036R12" type="column" n="R12">黄芩砂仁半夏<hi rend="small">ヲ㆒</hi>半月<hi rend="small">ニシテ</hi>而安<hi rend="small">シ</hi></ab>
+<ab xml:id="c036R13" type="column" n="R13">一婦人年三十八歳患<hi rend="small">ヘ㆓</hi>積嗽<hi rend="small">ヲ㆒</hi>腹有<hi rend="small">リ</hi></ab>
+<ab xml:id="c036R14" type="column" n="R14">塊内蒸熱治<hi rend="small">ルニ</hi>以<hi rend="small">テ㆓</hi>　貝母　瓜蔞</ab>
+<ab xml:id="c036L01" type="column" n="L01">南星　香附米一兩　姜黄</ab>
+<ab xml:id="c036L02" type="column" n="L02">藍實二匁半白术二兩<hi rend="small">ヲ㆒</hi>煎<hi rend="small">シ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c036L03" type="column" n="L03">一婦人患<hi rend="small">㆓</hi>積嗽<hi rend="small">ヲ㆒</hi>治法黄芩　黄連</ab>
+<ab xml:id="c036L04" type="column" n="L04">香附　貝母　瓜蔞　生甘艸</ab>
+<ab xml:id="c036L05" type="column" n="L05">陳皮　茯苓　白术　知母</ab>
+<ab xml:id="c036L06" type="column" n="L06">杏仁　桑白皮　瀉<hi rend="small">メ㆑</hi>肺<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c036L07" type="column" n="L07">顧虎金患<hi rend="small">㆓</hi>積鬰嗽<hi rend="small">ヲ㆒</hi>治<hi rend="small">ルニ</hi>以<hi rend="small">テ㆓</hi></ab>
+<ab xml:id="c036L08" type="column" n="L08">貝母　黄芩　香附　瓜蔞</ab>
+<ab xml:id="c036L09" type="column" n="L09">青黛一兩半<hi rend="small">ヲ㆒</hi>丸<hi rend="small">スル</hi>ヿ如<hi rend="small">ク㆓</hi>梧子大<hi rend="small">㆒</hi>毎服</ab>
+<ab xml:id="c036L10" type="column" n="L10">五十丸白湯<hi rend="small">ヲ</hi>以送<hi rend="small">リ</hi>下<hi rend="small">ス</hi>食遠</ab>
+<ab xml:id="c036L11" type="column" n="L11">杜齊能年一十九歳因<hi rend="small">テ㆓</hi>喫<hi rend="small">シ㆑</hi>麵<hi rend="small">ヲ㆒</hi>遍身</ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">痛<hi rend="small">ミ</hi>發熱咳嗽有<hi rend="small">リ㆑</hi>痰治<hi rend="small">ルニ</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c037R02" type="column" n="R02">蒼术一匁半　陳皮一匁　羌活</ab>
+<ab xml:id="c037R03" type="column" n="R03">茯苓　防風　黄芩　川芎</ab>
+<ab xml:id="c037R04" type="column" n="R04">甘草三匁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c037R05" type="column" n="R05">右作<hi rend="small">㆓</hi>一服<hi rend="small">ト</hi>姜三片煎半<hi rend="small">ハ</hi>飽<hi rend="small">ナル</hi>時服<hi rend="small">ス</hi></ab>
+<ab xml:id="c037R06" type="column" n="R06">治<hi rend="small">ス㆑</hi>嗽<hi rend="small">ヲ</hi>大抵多<hi rend="small">クハ</hi>姜以<hi rend="small">テ㆑</hi>辛<hi rend="small">ヲ</hi>散<hi rend="small">ス㆑</hi>之</ab>
+<ab xml:id="c037R07" type="column" n="R07">魯太平患<hi rend="small">㆓</hi>痰嗽<hi rend="small">ヲ㆒</hi>脇下疼痛<hi rend="small">ス</hi>先<hi rend="small">ツ</hi>以<hi rend="small">㆓</hi>白</ab>
+<ab xml:id="c037R08" type="column" n="R08">芥子<hi rend="small">ヲ</hi>研<hi rend="small">シ㆓</hi>姜汁竹瀝<hi rend="small">ニ㆒</hi>用<hi rend="small">㆓</hi>瓜蔞杏仁桔</ab>
+<ab xml:id="c037R09" type="column" n="R09">梗風化硝<hi rend="small">ヲ㆒</hi>姜蚕<hi rend="small">ヲ</hi>以丸<hi rend="small">シ</hi>噙<hi rend="small">ミ</hi>化<hi rend="small">シ㆑</hi>之<hi rend="small">ヲ</hi>茶湯<hi rend="small">ニテ</hi>嚥下<hi rend="small">ス</hi></ab>
+<ab xml:id="c037R10" type="column" n="R10">○痰飲　十</ab>
+<ab xml:id="c037R11" type="column" n="R11">鄧高哥患<hi rend="small">フ㆓</hi>痰血滯<hi rend="small">テ</hi>不<hi rend="small">㆑</hi>行<hi rend="small">フ</hi>胸中<hi rend="small">ニ</hi>有<hi rend="small">ル㆑</hi>飲</ab>
+<ab xml:id="c037R12" type="column" n="R12">者服<hi rend="small">ス㆓</hi>韭菜<hi rend="small">ノ</hi>自然汁<hi rend="small">ヲ㆒</hi>冷<hi rend="small">ニ</hi>喫<hi rend="small">ス</hi>三口銀盞</ab>
+<ab xml:id="c037R13" type="column" n="R13">胸中煩燥不<hi rend="small">モ㆑</hi>寧<hi rend="small">カラ</hi>無<hi rend="small">シ㆑</hi>妨<hi rend="small">ケ</hi>但服<hi rend="small">ノ</hi>後即<hi rend="small">チ</hi></ab>
+<ab xml:id="c037L01" type="column" n="L01">愈後服<hi rend="small">㆓</hi>抑痰丸<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c037L02" type="column" n="L02">瓜蔞一兩　半夏二匁　貝母二匁</ab>
+<ab xml:id="c037L03" type="column" n="L03">末<hi rend="small">シ㆑</hi>之炊<hi rend="small">テ</hi>餅<hi rend="small">ヲ</hi>丸<hi rend="small">ス㆓</hi>如<hi rend="small">シ㆓</hi>麻子大<hi rend="small">㆒</hi>姜湯<hi rend="small">ニテ</hi>送<hi rend="small">リ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c037L04" type="column" n="L04">馮大祐年二十七歳濕熱勞倦新</ab>
+<ab xml:id="c037L05" type="column" n="L05">婚<hi rend="small">ノ</hi>胸膈不<hi rend="small">㆑</hi>快<hi rend="small">ク</hi>覺<hi rend="small">フ㆑</hi>有<hi rend="small">ルヲ㆓</hi>冷飲<hi rend="small">㆒</hi>脉濇<hi rend="small">リ</hi>大<hi rend="small">ニ</hi>克</ab>
+<ab xml:id="c037L06" type="column" n="L06">多<hi rend="small">ク</hi>得<hi rend="small">㆓</hi>辛温導散<hi rend="small">ノ</hi>藥<hi rend="small">ヲ㆒</hi>血氣倶<hi rend="small">ニ</hi>傷<hi rend="small">ル</hi>治<hi rend="small">ルニ</hi>以<hi rend="small">㆓</hi></ab>
+<ab xml:id="c037L07" type="column" n="L07">蒼术　白术　半夏</ab>
+<ab xml:id="c037L08" type="column" n="L08">陳皮半兩芍藥六分龜板七匁半</ab>
+<ab xml:id="c037L09" type="column" n="L09">炒黄柏一匁半　黄芩二匁　砂仁</ab>
+<ab xml:id="c037L10" type="column" n="L10">定嘔下氣　甘草一匁</ab>
+<ab xml:id="c037L11" type="column" n="L11">右末<hi rend="small">メ</hi>炊餅<hi rend="small">ヲ</hi>以丸<hi rend="small">シ</hi>食前<hi rend="small">ニ</hi>姜湯<hi rend="small">ニテ</hi>送<hi rend="small">リ</hi>下<hi rend="small">ス</hi>四十丸</ab>
+<ab xml:id="c037L12" type="column" n="L12">○噎塞　十一</ab>
+<ab xml:id="c037L13" type="column" n="L13">王仲延汚血在<hi rend="small">リ㆓</hi>胸口<hi rend="small">ニ㆒</hi>毎食餠<hi rend="small">シ</hi>而成<hi rend="small">ル</hi></ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/37"/>
+<ab xml:id="c038R01" type="column" n="R01"><hi rend="small">㆑</hi>痰皆食之所<hi rend="small">㆑</hi>為也令試<hi rend="small">ニ</hi>思<hi rend="small">フ㆑</hi>之自云<hi rend="small">フ</hi></ab>
+<ab xml:id="c038R02" type="column" n="R02">去年臘月毎早<gap reason="illegible"/><gap reason="illegible"/>點刺酒過寒</ab>
+<ab xml:id="c038R03" type="column" n="R03">所致逐<hi rend="small">ニ</hi>教<hi rend="small">ニ</hi>以<hi rend="small">㆓</hi>韭汁<hi rend="small">ヲ㆒</hi>毎早半盞冷<hi rend="small">ニ</hi>飲</ab>
+<ab xml:id="c038R04" type="column" n="R04"><hi rend="small">㆓</hi>之<hi rend="small">ヲ</hi>盡<hi rend="small">シ㆒</hi>韭汁一片<hi rend="small">ヲ</hi>而安<hi rend="small">シ</hi></ab>
+<ab xml:id="c038R05" type="column" n="R05">杜得年年六十八歳遠<hi rend="small">ク</hi>行<hi rend="small">コト</hi>四十年</ab>
+<ab xml:id="c038R06" type="column" n="R06">問<hi rend="small">フニ㆓</hi>其<hi rend="small">ノ</hi>病因<hi rend="small">ヲ㆒</hi>言<hi rend="small">ク</hi>本是<hi rend="small">レ</hi>蜀人<hi rend="small">ナリ</hi>出<hi rend="small">ル㆑</hi>家<hi rend="small">ヲ</hi>時其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c038R07" type="column" n="R07">母在<hi rend="small">リ㆓</hi>堂<hi rend="small">ニ㆒</hi>及<hi rend="small">テ㆓</hi>遊<hi rend="small">フニ</hi>呉地<hi rend="small">ニ㆒</hi>今二十七年念<hi rend="small">フ</hi></ab>
+<ab xml:id="c038R08" type="column" n="R08"><hi rend="small">㆑</hi>母<hi rend="small">ヲ</hi>之心不<hi rend="small">㆑</hi>可<hi rend="small">カラ㆑</hi>遏<hi rend="small">ム</hi>也欲<hi rend="small">スルニ㆑</hi>歸<hi rend="small">ント</hi>無<hi rend="small">シ㆓</hi>腰纏<hi rend="small">㆒</hi>徒</ab>
+<ab xml:id="c038R09" type="column" n="R09">爾<hi rend="small">トシテ</hi>朝夕西望<hi rend="small">シ</hi>而泣<hi rend="small">ク</hi>遂<hi rend="small">ニ</hi>得<hi rend="small">タリ㆓</hi>此<hi rend="small">ノ</hi>病<hi rend="small">ヲ㆒</hi>先生</ab>
+<ab xml:id="c038R10" type="column" n="R10">令<hi rend="small">テ㆓</hi>其<hi rend="small">ヲ</hi>隔壁<hi rend="small">ニ㆒</hi>安宿<hi rend="small">ヲ</hi>毎日以<hi rend="small">㆓</hi>牛肉熟肚</ab>
+<ab xml:id="c038R11" type="column" n="R11">甘脆之物<hi rend="small">ヲ㆒</hi>煮<hi rend="small">テ</hi>爛爛<hi rend="small">トシ</hi>與<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>凡<hi rend="small">ソ</hi>半月餘</ab>
+<ab xml:id="c038R12" type="column" n="R12">且<hi rend="small">ツ</hi>時<hi rend="small">ニ</hi>慰<hi rend="small">メ㆓</hi>勞<hi rend="small">シ㆑</hi>之<hi rend="small">ヲ</hi>曰<hi rend="small">ク</hi>汝歸<hi rend="small">レ㆓</hi>蜀<hi rend="small">ニ㆒</hi>吾<hi rend="small">レ</hi>助<hi rend="small">ケン㆓</hi>鈔十</ab>
+<ab xml:id="c038R13" type="column" n="R13">錠<hi rend="small">ヲ㆒</hi>我不<hi rend="small">㆑</hi>望<hi rend="small">マ㆑</hi>報<hi rend="small">ヲ</hi>但欲<hi rend="small">スル㆑</hi>救<hi rend="small">ント㆓</hi>爾<hi rend="small">ノ</hi>之死命<hi rend="small">ヲ㆒</hi>耳</ab>
+<ab xml:id="c038L01" type="column" n="L01">觀<hi rend="small">ルニ㆓</hi>其<hi rend="small">ノ</hi>形<hi rend="small">ヲ㆒</hi>稍<hi rend="small">ヤ</hi>甦<hi rend="small">シ</hi>脉充<hi rend="small">ツ</hi>與<hi rend="small">フ㆓</hi>桃仁承氣湯<hi rend="small">㆒</hi></ab>
+<ab xml:id="c038L02" type="column" n="L02">一日<hi rend="small">ニ</hi>三貼下<hi rend="small">ス㆑</hi>之倶<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>血塊痰積左</ab>
+<ab xml:id="c038L03" type="column" n="L03">止<hi rend="small">ム</hi>次<hi rend="small">ノ</hi>日只<hi rend="small">タ</hi>與<hi rend="small">ヘ㆓</hi>菜<hi rend="small">ノ</hi>稀粥<hi rend="small">ヲ㆒</hi>又服<hi rend="small">セシメ㆓</hi>調理<hi rend="small">ノ</hi>藥<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c038L04" type="column" n="L04">半月遂<hi rend="small">ニ</hi>與<hi rend="small">テ㆓</hi>鈔一錠<hi rend="small">ヲ㆒</hi>送<hi rend="small">リ</hi>行<hi rend="small">ス</hi></ab>
+<ab xml:id="c038L05" type="column" n="L05">一婦人年四十一歳患<hi rend="small">フ㆓</hi>膈噎症<hi rend="small">ヲ㆒</hi>四</ab>
+<ab xml:id="c038L06" type="column" n="L06">物湯加<hi rend="small">㆓</hi>陳皮桃仁去<hi rend="small">ル㆓</hi>皮尖<hi rend="small">ヲ㆒</hi>生甘草</ab>
+<ab xml:id="c038L07" type="column" n="L07">紅花<hi rend="small">㆒</hi>酒煎<hi rend="small">シ</hi>驢尿<hi rend="small">ヲ</hi>以飲<hi rend="small">ム</hi>以<hi rend="small">テ</hi>防<hi rend="small">ク㆓</hi>其<hi rend="small">ノ</hi>生虫<hi rend="small">ヲ㆒</hi>也</ab>
+<ab xml:id="c038L08" type="column" n="L08">十貼<hi rend="small">ヲ</hi>而安<hi rend="small">シ</hi></ab>
+<ab xml:id="c038L09" type="column" n="L09">○翻胃　十二</ab>
+<ab xml:id="c038L10" type="column" n="L10">汪忠一官<hi rend="small">ハ</hi>浦江縣鄭家<hi rend="small">ノ</hi>婿<hi rend="small">ナリ</hi>富<hi rend="small">ル</hi>ヿ甚<hi rend="small">シ</hi>先</ab>
+<ab xml:id="c038L11" type="column" n="L11">冨後貧<hi rend="small">シ</hi>患<hi rend="small">ヘ㆓</hi>膈噎痰<hi rend="small">ヲ㆒</hi>反胃吐食<hi rend="small">ス</hi>以<hi rend="small">㆓</hi>黄</ab>
+<ab xml:id="c038L12" type="column" n="L12">連<hi rend="small">ヲ</hi>細<hi rend="small">ニ</hi>切<hi rend="small">リ</hi>用<hi rend="small">㆓</hi>姜汁<hi rend="small">ヲ㆒</hi>慢火<hi rend="small">ニテ</hi>炒<hi rend="small">リ</hi>乾<hi rend="small">シ</hi>研末<hi rend="small">ヲ</hi>三</ab>
+<ab xml:id="c038L13" type="column" n="L13">匁　山查一匁入<hi rend="small">㆓</hi>保和丸末六匁<hi rend="small">㆒</hi>右末</ab>
+<pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/38"/>
+<ab xml:id="c039R01" type="column" n="R01">之粥<hi rend="small">ヲ</hi>以丸<hi rend="small">シ㆓</hi>坏子<hi rend="small">ノ</hi>為<hi rend="small">㆑</hi>衣<hi rend="small">ト</hi>人參湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>竹瀝<hi rend="small">㆒</hi></ab>
+<ab xml:id="c039R02" type="column" n="R02">再<hi rend="small">ヒ</hi>煎<hi rend="small">シ</hi>下<hi rend="small">ス</hi>六十丸</ab>
+<ab xml:id="c039R03" type="column" n="R03">又方治<hi rend="small">㆓</hi>翻胃積飲<hi rend="small">ヲ㆒</hi>通用益氣散為</ab>
+<ab xml:id="c039R04" type="column" n="R04">栗<hi rend="small">ノ㆑</hi>以<hi rend="small">㆓</hi>生姜自然汁<hi rend="small">ヲ</hi>澄白脚丸<hi rend="small">ニ㆓</hi>小丸</ab>
+<ab xml:id="c039R05" type="column" n="R05">子<hi rend="small">㆒</hi>時<hi rend="small">ヨリノ</hi>服<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c039R06" type="column" n="R06">又制<hi rend="small">ス㆓</hi>一方<hi rend="small">ヲ㆒</hi>　呉茱萸　黄連炒</ab>
+<ab xml:id="c039R07" type="column" n="R07">貝母　瓜蔞　轉草</ab>
+<ab xml:id="c039R08" type="column" n="R08">一方加<hi rend="small">㆓</hi>　陳皮　白术　枳實<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c039R09" type="column" n="R09">為<hi rend="small">㆑</hi>丸<hi rend="small">ト</hi>服<hi rend="small">セ㆓</hi>五十丸<hi rend="small">ヲ㆒</hi>淡姜湯<hi rend="small">ニテ</hi>送<hi rend="small">リ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c039R10" type="column" n="R10">石平分年五十三歳患<hi rend="small">フ㆓</hi>翻胃<hi rend="small">ヲ㆒</hi>但<hi rend="small">タ</hi>能<hi rend="small">ク</hi></ab>
+<ab xml:id="c039R11" type="column" n="R11">食<hi rend="small">フ㆑</hi>粥<hi rend="small">ヲ</hi>一口喫下<hi rend="small">スルニ</hi>膈<hi rend="small">ニ</hi>有<hi rend="small">テ㆓</hi>一茶碟<hi rend="small">ニ㆒</hi>放<hi rend="small">シ㆓</hi>其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c039R12" type="column" n="R12">間<hi rend="small">ニ㆒</hi>便<hi rend="small">チ</hi>連<hi rend="small">テ㆑</hi>粥<hi rend="small">ヲ</hi>盡<hi rend="small">ク</hi>但<hi rend="small">タ</hi>出不能<hi rend="small">㆑</hi>下魚肉倶<hi rend="small">ニ</hi>不</ab>
+<ab xml:id="c039R13" type="column" n="R13"><hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>下咽上能<hi rend="small">ク</hi>食<hi rend="small">㆓</hi>稀粥<hi rend="small">ヲ㆒</hi>其人起居如<hi rend="small">シ</hi></ab>
+<ab xml:id="c039L01" type="column" n="L01">常用<hi rend="small">テ㆓</hi>凉膈散<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>桔梗<hi rend="small">ヲ㆒</hi>若<hi rend="small">シ</hi>向上常<hi rend="small">ニ</hi>覺<hi rend="small">㆓</hi></ab>
+<ab xml:id="c039L02" type="column" n="L02">發熱<hi rend="small">スル</hi>ヿ<hi rend="small">ヲ㆒</hi>大便結<hi rend="small">ス</hi>此咽膈燥痰所<hi rend="small">㆑</hi>礙加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c039L03" type="column" n="L03">白蜜<hi rend="small">ヲ㆒</hi>飲<hi rend="small">マシム㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c039L04" type="column" n="L04">反胃若<hi rend="small">シ</hi>爽實火盛<hi rend="small">ナル</hi>之人<hi rend="small">ニ</hi>先以<hi rend="small">㆓</hi>瓜蒂</ab>
+<ab xml:id="c039L05" type="column" n="L05">散<hi rend="small">ヲ㆒</hi>吐<hi rend="small">セシム㆑</hi>之<hi rend="small">ヲ</hi>後用<hi rend="small">㆓</hi>　大黄　皂角</ab>
+<ab xml:id="c039L06" type="column" n="L06">黒牽牛　消朴硝<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c039L07" type="column" n="L07">右糊<hi rend="small">ニテ</hi>為<hi rend="small">シ㆑</hi>丸姜湯<hi rend="small">ニテ</hi>送下<hi rend="small">ス</hi>十五丸</ab>
+<ab xml:id="c039L08" type="column" n="L08">一木匠台州<hi rend="small">ノ</hi>人<hi rend="small">ナリ</hi>年三十歳勤<hi rend="small">テ㆓</hi>於工</ab>
+<ab xml:id="c039L09" type="column" n="L09">作<hi rend="small">ニ㆒</hi>而有<hi rend="small">リ㆓</hi>木妻<hi rend="small">㆒</hi>且<hi rend="small">ツ</hi>喜<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>其<hi rend="small">ノ</hi>人面白<hi rend="small">シ</hi>病<hi rend="small">㆓</hi></ab>
+<ab xml:id="c039L10" type="column" n="L10">翻胃<hi rend="small">ヲ㆒</hi>半載其脉澁<hi rend="small">リ</hi>而不<hi rend="small">㆑</hi>勻<hi rend="small">ヒトシカラ</hi>重<hi rend="small">ク</hi>則大<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c039L11" type="column" n="L11">而無<hi rend="small">㆑</hi>力大便七八九日<hi rend="small">ニ</hi>方<hi rend="small">ニ</hi>一行背</ab>
+<ab xml:id="c039L12" type="column" n="L12">燥結如<hi rend="small">シ㆓</hi>羊糞<hi rend="small">ノ㆒</hi>至<hi rend="small">ル㆑</hi>甚<hi rend="small">ニ</hi>痩弱<hi rend="small">ニシテ</hi>無<hi rend="small">キニ㆑</hi>力<hi rend="small">ヲ</hi>與<hi rend="small">ヘ㆓</hi>甘</ab>
+<ab xml:id="c039L13" type="column" n="L13">蔗汁<hi rend="small">ヲ㆒</hi>煎<hi rend="small">シ㆓</hi>六君子湯<hi rend="small">ヲ㆒</hi>加<hi rend="small">㆓</hi>附子大黄<hi rend="small">ヲ㆒</hi>與<hi rend="small">フ</hi></ab>
+<pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/39"/>
+<ab xml:id="c040R01" type="column" n="R01">之<hi rend="small">ヲ</hi>候<hi rend="small">フ㆓</hi>大便<hi rend="small">ヲ</hi>稍潤<hi rend="small">ニ㆒</hi>令<hi rend="small">ム㆑</hi>謝去<hi rend="small">リ㆓</hi>工作卧<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c040R02" type="column" n="R02">牛家<hi rend="small">ノ</hi>新温<hi rend="small">ノ</hi>牛乳細細呷<hi rend="small">ススル㆑</hi>之<hi rend="small">ヲ</hi>毎飲<hi rend="small">㆓</hi>盞<hi rend="small">ノ</hi></ab>
+<ab xml:id="c040R03" type="column" n="R03">一盃<hi rend="small">ヲ㆒</hi>夜五七次盡<hi rend="small">シ</hi>却<hi rend="small">フ㆓</hi>食物<hi rend="small">ヲ㆒</hi>以漸<hi rend="small">ク</hi>而</ab>
+<ab xml:id="c040R04" type="column" n="R04">至<hi rend="small">リ㆓</hi>八九次<hi rend="small">ニ㆒</hi>半月<hi rend="small">ニ</hi>大便潤<hi rend="small">フ</hi>如<hi rend="small">ク㆑</hi>此兩月<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c040R05" type="column" n="R05">而安<hi rend="small">シ</hi></ab>
+<ab xml:id="c040R06" type="column" n="R06">呂公遜杭州<hi rend="small">ノ</hi>人患<hi rend="small">㆓</hi>膈氣<hi rend="small">ヲ㆒</hi>年四十歳</ab>
+<ab xml:id="c040R07" type="column" n="R07">翻胃兩月矣口乾<hi rend="small">テ</hi>不<hi rend="small">㆑</hi>喜<hi rend="small">㆓</hi>飲食<hi rend="small">ヲ㆒</hi>有<hi rend="small">ル㆑</hi>時<hi rend="small">ニ</hi></ab>
+<ab xml:id="c040R08" type="column" n="R08">吐<hi rend="small">ク</hi>則<hi rend="small">チ</hi>不<hi rend="small">㆑</hi>吐<hi rend="small">セ</hi>吐<hi rend="small">スル</hi>時<hi rend="small">ハ</hi>則涎裹<hi rend="small">テ㆑</hi>物<hi rend="small">ヲ</hi>而出<hi rend="small">ツ</hi>吐後</ab>
+<ab xml:id="c040R09" type="column" n="R09">胸脇方<hi rend="small">ニ</hi>快<hi rend="small">シ</hi>其<hi rend="small">ノ</hi>脉倶<hi rend="small">ニ</hi>澁重<hi rend="small">ク</hi>按<hi rend="small">ス</hi>則弦大蓋</ab>
+<ab xml:id="c040R10" type="column" n="R10">其<hi rend="small">ノ</hi>壮年多<hi rend="small">ク</hi>食<hi rend="small">㆓</hi>金石房中之藥<hi rend="small">ヲ㆒</hi>所<hi rend="small">㆑</hi>致<hi rend="small">ス</hi></ab>
+<ab xml:id="c040R11" type="column" n="R11">時秋尚<hi rend="small">ヲ</hi>熱<hi rend="small">シ</hi>遂<hi rend="small">ニ</hi>令<hi rend="small">㆑</hi>其<hi rend="small">ヲ</hi>多<hi rend="small">ク</hi>作<hi rend="small">㆓</hi>竹瀝煮茶</ab>
+<ab xml:id="c040R12" type="column" n="R12">粥<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>代<hi rend="small">ル㆓</hi>米飲<hi rend="small">ニ㆒</hi>毎<hi rend="small">ニ</hi>一二啜<hi rend="small">ヲ</hi>而止<hi rend="small">ム</hi>却<hi rend="small">テ</hi>帶</ab>
+<ab xml:id="c040R13" type="column" n="R13">濕頻頻<hi rend="small">ニ</hi>與<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>自<hi rend="small">リ㆑</hi>此不<hi rend="small">㆑</hi>吐至<hi rend="small">テ㆓</hi>旬日<hi rend="small">ニ㆒</hi>稍稍凉<hi rend="small">シ</hi></ab>
+<ab xml:id="c040L01" type="column" n="L01">以<hi rend="small">㆓</hi>流水<hi rend="small">ヲ㆒</hi>作<hi rend="small">リ㆓</hi>稀粥<hi rend="small">ヲ㆒</hi>入<hi rend="small">レ㆓</hi>少<hi rend="small">ノ</hi>竹瀝<hi rend="small">㆒</hi>與<hi rend="small">フ㆑</hi>之<hi rend="small">ヲ</hi>令</ab>
+<ab xml:id="c040L02" type="column" n="L02"><hi rend="small">㆑</hi>以<hi rend="small">㆓</hi>四物湯<hi rend="small">ヲ</hi>加<hi rend="small">㆓</hi>陳皮<hi rend="small">ヲ㆒</hi>益<hi rend="small">サ㆓</hi>其<hi rend="small">ノ</hi>血<hi rend="small">㆒</hi>月餘<hi rend="small">ヲ</hi>而</ab>
+<ab xml:id="c040L03" type="column" n="L03">安<hi rend="small">シ</hi></ab>
+<ab xml:id="c040L04" type="column" n="L04">○鼓脹　十三</ab>
+<ab xml:id="c040L05" type="column" n="L05">一婦人年三十一歳患<hi rend="small">フ㆓</hi>腹脹<hi rend="small">ヲ㆒</hi>水腫</ab>
+<ab xml:id="c040L06" type="column" n="L06">氣虚單鼓面腫治<hi rend="small">スルニ</hi>以<hi rend="small">㆓</hi></ab>
+<ab xml:id="c040L07" type="column" n="L07">人參　白术　茯苓　厚朴</ab>
+<ab xml:id="c040L08" type="column" n="L08">大腹皮斂氣　紫蘇梗　萊服子</ab>
+<ab xml:id="c040L09" type="column" n="L09">陳皮瀉滿　海金沙　木通利</ab>
+<ab xml:id="c040L10" type="column" n="L10">以水　木香運氣<hi rend="small">ヲ</hi>生甘草<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c040L11" type="column" n="L11">一婦人年三十九歳患<hi rend="small">㆓</hi>氣血<hi rend="small">㆒</hi>久虚<hi rend="small">ス</hi>單</ab>
+<ab xml:id="c040L12" type="column" n="L12">鼓腹脹因<hi rend="small">テ㆓</hi>氣餒<hi rend="small">ニ㆒</hi>不<hi rend="small">㆑</hi>能<hi rend="small">㆓</hi>運行<hi rend="small">㆒スル</hi>ヿ多<hi rend="small">ク</hi>死<hi rend="small">ス</hi>但</ab>
+<ab xml:id="c040L13" type="column" n="L13">面腫<hi rend="small">シ</hi>手足或<hi rend="small">ハ</hi>腫<hi rend="small">シ</hi>氣尚行<hi rend="small">㆓</hi>陽分<hi rend="small">ヲ㆒</hi>來應</ab>
+<pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/40"/>
+<ab xml:id="c041R01" type="column" n="R01">尚可<hi rend="small">シ㆑</hi>治<hi rend="small">ス</hi></ab>
+<ab xml:id="c041R02" type="column" n="R02">人參　白术　川芎　當歸</ab>
+<ab xml:id="c041R03" type="column" n="R03">白芍藥酸<hi rend="small">ハ</hi>斂<hi rend="small">㆑</hi>脹　滑石燥<hi rend="small">シ㆑</hi>濕<hi rend="small">ヲ</hi>兼<hi rend="small">テ</hi>利<hi rend="small">㆓</hi></ab>
+<ab xml:id="c041R04" type="column" n="R04">大腹皮斂氣　紫蘇梗　小便<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c041R05" type="column" n="R05">萊菔子大根子　陳皮泄<hi rend="small">ス㆑</hi>滿<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c041R06" type="column" n="R06">海石砂　木通以<hi rend="small">テ</hi>利<hi rend="small">ス㆑</hi>水<hi rend="small">ヲ</hi>木香</ab>
+<ab xml:id="c041R07" type="column" n="R07">運<hi rend="small">ス㆑</hi>氣<hi rend="small">ヲ</hi>生甘艸<hi rend="small">ニテ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c041R08" type="column" n="R08">江廣四官年四十六歳病<hi rend="small">ム㆑</hi>瘡<hi rend="small">ヲ</hi>半年</ab>
+<ab xml:id="c041R09" type="column" n="R09">患<hi rend="small">㆓</hi>腹脹<hi rend="small">ヲ㆒</hi>脉弦手足痩<hi rend="small">テ</hi>而腹大狀<hi rend="small">チ</hi>如<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c041R10" type="column" n="R10">蜘蛛<hi rend="small">ノ㆒</hi></ab>
+<ab xml:id="c041R11" type="column" n="R11">人參為君　當歸　川芎</ab>
+<ab xml:id="c041R12" type="column" n="R12">芍藥為臣<hi rend="small">ト</hi>　黄連　陳皮</ab>
+<ab xml:id="c041R13" type="column" n="R13">茯苓　厚朴為佐<hi rend="small">ト</hi></ab>
+<ab xml:id="c041L01" type="column" n="L01">生甘艸些少作<hi rend="small">リ㆑</hi>湯飲<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>一日<hi rend="small">ニ</hi>定<hi rend="small">テ</hi>三</ab>
+<ab xml:id="c041L02" type="column" n="L02">次彼<hi rend="small">レ</hi>亦嚴<hi rend="small">ク</hi>守<hi rend="small">ル㆓</hi>戒忌<hi rend="small">ヲ㆒</hi>二月<hi rend="small">ノ</hi>後瘥愈<hi rend="small">ユ</hi>又</ab>
+<ab xml:id="c041L03" type="column" n="L03">半年<hi rend="small">ニシテ</hi>小便長<hi rend="small">ク</hi>而腫亦愈<hi rend="small">ユ</hi>中間雖<hi rend="small">モ㆓</hi>加</ab>
+<ab xml:id="c041L04" type="column" n="L04">減<hi rend="small">スト㆒</hi>大意<hi rend="small">ハ</hi>即<hi rend="small">チ</hi>是<hi rend="small">レ</hi>補中行濕<hi rend="small">ノミ</hi>而已</ab>
+<ab xml:id="c041L05" type="column" n="L05">胡能年四十二歳性亦嗜<hi rend="small">ミ㆑</hi>酒<hi rend="small">ヲ</hi>患<hi rend="small">フ㆑</hi>脹<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c041L06" type="column" n="L06">大便時<hi rend="small">ニ</hi>見<hi rend="small">ル㆓</hi>血<hi rend="small">ヲ㆒</hi>色黒<hi rend="small">ク</hi>而腹大<hi rend="small">ニ</hi>形<hi rend="small">チ</hi>如<hi rend="small">シ㆓</hi>鬼</ab>
+<ab xml:id="c041L07" type="column" n="L07">狀<hi rend="small">ノ㆒</hi>脉數<hi rend="small">ニシテ</hi>而澁<hi rend="small">リ</hi>重<hi rend="small">キハ</hi>似<hi rend="small">テ㆑</hi>弱<hi rend="small">ニ</hi>属<hi rend="small">ス㆓</hi>陰虚<hi rend="small">ニ㆒</hi></ab>
+<ab xml:id="c041L08" type="column" n="L08">四物湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>　黄芩　黄連</ab>
+<ab xml:id="c041L09" type="column" n="L09">木通　白术　陳皮　厚朴</ab>
+<ab xml:id="c041L10" type="column" n="L10">生甘草<hi rend="small">ヲ㆒</hi>作<hi rend="small">リ㆑</hi>湯<hi rend="small">ト</hi>與<hi rend="small">ヘ㆑</hi>之<hi rend="small">ヲ</hi>一月<hi rend="small">ニシテ</hi>而安<hi rend="small">シ</hi></ab>
+<ab xml:id="c041L11" type="column" n="L11">周廣一官患<hi rend="small">フ㆓</hi>腹脹<hi rend="small">ヲ㆒</hi>氣喘<hi rend="small">ス</hi>其<hi rend="small">ノ</hi>人虚<hi rend="small">シ</hi>有<hi rend="small">㆓</hi></ab>
+<ab xml:id="c041L12" type="column" n="L12">艾妾<hi rend="small">㆒</hi>治<hi rend="small">ルニ</hi>以<hi rend="small">㆓</hi>　人參三分　陳皮</ab>
+<pb n="042" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/41"/>
+<ab xml:id="c042R01" type="column" n="R01">白术　芍藥　大腹皮　木通</ab>
+<ab xml:id="c042R02" type="column" n="R02">木香　海金沙　滑石　茯苓</ab>
+<ab xml:id="c042R03" type="column" n="R03">粟米　黄芪　澤瀉　猪苓</ab>
+<ab xml:id="c042R04" type="column" n="R04">厚朴<hi rend="small">ヲ㆒</hi>數十貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c042R05" type="column" n="R05">何宗大年四十六歳氣弱<hi rend="small">ク</hi>膨<hi rend="small">フクレ</hi>浮腫<hi rend="small">ス</hi></ab>
+<ab xml:id="c042R06" type="column" n="R06">治<hi rend="small">スルニ</hi>以<hi rend="small">㆓</hi>人參　當歸一兩　白术二兩</ab>
+<ab xml:id="c042R07" type="column" n="R07">川芎七匁半　茯苓　白芍藥</ab>
+<ab xml:id="c042R08" type="column" n="R08">各一匁　陳皮　大腹皮　木通　厚</ab>
+<ab xml:id="c042R09" type="column" n="R09">朴　海金沙半匁　紫蘇梗　木香</ab>
+<ab xml:id="c042R10" type="column" n="R10">二匁右煎服<hi rend="small">ス</hi>後<hi rend="small">ニ</hi>浮腫盡<hi rend="small">ク</hi>退<hi rend="small">リ</hi>惟<hi rend="small">タ</hi>是<hi rend="small">ノ</hi>面</ab>
+<ab xml:id="c042R11" type="column" n="R11">未<hi rend="small">タ㆑</hi>消<hi rend="small">セ</hi>此<hi rend="small">レ</hi>陽明<hi rend="small">ノ</hi>經<hi rend="small">ノ</hi>氣虚大率難<hi rend="small">シ㆑</hi>退用<hi rend="small">㆓</hi></ab>
+<ab xml:id="c042R12" type="column" n="R12">白术茯苓<hi rend="small">ヲ㆒</hi>服<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>盡<hi rend="small">ク</hi>退<hi rend="small">ク</hi></ab>
+<ab xml:id="c042L01" type="column" n="L01">何能一官年五十歳嗜<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>病<hi rend="small">テ㆑</hi>瘡半</ab>
+<ab xml:id="c042L02" type="column" n="L02">月<hi rend="small">ニシテ</hi>患<hi rend="small">フ㆓</hi>腹脹<hi rend="small">ヲ㆒</hi>其<hi rend="small">ノ</hi>脉弦<hi rend="small">ニシテ</hi>而澁<hi rend="small">ル</hi>重<hi rend="small">ク</hi>按<hi rend="small">スル</hi>時<hi rend="small">ハ</hi>則大<hi rend="small">シ</hi></ab>
+<ab xml:id="c042L03" type="column" n="L03">治<hi rend="small">ルニ</hi>以<hi rend="small">ス㆓</hi>　人參為君當歸川芎為臣</ab>
+<ab xml:id="c042L04" type="column" n="L04">黄連　芍藥　陳皮　厚朴為佐<hi rend="small">ト</hi></ab>
+<ab xml:id="c042L05" type="column" n="L05">生甘草些少<hi rend="small">ヲ㆒</hi>作<hi rend="small">リ㆓</hi>濃湯<hi rend="small">ト㆒</hi>飲<hi rend="small">シ㆑</hi>之<hi rend="small">ヲ</hi>一日定<hi rend="small">テ</hi></ab>
+<ab xml:id="c042L06" type="column" n="L06">三次彼亦嚴<hi rend="small">ク</hi>守<hi rend="small">ル㆓</hi>戒忌<hi rend="small">ヲ㆒</hi>二月<hi rend="small">ニシテ</hi>瘥愈<hi rend="small">ユ</hi>又</ab>
+<ab xml:id="c042L07" type="column" n="L07">半月<hi rend="small">ニシテ</hi>小便長<hi rend="small">ク</hi>而脹亦愈<hi rend="small">ユ</hi>中間雖<hi rend="small">モ㆑</hi>有<hi rend="small">ト</hi></ab>
+<ab xml:id="c042L08" type="column" n="L08">加減<hi rend="small">㆒</hi>大意<hi rend="small">ハ</hi>只<hi rend="small">タ</hi>是<hi rend="small">レ</hi>補氣行濕<hi rend="small">ノミ</hi>而已</ab>
+<ab xml:id="c042L09" type="column" n="L09">李虚一官年四十歳性亦嗜<hi rend="small">ム㆑</hi>酒<hi rend="small">ヲ</hi>大便</ab>
+<ab xml:id="c042L10" type="column" n="L10">時<hi rend="small">ニ</hi>見<hi rend="small">ル㆑</hi>血<hi rend="small">ヲ</hi>春間<hi rend="small">ニ</hi>患<hi rend="small">㆑</hi>脹<hi rend="small">ヲ</hi>色黒<hi rend="small">ク</hi>而腹大<hi rend="small">ナリ</hi>形<hi rend="small">チ</hi>如<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c042L11" type="column" n="L11">鬼狀<hi rend="small">ノ㆒</hi>脉數<hi rend="small">ニシテ</hi>而澁<hi rend="small">ル</hi>重<hi rend="small">ク</hi>按<hi rend="small">スル</hi>時<hi rend="small">ハ</hi>似<hi rend="small">タリ㆑</hi>弱<hi rend="small">ニ</hi>属<hi rend="small">ス㆓</hi>陰虚</ab>
+<ab xml:id="c042L12" type="column" n="L12">四物湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　黄芩　黄連</ab>
+<ab xml:id="c042L13" type="column" n="L13">木通　白术　陳皮　厚朴</ab>
+<pb n="043" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/42"/>
+<ab xml:id="c043R01" type="column" n="R01">生甘草<hi rend="small">ヲ㆒</hi>作<hi rend="small">リ㆑</hi>湯<hi rend="small">ト</hi>與<hi rend="small">㆑</hi>之一月<hi rend="small">ニシテ</hi>而安<hi rend="small">シ</hi></ab>
+<ab xml:id="c043R02" type="column" n="R02">右二人者一<hi rend="small">リハ</hi>補<hi rend="small">㆓</hi>其<hi rend="small">ノ</hi>氣<hi rend="small">ヲ㆒</hi>一<hi rend="small">リハ</hi>補<hi rend="small">㆓</hi>其<hi rend="small">ノ</hi>血<hi rend="small">ヲ㆒</hi>大</ab>
+<ab xml:id="c043R03" type="column" n="R03">率相出入而皆復<hi rend="small">スル</hi>ヿ安<hi rend="small">シ</hi></ab>
+<ab xml:id="c043R04" type="column" n="R04">水腫　十四</ab>
+<ab xml:id="c043R05" type="column" n="R05">産後<hi rend="small">ノ</hi>婦人水腫必用<hi rend="small">テ㆓</hi>大補<hi rend="small">ヲ㆒</hi>氣血<hi rend="small">ヲ</hi>為</ab>
+<ab xml:id="c043R06" type="column" n="R06"><hi rend="small">㆑</hi>主<hi rend="small">ト</hi>少<hi rend="small">シク</hi>佐<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c043R07" type="column" n="R07">蒼术　茯苓　使<hi rend="small">㆓</hi>水<hi rend="small">ヲ</hi>自行降<hi rend="small">㆒</hi>用大</ab>
+<ab xml:id="c043R08" type="column" n="R08">白术補<hi rend="small">㆑</hi>脾<hi rend="small">ヲ</hi>　劑<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c043R09" type="column" n="R09">壅滿<hi rend="small">ハ</hi>用<hi rend="small">㆓</hi>　半夏　陳皮　香附<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c043R10" type="column" n="R10">異本<hi rend="small">ニ</hi>人參　木通</ab>
+<ab xml:id="c043R11" type="column" n="R11">有<hi rend="small">ハ㆑</hi>熱當<hi rend="small">㆑</hi>清<hi rend="small">ス㆓</hi>肺金<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c043R12" type="column" n="R12">麥門冬黄芩之属</ab>
+<ab xml:id="c043R13" type="column" n="R13">一方治<hi rend="small">㆓</hi>水腫<hi rend="small">ヲ㆒</hi>山梔子<hi rend="small">去皮用<hi rend="small">㆑</hi>仁槌<hi rend="small">ヌ</hi>｜碎米飲湯送</hi></ab>
+<ab xml:id="c043R14" type="column" n="R14">下<hi rend="small">ス</hi>一半匀</ab>
+<ab xml:id="c043L01" type="column" n="L01">一説胃脘熱病在<hi rend="small">ル㆑</hi>上者梔子帶皮</ab>
+<ab xml:id="c043L02" type="column" n="L02">炒用</ab>
+<ab xml:id="c043L03" type="column" n="L03"><hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c043L04" type="column" n="L04">楊士能年五十九歳患<hi rend="small">ヘ㆓</hi>水腫<hi rend="small">ヲ㆒</hi>腹大<hi rend="small">キ</hi>ヿ</ab>
+<ab xml:id="c043L05" type="column" n="L05">如<hi rend="small">㆑</hi>鼓當<hi rend="small">ニ㆑</hi>實<hi rend="small">ス㆓</hi>脾土<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c043L06" type="column" n="L06">白术為主茯苓　陳皮佐<hi rend="small">㆑</hi>之</ab>
+<ab xml:id="c043L07" type="column" n="L07">木通　海金沙　黄芪</ab>
+<ab xml:id="c043L08" type="column" n="L08">人參　當歸</ab>
+<ab xml:id="c043L09" type="column" n="L09">右五貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c043L10" type="column" n="L10">王京三官患<hi rend="small">㆓</hi>水腫<hi rend="small">ヲ㆒</hi>四肢手足倶<hi rend="small">ニ</hi>腫<hi rend="small">シ</hi></ab>
+<ab xml:id="c043L11" type="column" n="L11">氣喘<hi rend="small">ク</hi>　大戟為<hi rend="small">㆑</hi>末<hi rend="small">ト</hi>棗肉<hi rend="small">ニテ</hi>為<hi rend="small">㆑</hi>丸<hi rend="small">ト</hi>毎服十</ab>
+<ab xml:id="c043L12" type="column" n="L12">者<hi rend="small">ハ</hi>可<hi rend="small">㆑</hi>用<hi rend="small">㆑</hi>虚者<hi rend="small">ニハ</hi>　一丸滾大小水却<hi rend="small">テ</hi>快實<hi rend="small">ノ</hi></ab>
+<ab xml:id="c043L13" type="column" n="L13">不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>用<hi rend="small">㆑</hi>之　後以<hi rend="small">㆓</hi>　大腹皮　桑白</ab>
+<ab xml:id="c043L14" type="column" n="L14">皮　茯苓　五加皮　生姜</ab>
+<pb n="044" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/43"/>
+<ab xml:id="c044R01" type="column" n="R01">紫蘇　麻黄一匁<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c044R02" type="column" n="R02">婦人年三十八歳患<hi rend="small">㆓</hi>有<hi rend="small">ル㆑</hi>娠水腫<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c044R03" type="column" n="R03">鯉魚湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　五苓散人參<hi rend="small">㆒</hi></ab>
+<ab xml:id="c044R04" type="column" n="R04">治<hi rend="small">ルハ㆑</hi>濕<hi rend="small">ヲ</hi>加<hi rend="small">㆓</hi>蒼术一匁　厚朴　陳皮半匁</ab>
+<ab xml:id="c044R05" type="column" n="R05">蘿蔔子炒一匁　猪苓　澤瀉</ab>
+<ab xml:id="c044R06" type="column" n="R06">車前子　滑石各々一匁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c044R07" type="column" n="R07">作<hi rend="small">㆓</hi>一貼<hi rend="small">㆒</hi>若<hi rend="small">シ</hi>喘急<hi rend="small">シキニ</hi>加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c044R08" type="column" n="R08">苦葶藶<hi rend="small">ヲ㆒</hi>小便不<hi rend="small">㆑</hi>利<hi rend="small">ル</hi>者　牽牛又重<hi rend="small">キ</hi></ab>
+<ab xml:id="c044R09" type="column" n="R09">者加<hi rend="small">㆓</hi>車前子<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c044R10" type="column" n="R10">滑川散其濕毒自<hi rend="small">ラ</hi>消<hi rend="small">ス</hi>防已<hi rend="small">ハ</hi>治<hi rend="small">ス㆓</hi>腰</ab>
+<ab xml:id="c044R11" type="column" n="R11">以下濕<hi rend="small">ヲ㆒</hi>熱腫如<hi rend="small">シ㆓</hi>内傷胃弱<hi rend="small">キ</hi>者<hi rend="small">ニ㆒</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>用也</ab>
+<ab xml:id="c044R12" type="column" n="R12">黄濟川年七十六歳患<hi rend="small">ヘ㆓</hi>水腫<hi rend="small">ヲ㆒</hi>内</ab>
+<ab xml:id="c044R13" type="column" n="R13">經曰諸氣膹鬰<hi rend="small">ハ</hi>皆属<hi rend="small">ス㆓</hi>於肺<hi rend="small">ニ㆒</hi>諸濕腫</ab>
+<ab xml:id="c044L01" type="column" n="L01">滿<hi rend="small">ハ</hi>皆属<hi rend="small">ス㆓</hi>於脾<hi rend="small">ニ㆒</hi>諸腹脹大皆属<hi rend="small">ス㆓</hi>於熱</ab>
+<ab xml:id="c044L02" type="column" n="L02">蓋<hi rend="small">シ</hi>濕<hi rend="small">ハ</hi>者土之氣土者<hi rend="small">ハ</hi>火之子<hi rend="small">ナリ</hi>故濕</ab>
+<ab xml:id="c044L03" type="column" n="L03">病<hi rend="small">ハ</hi>毎<hi rend="small">ニ</hi>生<hi rend="small">ス㆓</hi>於熱<hi rend="small">ヨリ㆒</hi>熱氣<hi rend="small">ハ</hi>亦<hi rend="small">タ</hi>能<hi rend="small">ク</hi>自<hi rend="small">ラ</hi>濕者<hi rend="small">ハ</hi>子</ab>
+<ab xml:id="c044L04" type="column" n="L04">氣感<hi rend="small">ス㆓</hi>母濕<hi rend="small">ノ</hi>之變<hi rend="small">ヲ㆒</hi>也凡<hi rend="small">ソ</hi>治<hi rend="small">ニハ㆑</hi>痞<hi rend="small">ヲ</hi>腫<hi rend="small">ヲ</hi>者宜<hi rend="small">シ㆓</hi></ab>
+<ab xml:id="c044L05" type="column" n="L05">以<hi rend="small">㆑</hi>濕<hi rend="small">ヲ</hi>為<hi rend="small">㆑</hi>主<hi rend="small">ト㆒</hi>所<hi rend="small">㆑</hi>挾不<hi rend="small">ハ㆑</hi>同治法<hi rend="small">モ</hi>亦異<hi rend="small">ナリ</hi>或<hi rend="small">ハ</hi></ab>
+<ab xml:id="c044L06" type="column" n="L06">云治水治水<hi rend="small">ヲ</hi>立<hi rend="small">テ㆑</hi>説<hi rend="small">ヲ</hi>而欲<hi rend="small">ス㆘</hi>導<hi rend="small">テ㆑</hi>腎<hi rend="small">ヲ</hi>以决<hi rend="small">㆓</hi></ab>
+<ab xml:id="c044L07" type="column" n="L07">去<hi rend="small">シ㆑</hi>之<hi rend="small">ヲ</hi>豈理<hi rend="small">ナランヤ</hi>也哉蓋<hi rend="small">シ</hi>脾土衰弱<hi rend="small">ハ</hi>内因<hi rend="small">リ㆓</hi></ab>
+<ab xml:id="c044L08" type="column" n="L08">七情外傷<hi rend="small">ラル㆓</hi>六氣<hi rend="small">ニ㆒</hi>失<hi rend="small">フ㆓</hi>運化之職<hi rend="small">ヲ㆒</hi>清濁</ab>
+<ab xml:id="c044L09" type="column" n="L09">混淆<hi rend="small">シ</hi>鬰<hi rend="small">リ</hi>而為<hi rend="small">リ㆑</hi>水<hi rend="small">ト</hi>滲<hi rend="small">㆓</hi>透<hi rend="small">シ</hi>經絡<hi rend="small">ヲ㆒</hi>滲<hi rend="small">㆓</hi>流<hi rend="small">シ</hi>經</ab>
+<ab xml:id="c044L10" type="column" n="L10">谷<hi rend="small">ヲ</hi>濁腐<hi rend="small">ノ</hi>之氣壅<hi rend="small">㆓</hi>蔵<hi rend="small">シ</hi>津液<hi rend="small">ヲ㆒</hi>久久滯<hi rend="small">キ</hi>入<hi rend="small">ル</hi></ab>
+<ab xml:id="c044L11" type="column" n="L11"><hi rend="small">㆓</hi>隧道<hi rend="small">ニ㆒</hi>血<hi rend="small">モ</hi>亦<hi rend="small">タ</hi>化<hi rend="small">ス㆑</hi>水<hi rend="small">ト</hi>脾既<hi rend="small">ニ</hi>病<hi rend="small">ム</hi>時<hi rend="small">ハ</hi>則<hi rend="small">チ</hi>肝木來<hi rend="small">リ</hi></ab>
+<ab xml:id="c044L12" type="column" n="L12">侮<hi rend="small">ル㆑</hi>之<hi rend="small">ヲ</hi>氣<hi rend="small">ニ</hi>赤<hi rend="small">ク</hi>乘<hi rend="small">ス㆑</hi>木<hi rend="small">ヲ</hi>寡實<hi rend="small">ニ</hi>脾欲<hi rend="small">ス㆑</hi>不<hi rend="small">㆑</hi>病不</ab>
+<ab xml:id="c044L13" type="column" n="L13">可<hi rend="small">タリ㆑</hi>得矣治法宜<hi rend="small">ク㆘</hi>清<hi rend="small">シ㆓</hi>心經<hi rend="small">ノ</hi>之火<hi rend="small">ヲ㆒</hi>補<hi rend="small">㆓</hi>養</ab>
+<ab xml:id="c044L14" type="column" n="L14">脾土<hi rend="small">ヲ㆒</hi>全<hi rend="small">㆓</hi>運化<hi rend="small">ヲ㆖</hi>職<hi rend="small">ヲ㆒</hi>肺氣下降滲道</ab>
+<pb n="045" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/44"/>
+<ab xml:id="c045R01" type="column" n="R01">開通<hi rend="small">シ</hi>道<hi rend="small">ヒ㆓</hi>其<hi rend="small">ノ</hi>敗濁之氣<hi rend="small">ヲ㆒</hi>其稍<hi rend="small">ヤ</hi>清<hi rend="small">メル</hi>者復<hi rend="small">リ</hi></ab>
+<ab xml:id="c045R02" type="column" n="R02">回<hi rend="small">テ</hi>而為<hi rend="small">リ㆑</hi>氣<hi rend="small">ト</hi>為<hi rend="small">リ㆓</hi>血<hi rend="small">ト㆒</hi>為<hi rend="small">㆓</hi>津液<hi rend="small">ト㆒</hi>其敗濁<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c045R03" type="column" n="R03">甚<hi rend="small">キ</hi>者<hi rend="small">ハ</hi>在<hi rend="small">テ㆑</hi>上<hi rend="small">ニ</hi>為<hi rend="small">リ㆑</hi>汗<hi rend="small">ト</hi>在<hi rend="small">テ㆑</hi>下<hi rend="small">ニ</hi>為<hi rend="small">リ㆑</hi>溺<hi rend="small">ト</hi>而分消<hi rend="small">ス</hi></ab>
+<ab xml:id="c045R04" type="column" n="R04">矣</ab>
+<ab xml:id="c045R05" type="column" n="R05">又經<hi rend="small">ニ</hi>曰開<hi rend="small">テ㆓</hi>鬼門<hi rend="small">ヲ㆒</hi>潔<hi rend="small">ス㆓</hi>淨府<hi rend="small">ヲ㆒</hi>鬼門<hi rend="small">ハ</hi>膚腠<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c045R06" type="column" n="R06">也属<hi rend="small">ス㆑</hi>肺<hi rend="small">ニ</hi>淨府<hi rend="small">ハ</hi>膀胱也属<hi rend="small">ス㆑</hi>腎<hi rend="small">ニ</hi>腎<hi rend="small">ハ</hi>乃<hi rend="small">チ</hi>水<hi rend="small">ノ</hi></ab>
+<ab xml:id="c045R07" type="column" n="R07">之府未<hi rend="small">タ㆑</hi>聞<hi rend="small">カ㆑</hi>有<hi rend="small">ヲ㆓</hi>導<hi rend="small">ク㆑</hi>腎<hi rend="small">ヲ</hi>之説<hi rend="small">㆒</hi>也仲景<hi rend="small">カ</hi>云</ab>
+<ab xml:id="c045R08" type="column" n="R08">治<hi rend="small">スル㆑</hi>濕<hi rend="small">ヲ</hi>利<hi rend="small">ス㆓</hi>小便<hi rend="small">ヲ㆒</hi>即<hi rend="small">チ</hi>經<hi rend="small">ノ</hi>潔<hi rend="small">スル㆓</hi>淨府<hi rend="small">ヲ㆒</hi>之意錢</ab>
+<ab xml:id="c045R09" type="column" n="R09">氏<hi rend="small">モ</hi>腎<hi rend="small">ニ</hi>無<hi rend="small">シト</hi>云<hi rend="small">㆓</hi>瀉法<hi rend="small">㆒</hi>以<hi rend="small">テ㆑</hi>此<hi rend="small">ヲ</hi>觀<hi rend="small">レハ㆑</hi>之腎其<hi rend="small">レ</hi>可<hi rend="small">㆓</hi>與</ab>
+<ab xml:id="c045R10" type="column" n="R10">導<hi rend="small">キ㆑</hi>之<hi rend="small">ヲ㆒</hi>乎</ab>
+<ab xml:id="c045R11" type="column" n="R11">○泄瀉　十五</ab>
+<ab xml:id="c045R12" type="column" n="R12">胡阿寧患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>身疼麻木<hi rend="small">ス</hi>治<hi rend="small">ルニ</hi>以<hi rend="small">フ㆓</hi></ab>
+<ab xml:id="c045R13" type="column" n="R13">陳皮　白术　草豆蔻　澤瀉</ab>
+<ab xml:id="c045R14" type="column" n="R14">猪苓　白芍藥　川芎　神麴</ab>
+<ab xml:id="c045L01" type="column" n="L01">砂仁　呉茱萸　藿香　木香<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c045L02" type="column" n="L02">五貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c045L03" type="column" n="L03">江各一官患<hi rend="small">フ㆓</hi>頭疼<hi rend="small">ヲ㆒</hi>泄瀉<hi rend="small">ス</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c045L04" type="column" n="L04">白术　蒼术　白芷　白芍藥</ab>
+<ab xml:id="c045L05" type="column" n="L05">砂仁　厚朴　猪苓　澤瀉</ab>
+<ab xml:id="c045L06" type="column" n="L06">陳皮　草菓　神麴　藿香</ab>
+<ab xml:id="c045L07" type="column" n="L07">川芎<hi rend="small">ヲ㆒</hi>　四貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c045L08" type="column" n="L08">潘<hi rend="small">ハン</hi>番六官患<hi rend="small">フ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>右脇疼痛<hi rend="small">ス</hi>治<hi rend="small">ルニ</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c045L09" type="column" n="L09">陳皮　白术　香附　甘草</ab>
+<ab xml:id="c045L10" type="column" n="L10">砂仁　枳殻　半夏　木香</ab>
+<ab xml:id="c045L11" type="column" n="L11">薏苡仁<hi rend="small">ヲ㆒</hi>服<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c045L12" type="column" n="L12">高良三官患<hi rend="small">フ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>頭面痒<hi rend="small">キ</hi>如<hi rend="small">シ㆓</hi>馬蟻<hi rend="small">ノ</hi></ab>
+<pb n="046" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/45"/>
+<ab xml:id="c046R01" type="column" n="R01">延走<hi rend="small">スルカ㆒</hi>用<hi rend="small">ルニ</hi></ab>
+<ab xml:id="c046R02" type="column" n="R02">白术　芍藥　澤瀉　陳皮</ab>
+<ab xml:id="c046R03" type="column" n="R03">白芷　川芎　升麻　當歸身</ab>
+<ab xml:id="c046R04" type="column" n="R04">人參　黄連酒炒　防風</ab>
+<ab xml:id="c046R05" type="column" n="R05">羌活　紫浮萍酒製一錢</ab>
+<ab xml:id="c046R06" type="column" n="R06">四貼<hi rend="small">ス</hi>瀉佳<hi rend="small">シ</hi></ab>
+<ab xml:id="c046R07" type="column" n="R07">張愷三官患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>口眼倶<hi rend="small">ニ</hi>閉<hi rend="small">テ</hi>呼吸</ab>
+<ab xml:id="c046R08" type="column" n="R08">甚微<hi rend="small">カナリ</hi>救<hi rend="small">フ㆓</hi>氣海<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c046R09" type="column" n="R09">飲<hi rend="small">テ㆓</hi>參膏十餘斤<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c046R10" type="column" n="R10">呂公延年六十九歳患<hi rend="small">テ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆓</hi></ab>
+<ab xml:id="c046R11" type="column" n="R11">人事<hi rend="small">ヲ㆒</hi>母子倶<hi rend="small">ニ</hi>不<hi rend="small">㆑</hi>識<hi rend="small">ラ</hi>妻<hi rend="small">モ</hi>也<hi rend="small">タ</hi>不<hi rend="small">㆑</hi>識急<hi rend="small">ニ</hi>治<hi rend="small">スルニ</hi></ab>
+<ab xml:id="c046R12" type="column" n="R12">以<hi rend="small">テ㆓</hi>白术六匁人參一兩五分澤瀉</ab>
+<ab xml:id="c046L01" type="column" n="L01">一匁　白芍藥四匁茯苓五匁</ab>
+<ab xml:id="c046L02" type="column" n="L02">粟米一合<hi rend="small">㆒</hi>煎<hi rend="small">フ</hi>食前<hi rend="small">ニ</hi>服<hi rend="small">セシム</hi></ab>
+<ab xml:id="c046L03" type="column" n="L03">呂遜年五十三歳性急心上<hi rend="small">ニ</hi>有<hi rend="small">リ㆑</hi>事</ab>
+<ab xml:id="c046L04" type="column" n="L04">患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>口内譫語一<hi rend="small">ニ</hi>應<hi rend="small">ス㆓</hi>前事<hi rend="small">ニ㆒</hi>反<hi rend="small">テ</hi>能<hi rend="small">ク</hi></ab>
+<ab xml:id="c046L05" type="column" n="L05">説<hi rend="small">フ㆓</hi>數年前<hi rend="small">ノ</hi>之事<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c046L06" type="column" n="L06">五苓散<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>白术四分人參二兩</ab>
+<ab xml:id="c046L07" type="column" n="L07"><hi rend="small">分利<hi rend="small">シ㆓</hi>小水<hi rend="small">ヲ㆒</hi>其<hi rend="small">ノ</hi>｜瀉自<hi rend="small">ラ</hi>止<hi rend="small">ム</hi></hi></ab>
+<ab xml:id="c046L08" type="column" n="L08">彭新一官患<hi rend="small">フ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>身如<hi rend="small">シ㆓</hi>坐<hi rend="small">スルカ</hi>浮雲之</ab>
+<ab xml:id="c046L09" type="column" n="L09">中<hi rend="small">ニ㆒</hi>　五苓散<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>白术五分白芍一分</ab>
+<ab xml:id="c046L10" type="column" n="L10">人參一匁五分麴一匁五分</ab>
+<ab xml:id="c046L11" type="column" n="L11">砂仁一匁<hi rend="small">ヲ㆒</hi>　服<hi rend="small">セシメ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c046L12" type="column" n="L12">朱堅三官患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>大便如<hi rend="small">ク㆑</hi>水<hi rend="small">ノ</hi>日夜</ab>
+<pb n="047" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/46"/>
+<ab xml:id="c047R01" type="column" n="R01">七八度飲食喫<hi rend="small">スル</hi>ヿ少<hi rend="small">シ</hi></ab>
+<ab xml:id="c047R02" type="column" n="R02">四君子湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>五苓散砂仁白芍</ab>
+<ab xml:id="c047R03" type="column" n="R03">藥　白术又<hi rend="small">タ</hi>加<hi rend="small">ヘ㆓</hi>四五分<hi rend="small">ヲ㆒</hi>神麴炒</ab>
+<ab xml:id="c047R04" type="column" n="R04">二匁<hi rend="small">ヲ㆒</hi>五貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c047R05" type="column" n="R05">王福四官患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>腹甚疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c047R06" type="column" n="R06">陳皮湯　厚朴　蒼术</ab>
+<ab xml:id="c047R07" type="column" n="R07">甘草　白芍藥　木香</ab>
+<ab xml:id="c047R08" type="column" n="R08">神麴　白术三匁人參一匁</ab>
+<ab xml:id="c047R09" type="column" n="R09">澤瀉　猪苓　加<hi rend="small">ヘ㆓</hi>白艾香附</ab>
+<ab xml:id="c047R10" type="column" n="R10">呉茱萸<hi rend="small">ヲ㆒</hi>數貼<hi rend="small">ニ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c047R11" type="column" n="R11">婦人産後泄瀉不<hi rend="small">㆑</hi>禁</ab>
+<ab xml:id="c047R12" type="column" n="R12">人參五匁白术七匁附子一匁半</ab>
+<ab xml:id="c047L01" type="column" n="L01">煎<hi rend="small">シ</hi>二貼食前<hi rend="small">ニ</hi>服<hi rend="small">セシメテ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c047L02" type="column" n="L02">陳海三官患<hi rend="small">テ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆓</hi>人事<hi rend="small">ヲ㆒</hi>東西</ab>
+<ab xml:id="c047L03" type="column" n="L03">南北倶<hi rend="small">ニ</hi>不<hi rend="small">㆓</hi>曉得<hi rend="small">セ㆒</hi>治<hi rend="small">ルニ</hi>　人參　白</ab>
+<ab xml:id="c047L04" type="column" n="L04">术<hi rend="small">二味各三｜匁五分</hi>　白芍藥　澤瀉　神</ab>
+<ab xml:id="c047L05" type="column" n="L05">麴姜汁炒　厚朴　蒼术</ab>
+<ab xml:id="c047L06" type="column" n="L06">甘草　猪苓　芍藥</ab>
+<ab xml:id="c047L07" type="column" n="L07">丁宜三官患<hi rend="small">㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>眼甚花<hi rend="small">カスミテ</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ㆑</hi>人<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c047L08" type="column" n="L08">日夜無<hi rend="small">㆑</hi>度</ab>
+<ab xml:id="c047L09" type="column" n="L09">胃苓湯去<hi rend="small">リ㆓</hi>厚朴<hi rend="small">ヲ㆒</hi>加<hi rend="small">フ㆓</hi>人參　白</ab>
+<ab xml:id="c047L10" type="column" n="L10">芍藥　藿香　白芷　乾姜炒</ab>
+<ab xml:id="c047L11" type="column" n="L11">砂仁一匁二分　麤麴<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c047L12" type="column" n="L12">姜連七官患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>四肢弦直<hi rend="small">テ</hi>不<hi rend="small">㆑</hi>知<hi rend="small">ラ</hi></ab>
+<pb n="048" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/47"/>
+<ab xml:id="c048R01" type="column" n="R01"><hi rend="small">㆑</hi>人<hi rend="small">ヲ</hi>呼喚<hi rend="small">スレトモ</hi>不<hi rend="small">㆑</hi>回<hi rend="small">㆑</hi>頭<hi rend="small">ヲ</hi>　四君子湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c048R02" type="column" n="R02">木香　附子　乾姜　烏藥<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c048R03" type="column" n="R03">服<hi rend="small">テ㆑</hi>之<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c048R04" type="column" n="R04">劉宗政患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>兩膀軟<hi rend="small">クシテ</hi>腰疼<hi rend="small">ム</hi></ab>
+<ab xml:id="c048R05" type="column" n="R05">五苓散<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　人參三分木通<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c048R06" type="column" n="R06">四貼<hi rend="small">ヲ</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c048R07" type="column" n="R07">呉以直年四十三歳患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>小便</ab>
+<ab xml:id="c048R08" type="column" n="R08">白濁<hi rend="small">アリ</hi>胃苓湯<hi rend="small">ニ</hi>去<hi rend="small">リ㆓</hi>厚朴<hi rend="small">ヲ㆒</hi>加<hi rend="small">ヘ㆓</hi>人參知</ab>
+<ab xml:id="c048R09" type="column" n="R09">母　蓮肉　牡蠣等<hi rend="small">ノ</hi>藥<hi rend="small">ヲ㆒</hi>即<hi rend="small">チ</hi>三貼<hi rend="small">テ</hi>而</ab>
+<ab xml:id="c048R10" type="column" n="R10">愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c048R11" type="column" n="R11">張旭年五十八歳患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>髮髭<hi rend="small">ノ</hi>如</ab>
+<ab xml:id="c048L01" type="column" n="L01">白少<hi rend="small">ク</hi>黒<hi rend="small">シ</hi>知<hi rend="small">ヌ</hi>少<hi rend="small">シ㆑</hi>血<hi rend="small">モノ</hi>也　四君子湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi></ab>
+<ab xml:id="c048L02" type="column" n="L02">平胃散<hi rend="small">ヲ</hi>又加<hi rend="small">㆓</hi>當歸身附子<hi rend="small">童便侵<hi rend="small">ヲ</hi>｜六分</hi></ab>
+<ab xml:id="c048L03" type="column" n="L03">木香七分白芍藥一匁<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c048L04" type="column" n="L04">盧宗八官患<hi rend="small">テ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>手足冷<hi rend="small">ル</hi>如<hi rend="small">シ㆑</hi>氷<hi rend="small">ノ</hi>身</ab>
+<ab xml:id="c048L05" type="column" n="L05">熱<hi rend="small">キ</hi>如<hi rend="small">シ㆑</hi>火<hi rend="small">ノ</hi>　四君子湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>附子乾姜</ab>
+<ab xml:id="c048L06" type="column" n="L06">白芍藥澤瀉<hi rend="small">ヲ㆒</hi>服<hi rend="small">セシメテ㆓</hi>六貼<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c048L07" type="column" n="L07">潘寧一官患<hi rend="small">㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>治<hi rend="small">スルニ</hi>以<hi rend="small">ス㆓</hi>白术四分</ab>
+<ab xml:id="c048L08" type="column" n="L08">陳皮二分厚朴八分蒼术一分</ab>
+<ab xml:id="c048L09" type="column" n="L09">白茯苓七分澤瀉一分猪苓五分<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c048L10" type="column" n="L10">徐百川年五十六歳患<hi rend="small">ヘ㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>膀痛</ab>
+<ab xml:id="c048L11" type="column" n="L11">轉筋<hi rend="small">ス</hi>　胃苓湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>藿香神麴</ab>
+<pb n="049" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/48"/>
+<ab xml:id="c049R01" type="column" n="R01">木香　白芍藥<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c049R02" type="column" n="R02">孔能二官患<hi rend="small">㆓</hi>泄瀉<hi rend="small">ヲ㆒</hi>並<hi rend="small">ニ</hi>腹飽</ab>
+<ab xml:id="c049R03" type="column" n="R03">五苓散<hi rend="small">ニ</hi>加<hi rend="small">テ㆓</hi>　大腹皮　白芍藥</ab>
+<ab xml:id="c049R04" type="column" n="R04">神麴　山查肉　木通<hi rend="small">ヲ㆒</hi>而愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c049R05" type="column" n="R05">○痢疾　十六</ab>
+<ab xml:id="c049R06" type="column" n="R06">汪和仲患<hi rend="small">㆓</hi>痢<hi rend="small">ヲ㆒</hi>甚大<hi rend="small">ニ</hi>孔痛<hi rend="small">ム</hi>因<hi rend="small">テ㆓</hi>熱流<hi rend="small">ルニ</hi>於</ab>
+<ab xml:id="c049R07" type="column" n="R07">下<hi rend="small">ニ㆒</hi>用<hi rend="small">ルニ</hi>　枳柳　木香　黄芩</ab>
+<ab xml:id="c049R08" type="column" n="R08">黄連　乾姜炒</ab>
+<ab xml:id="c049R09" type="column" n="R09">禁口痢熱甚<hi rend="small">キカ</hi>故<hi rend="small">ニ</hi>也黄連姜炒一分</ab>
+<ab xml:id="c049R10" type="column" n="R10">人參二分</ab>
+<ab xml:id="c049R11" type="column" n="R11">煎湯終日呷<hi rend="small">カウ㆑</hi>之如<hi rend="small">シ</hi>吐<hi rend="small">レハ</hi>再<hi rend="small">ヒ</hi>呷<hi rend="small">テ</hi>但<hi rend="small">タ</hi>得<hi rend="small">ハ㆓</hi>一</ab>
+<ab xml:id="c049R12" type="column" n="R12">口下<hi rend="small">ル</hi>ヿ<hi rend="small">ヲ㆑</hi>咽<hi rend="small">ニ㆒</hi>便<hi rend="small">チ</hi>好<hi rend="small">シ</hi>一方治<hi rend="small">スルニ㆓</hi>禁口痢<hi rend="small">㆒</hi>用</ab>
+<ab xml:id="c049L01" type="column" n="L01">香連丸一半蓮肉一半研<hi rend="small">リ</hi>米飲<hi rend="small">ニ</hi>調<hi rend="small">ヘ</hi></ab>
+<ab xml:id="c049L02" type="column" n="L02">下<hi rend="small">ス</hi></ab>
+<ab xml:id="c049L03" type="column" n="L03">治<hi rend="small">ス㆓</hi>禁口痢<hi rend="small">ヲ㆒</hi>用<hi rend="small">テ㆓</hi>田螺<hi rend="small">ヲ㆒</hi>入<hi rend="small">レ㆓</hi>麝香少許<hi rend="small">ヲ㆒</hi>搗<hi rend="small">キ</hi></ab>
+<ab xml:id="c049L04" type="column" n="L04">爛<hi rend="small">シ</hi>合<hi rend="small">ス㆓</hi>臍<hi rend="small">ノ</hi>上<hi rend="small">ニ㆒</hi>以<hi rend="small">テ㆓</hi>其<hi rend="small">ノ</hi>熱下行<hi rend="small">スル㆒</hi>故也後用<hi rend="small">㆓</hi></ab>
+<ab xml:id="c049L05" type="column" n="L05">大黄　黄連　枳實　白芍藥</ab>
+<ab xml:id="c049L06" type="column" n="L06">當歸　滑石　桃仁　枳椇子</ab>
+<ab xml:id="c049L07" type="column" n="L07">白术　等藥<hi rend="small">ヲ㆒</hi>右為<hi rend="small">㆑</hi>末粥<hi rend="small">ヲモテ</hi>丸<hi rend="small">シ</hi>白湯<hi rend="small">ニテ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c049L08" type="column" n="L08">彭斗兒年二十六歳麗水縣<hi rend="small">ノ</hi>人<hi rend="small">ナリ</hi>患</ab>
+<ab xml:id="c049L09" type="column" n="L09">痢<hi rend="small">リ</hi>後<hi rend="small">ニ</hi>腰疼<hi rend="small">ミ</hi>兩脚無<hi rend="small">シ㆑</hi>力治<hi rend="small">スルニ</hi>以<hi rend="small">テ㆓</hi></ab>
+<ab xml:id="c049L10" type="column" n="L10">陳皮　半夏　白芍藥各々一匁</ab>
+<ab xml:id="c049L11" type="column" n="L11">甘草三分<hi rend="small">㆒</hi>作<hi rend="small">㆓</hi>一服<hi rend="small">㆒</hi>姜三片煎<hi rend="small">シ</hi>食</ab>
+<ab xml:id="c049L12" type="column" n="L12">前<hi rend="small">ニ</hi>服<hi rend="small">セシム</hi></ab>
+<ab xml:id="c049L13" type="column" n="L13">張秀兒患<hi rend="small">㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>後<hi rend="small">ニ</hi>弱無<hi rend="small">シ㆑</hi>力治<hi rend="small">スルニ</hi>以<hi rend="small">㆓</hi></ab>
+<pb n="050" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/49"/>
+<ab xml:id="c050R01" type="column" n="R01">蒼术二兩　白芍藥　酒炙龜</ab>
+<ab xml:id="c050R02" type="column" n="R02">板二兩半　酒黄柏半兩<hi rend="small">ヲ</hi>粥<hi rend="small">ヲ</hi>以丸<hi rend="small">シ</hi>以<hi rend="small">テ㆘</hi>四</ab>
+<ab xml:id="c050R03" type="column" n="R03">物湯<hi rend="small">ニ</hi>加<hi rend="small">ル㆓</hi>陳皮甘草<hi rend="small">ヲ㆒</hi>煎湯<hi rend="small">ヲ㆖</hi>呑<hi rend="small">ス㆑</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c050R04" type="column" n="R04">余千戶年四十六歳黄巖縣<hi rend="small">ノ</hi>人<hi rend="small">ナリ</hi>患<hi rend="small">㆓</hi></ab>
+<ab xml:id="c050R05" type="column" n="R05">痢疾<hi rend="small">ヲ㆒</hi>久<hi rend="small">ク</hi>服<hi rend="small">ル㆑</hi>丸<hi rend="small">ヲ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c050R06" type="column" n="R06">側柏葉　黄連　黄芩　當歸</ab>
+<ab xml:id="c050R07" type="column" n="R07">櫻粟殻　生地黄　地楡</ab>
+<ab xml:id="c050R08" type="column" n="R08">枳殻　香附　木香　枳柳</ab>
+<ab xml:id="c050R09" type="column" n="R09">糊<hi rend="small">ニテ</hi>丸<hi rend="small">シ</hi>有<hi rend="small">ハ㆓</hi>食積腹痛<hi rend="small">㆒</hi>加<hi rend="small">㆓</hi>蓬术三稜砂</ab>
+<ab xml:id="c050R10" type="column" n="R10">仁<hi rend="small">㆒</hi>米湯<hi rend="small">ニテ</hi>下<hi rend="small">ス㆓</hi>七八十丸</ab>
+<ab xml:id="c050R11" type="column" n="R11">婦人年三十七歳患<hi rend="small">ヘ㆓</hi>痢<hi rend="small">ヲ㆒</hi>後血少<hi rend="small">ク</hi>肚</ab>
+<ab xml:id="c050R12" type="column" n="R12">痛<hi rend="small">ム</hi>治<hi rend="small">スルニ</hi>以<hi rend="small">㆓</hi>　川芎　當歸　陳皮</ab>
+<ab xml:id="c050L01" type="column" n="L01">芍藥　又煎<hi rend="small">シ㆓</hi>六一散<hi rend="small">ヲ㆒</hi>服<hi rend="small">テ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c050L02" type="column" n="L02">李宇宙年六十八歳因<hi rend="small">テ㆓</hi>飲<hi rend="small">ムニ</hi>白酒<hi rend="small">ヲ㆒</hi>下</ab>
+<ab xml:id="c050L03" type="column" n="L03">痢<hi rend="small">シ</hi>腹疼<hi rend="small">ム</hi>ヿ甚<hi rend="small">ク</hi>小便不<hi rend="small">㆑</hi>利<hi rend="small">ス</hi>裏急後重<hi rend="small">ス</hi></ab>
+<ab xml:id="c050L04" type="column" n="L04">以<hi rend="small">テ㆓</hi>　人參　白术　滑石　蒼术</ab>
+<ab xml:id="c050L05" type="column" n="L05">木香　枳柳　甘草<hi rend="small">ヲ㆒</hi>右煎下<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c050L06" type="column" n="L06">保和丸<hi rend="small">ヲ㆒</hi>二十五丸第二日前證</ab>
+<ab xml:id="c050L07" type="column" n="L07">倶<hi rend="small">ニ</hi>減惟<hi rend="small">タ</hi>小便不<hi rend="small">㆑</hi>利<hi rend="small">セ</hi>用<hi rend="small">テ㆓</hi>益元散<hi rend="small">ヲ㆒</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c050L08" type="column" n="L08">葉先生年三十九歳患<hi rend="small">フ㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>後<hi rend="small">ニ</hi>甚</ab>
+<ab xml:id="c050L09" type="column" n="L09">重<hi rend="small">シ</hi>正<hi rend="small">ニ</hi>合<hi rend="small">ス㆓</hi>承氣湯<hi rend="small">ノ</hi>証<hi rend="small">ニ㆒</hi>予<hi rend="small">カ</hi>曰<hi rend="small">ク</hi>氣口虚<hi rend="small">ニシテ</hi>形</ab>
+<ab xml:id="c050L10" type="column" n="L10">雖<hi rend="small">モ㆑</hi>實<hi rend="small">ナリ</hi>而面黄<hi rend="small">ニ</hi>稍白<hi rend="small">シ</hi>此<hi rend="small">レ</hi>必食過飲<hi rend="small">シ</hi>而</ab>
+<ab xml:id="c050L11" type="column" n="L11">傷<hi rend="small">ル㆑</hi>胃<hi rend="small">ヲ</hi>也寧忍<hi rend="small">テ</hi>兩月與<hi rend="small">ヘ㆓</hi>參术等補</ab>
+<ab xml:id="c050L12" type="column" n="L12">藥<hi rend="small">ヲ㆒</hi>二三日<hi rend="small">ノ</hi>後胃氣稍<hi rend="small">ク</hi>充<hi rend="small">ツ</hi>與<hi rend="small">ヘ㆓</hi>承氣</ab>
+<ab xml:id="c050L13" type="column" n="L13">湯<hi rend="small">ヲ㆒</hi>兩貼<hi rend="small">ヲ</hi>而安<hi rend="small">シ</hi></ab>
+<pb n="051" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/50"/>
+<ab xml:id="c051R01" type="column" n="R01">周信年二十六歳患<hi rend="small">㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>喫<hi rend="small">テ㆑</hi>飯<hi rend="small">ヲ</hi>易<hi rend="small">シ</hi></ab>
+<ab xml:id="c051R02" type="column" n="R02">飢<hi rend="small">ヘ</hi>予暁<hi rend="small">ス㆑</hi>之曰<hi rend="small">ク</hi>病中<hi rend="small">ニハ</hi>倶<hi rend="small">ニ</hi>當<hi rend="small">シ㆑</hi>調養<hi rend="small">ス</hi>豈<hi rend="small">ニ</hi>可<hi rend="small">ヤ㆓</hi></ab>
+<ab xml:id="c051R03" type="column" n="R03">縱<hi rend="small">ス㆑</hi>口<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>助<hi rend="small">ク㆓</hi>病邪<hi rend="small">ヲ</hi>教<hi rend="small">ム㆘</hi>其<hi rend="small">ヲ㆖</hi>只<hi rend="small">タ</hi>用<hi rend="small">㆓</hi>熟蘿蔔<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c051R04" type="column" n="R04">喫<hi rend="small">シテ㆓</hi>稀粥<hi rend="small">ヲ㆖</hi>且<hi rend="small">ツ</hi>少<hi rend="small">ク</hi>與<hi rend="small">フ</hi>如<hi rend="small">ク㆑</hi>此<hi rend="small">ノ</hi>半月<hi rend="small">ニシテ</hi>而安<hi rend="small">シ</hi></ab>
+<ab xml:id="c051R05" type="column" n="R05">顧流三官患<hi rend="small">㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>小腹疼ヿ甚<hi rend="small">シ</hi>日夜</ab>
+<ab xml:id="c051R06" type="column" n="R06">五六十次治<hi rend="small">ルニ</hi>以<hi rend="small">ス㆓</hi>白芍藥三匁陳皮</ab>
+<ab xml:id="c051R07" type="column" n="R07">一匁茯苓七分澤瀉六分猪苓四分</ab>
+<ab xml:id="c051R08" type="column" n="R08">木香五分　枳柳八分蒼术五分</ab>
+<ab xml:id="c051R09" type="column" n="R09">當歸一匁半　川芎六分青皮六分</ab>
+<ab xml:id="c051R10" type="column" n="R10">何福壽患<hi rend="small">フ㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>疼痛<hi rend="small">シ</hi>日夜一百來</ab>
+<ab xml:id="c051R11" type="column" n="R11">次如<hi rend="small">ク㆓</hi>血膿<hi rend="small">ノ㆒</hi>甚<hi rend="small">タ</hi>多<hi rend="small">シ</hi>治<hi rend="small">スルニ</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c051R12" type="column" n="R12">當歸二分　白芍藥一分　川芎八分</ab>
+<ab xml:id="c051L01" type="column" n="L01">澤瀉　茯苓六分黄連一分木香</ab>
+<ab xml:id="c051L02" type="column" n="L02">八分　枳柳一分　白术一分蒼术</ab>
+<ab xml:id="c051L03" type="column" n="L03">八分　陳皮六分　滑石一分半<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c051L04" type="column" n="L04">胡文虎患<hi rend="small">㆓</hi>血痢<hi rend="small">ヲ㆒</hi>日夜百餘度發熱<hi rend="small">シ</hi></ab>
+<ab xml:id="c051L05" type="column" n="L05">如<hi rend="small">シ㆓</hi>魚脳<hi rend="small">ノ㆒</hi>者<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c051L06" type="column" n="L06">木香枳柳丸用<hi rend="small">テ㆓</hi>胃苓湯<hi rend="small">ヲ㆒</hi>加<hi rend="small">ヘ㆓</hi>黄連</ab>
+<ab xml:id="c051L07" type="column" n="L07">一匁<hi rend="small">ヲ㆒</hi>煎吞<hi rend="small">㆑</hi>之即<hi rend="small">チ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c051L08" type="column" n="L08">李公遜患<hi rend="small">㆓</hi>血痢<hi rend="small">ヲ㆒</hi>左脇疼痛<hi rend="small">ス</hi>木香枳</ab>
+<ab xml:id="c051L09" type="column" n="L09">柳丸并<hi rend="small">ニ</hi>服<hi rend="small">スル</hi>ヿ<hi rend="small">㆓</hi>保和丸<hi rend="small">ヲ㆒</hi>三日<hi rend="small">ニシテ</hi>即<hi rend="small">チ</hi>愈<hi rend="small">ユ</hi></ab>
+<ab xml:id="c051L10" type="column" n="L10">徐能患<hi rend="small">㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>白色<hi rend="small">ナル</hi>者<hi rend="small">ナリ</hi>治<hi rend="small">スルニ</hi>以<hi rend="small">ス㆓</hi>蒼术猪</ab>
+<ab xml:id="c051L11" type="column" n="L11">苓　白术　厚朴　滑石　黄連</ab>
+<ab xml:id="c051L12" type="column" n="L12">枳殻　白芍藥　呉茱萸　澤瀉</ab>
+<pb n="052" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/51"/>
+<ab xml:id="c052R01" type="column" n="R01">宗景付年二十六歳患<hi rend="small">テ㆓</hi>血痢<hi rend="small">ヲ㆒</hi>後重</ab>
+<ab xml:id="c052R02" type="column" n="R02">腹痛<hi rend="small">ス</hi>以<hi rend="small">ス㆓</hi>　當歸　川芎　芍藥</ab>
+<ab xml:id="c052R03" type="column" n="R03">澤瀉　猪苓　粟米　蓮肉</ab>
+<ab xml:id="c052R04" type="column" n="R04">木香　陳皮<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c052R05" type="column" n="R05">張景初年七十二歳患<hi rend="small">ヘ㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>赤白</ab>
+<ab xml:id="c052R06" type="column" n="R06">相和身發熱<hi rend="small">ス</hi></ab>
+<ab xml:id="c052R07" type="column" n="R07">木香枳柳丸六十粒一瀉<hi rend="small">ノ</hi>後</ab>
+<ab xml:id="c052R08" type="column" n="R08">四物　四君子湯<hi rend="small">ニ</hi>加<hi rend="small">ヘ㆓</hi>陳皮芍藥<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c052R09" type="column" n="R09">調理半月<hi rend="small">ニシテ</hi>而安<hi rend="small">ス</hi></ab>
+<ab xml:id="c052R10" type="column" n="R10">蒋康八官患<hi rend="small">㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>并<hi rend="small">ニ</hi>有<hi rend="small">リ㆓</hi>白濁<hi rend="small">㆒</hi>服<hi rend="small">スルニ</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c052R11" type="column" n="R11">陳皮　白芍藥　當歸　黄柏</ab>
+<ab xml:id="c052R12" type="column" n="R12">茯苓　黄芩　桂心　白术蒼术<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c052L01" type="column" n="L01">呉謹六官飲<hi rend="small">テ㆑</hi>酒<hi rend="small">ヲ</hi>多<hi rend="small">ク</hi>下痢<hi rend="small">ス</hi>以<hi rend="small">ス㆓</hi></ab>
+<ab xml:id="c052L02" type="column" n="L02">陳皮　芍藥　黄連　茯苓</ab>
+<ab xml:id="c052L03" type="column" n="L03">甘草　蒼术　白术　枳殻</ab>
+<ab xml:id="c052L04" type="column" n="L04">當歸　乾葛　川芎　白豆蔻<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c052L05" type="column" n="L05">宗清患<hi rend="small">㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>禁口痢不<hi rend="small">㆓</hi>飲食<hi rend="small">㆒</hi>見<hi rend="small">ルト㆑</hi>食<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c052L06" type="column" n="L06">就<hi rend="small">スナハチ</hi>吐<hi rend="small">ス</hi></ab>
+<ab xml:id="c052L07" type="column" n="L07">蓮肉為<hi rend="small">㆓</hi>細末<hi rend="small">ト㆒</hi>粟米湯<hi rend="small">ニ</hi>調<hi rend="small">ヘ</hi>食前<hi rend="small">ニ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c052L08" type="column" n="L08">邊東青年五十一歳患<hi rend="small">テ㆓</hi>痢疾<hi rend="small">ヲ㆒</hi>頭甚</ab>
+<ab xml:id="c052L09" type="column" n="L09">疼<hi rend="small">ム</hi>服　當歸　此<hi rend="small">ノ</hi>下恐<hi rend="small">クハ</hi>欠<hi rend="small">㆓</hi>脱<hi rend="small">ス</hi>方銘<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c052L10" type="column" n="L10">項清年四十一歳身黒<hi rend="small">ク</hi>性急患<hi rend="small">㆓</hi>痢</ab>
+<ab xml:id="c052L11" type="column" n="L11">疾<hi rend="small">ヲ㆒</hi>青白黄色小腹疼<hi rend="small">ミ</hi>裏急後重<hi rend="small">ス</hi></ab>
+<pb n="053" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/52"/>
+<ab xml:id="c053R01" type="column" n="R01">治<hi rend="small">ルニ</hi>以<hi rend="small">ス㆓</hi>　陳皮　芍藥　蒼术</ab>
+<ab xml:id="c053R02" type="column" n="R02">白术　白芍藥　當歸　黄連</ab>
+<ab xml:id="c053R03" type="column" n="R03">茯苓　甘草　澤瀉　猪苓</ab>
+<ab xml:id="c053R04" type="column" n="R04">木香　枳柳　藿香　山查</ab>
+<ab xml:id="c053R05" type="column" n="R05">厚朴<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c053R06" type="column" n="R06">○脾泄　十七</ab>
+<ab xml:id="c053R07" type="column" n="R07">康寧患<hi rend="small">ヘ㆓</hi>脾泄<hi rend="small">ヲ㆒</hi>將<hi rend="small">ニ</hi>有<hi rend="small">レントス㆓</hi>三年</ab>
+<ab xml:id="c053R08" type="column" n="R08">胃苓湯<hi rend="small">ニ</hi>加<hi rend="small">㆓</hi>　木香　訶子</ab>
+<ab xml:id="c053R09" type="column" n="R09">肉豆蔻　白芍藥　藿香附子<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c053R10" type="column" n="R10">祝文玉患<hi rend="small">フ㆓</hi>脾泄<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c053R11" type="column" n="R11">五苓散<hi rend="small">ニ</hi>加<hi rend="small">フ㆓</hi>　人參　白术　芍</ab>
+<ab xml:id="c053R12" type="column" n="R12">藥　木香　訶子　肉豆蔻麥芽<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c053R13" type="column" n="R13">○諸氣　十八</ab>
+<ab xml:id="c053L01" type="column" n="L01">高公進年五十三歳患<hi rend="small">㆓</hi>氣實<hi rend="small">㆒</hi>形壮</ab>
+<ab xml:id="c053L02" type="column" n="L02">常<hi rend="small">ニ</hi>覺<hi rend="small">フ㆓</hi>胸膈下氣不<hi rend="small">㆑</hi>舒用<hi rend="small">テ㆓</hi>養氣湯<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c053L03" type="column" n="L03">下<hi rend="small">㆑</hi>之<hi rend="small">ヲ</hi>與<hi rend="small">㆓</hi>導痰丸<hi rend="small">ノ</hi>之類<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c053L04" type="column" n="L04">又一人食積痰氣脾弱用<hi rend="small">テ㆓</hi></ab>
+<ab xml:id="c053L05" type="column" n="L05">陳皮　貝母　連翹　麥芽半兩</ab>
+<ab xml:id="c053L06" type="column" n="L06">南星　白术　蘿蔔子二分半<hi rend="small">ヲ㆒</hi></ab>
+<ab xml:id="c053L07" type="column" n="L07">右末<hi rend="small">シ㆑</hi>之炊餅丸<hi rend="small">テ</hi>如<hi rend="small">㆓</hi>梧桐子<hi rend="small">ノ</hi>大<hi rend="small">㆒</hi>毎服</ab>
+<ab xml:id="c053L08" type="column" n="L08">三十丸食遠<hi rend="small">ニ</hi>姜湯<hi rend="small">ニテ</hi>送<hi rend="small">リ</hi>下<hi rend="small">ス</hi></ab>
+<ab xml:id="c053L09" type="column" n="L09">丹溪醫案卷下終</ab>
+<pb n="054" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/53"/>
+<ab xml:id="c054R01" type="column" n="R01">跋丹溪醫案後</ab>
+<ab xml:id="c054R02" type="column" n="R02">予<unclear>不</unclear><unclear>能</unclear>此書<unclear>亦</unclear><unclear>不</unclear><unclear>知</unclear>之</ab>
+<ab xml:id="c054R03" type="column" n="R03"><unclear>古</unclear>生者不<unclear>能</unclear>之<unclear>四</unclear><gap reason="illegible"/><unclear>已</unclear><gap reason="illegible"/></ab>
+<ab xml:id="c054R04" type="column" n="R04">以之傳之東廣<unclear>當</unclear>風雨</ab>
+<ab xml:id="c054R05" type="column" n="R05"><unclear>大</unclear><gap reason="illegible"/>一以<unclear>後</unclear>先生之<unclear>人</unclear></ab>
+<ab xml:id="c054R06" type="column" n="R06">不<unclear>能</unclear><unclear>暴</unclear>白<gap reason="illegible"/><gap reason="illegible"/><unclear>區</unclear>之<gap reason="illegible"/></ab>
+<ab xml:id="c054R07" type="column" n="R07">也<unclear>無</unclear><gap reason="illegible"/>以<unclear>救</unclear>治之<unclear>得</unclear>而<unclear>深</unclear></ab>
+<ab xml:id="c054R08" type="column" n="R08"><unclear>辨</unclear>不復觀之<gap reason="illegible"/><unclear>其</unclear>門<unclear>難</unclear></ab>
+<ab xml:id="c054R09" type="column" n="R09">入<gap reason="illegible"/>之<unclear>者</unclear><gap reason="illegible"/>深<unclear>望</unclear><unclear>先</unclear><gap reason="illegible"/>之</ab>
+<ab xml:id="c054R10" type="column" n="R10"><unclear>究</unclear><gap reason="illegible"/>如觀<unclear>倘</unclear><gap reason="illegible"/><unclear>笑</unclear><unclear>而</unclear>用</ab>
+<ab xml:id="c054R11" type="column" n="R11">之<unclear>乎</unclear><gap reason="illegible"/>而<unclear>病</unclear><gap reason="illegible"/>同<unclear>當</unclear>才</ab>
+<ab xml:id="c054L01" type="column" n="L01"><unclear>該</unclear><unclear>葉</unclear>也嗚呼<unclear>至</unclear>矣</ab>
+<ab xml:id="c054L02" type="column" n="L02">弘治丙辰<unclear>冬</unclear><gap reason="illegible"/>之吉</ab>
+<ab xml:id="c054L03" type="column" n="L03"><unclear>浦</unclear><unclear>江</unclear>周氏<unclear>任</unclear><gap reason="illegible"/>書<unclear>後</unclear></ab>
+<ab xml:id="c054L04" type="column" n="L04">享保第十七年壬子正月吉日</ab>
+<ab xml:id="c054L05" type="column" n="L05">京兆</ab>
+<ab xml:id="c054L06" type="column" n="L06">林德兵衛</ab>
+<ab xml:id="c054L07" type="column" n="L07">瀨尾源兵衛</ab>
+<ab xml:id="c054L08" type="column" n="L08">梓行</ab>
+<pb n="055" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/54"/>
+<ab xml:id="c055R01" type="column" n="R01">丹溪朱先生醫案跋</ab>
+<ab xml:id="c055R02" type="column" n="R02">刀圭家之尊丹溪朱先生、聖于醫而超</ab>
+<ab xml:id="c055R03" type="column" n="R03">邁今古云、猶詩家之尊少陵杜先生、聖</ab>
+<ab xml:id="c055R04" type="column" n="R04">于詩而獨歩古今云、余也、不知醫事、然</ab>
+<ab xml:id="c055R05" type="column" n="R05">而嘗、伏朱先生、對症處方、臨機應變、神</ab>
+<ab xml:id="c055R06" type="column" n="R06">明不測久矣、醫案一本、帳中秘録、近世</ab>
+<ab xml:id="c055R07" type="column" n="R07">希覩、今也、公世梓、使海内遠近醫士、咸</ab>
+<ab xml:id="c055R08" type="column" n="R08">得私淑、讀其書、悟其理、則所謂臨機應</ab>
+<ab xml:id="c055R09" type="column" n="R09">變、神明不測者、與先賢頡頏、存乎其人</ab>
+<ab xml:id="c055R10" type="column" n="R10">焉耳、適與詩家之評杜先生者、實一其</ab>
+<ab xml:id="c055R11" type="column" n="R11">歸、為題編後云</ab>
+<ab xml:id="c055R12" type="column" n="R12">皇和享保壬子三月</ab>
+<ab xml:id="c055R13" type="column" n="R13">京華用拙齋主人謹題</ab>
+<pb n="056" facs="https://kokusho.nijl.ac.jp/biblio/300054506/canvas/55"/></div></body></text></TEI>

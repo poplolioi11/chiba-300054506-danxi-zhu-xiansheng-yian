@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《丹溪朱先生醫案》上下卷（享保十七年刊，千葉大學附屬圖書館亥鼻分館，國書 300054506） / Danxi Zhu xiansheng yi'an — Medical Cases of Zhu Danxi, Japanese Edition of 1732",
+  "doi": "10.5281/zenodo.25420291",
+  "version": "0.1.0",
+  "date-released": "2026-12-19",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "中國醫學史",
+    "History of Chinese medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "中醫",
+    "Chinese medicine",
+    "醫案",
+    "Medical case histories",
+    "醫學教育",
+    "Medical education",
+    "中風",
+    "Stroke",
+    "咳嗽",
+    "Cough",
+    "消化系統疾病",
+    "Digestive diseases",
+    "江戶時代",
+    "Edo period",
+    "漢文",
+    "Kanbun",
+    "訓點",
+    "Japanese reading marks",
+    "醫書傳播",
+    "Medical book circulation",
+    "朱丹溪",
+    "Zhu Danxi"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054506-danxi-zhu-xiansheng-yian",
+  "license": "CC-BY-4.0"
+}
